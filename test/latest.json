@@ -1,15 +1,12 @@
 {
-  "version": "0.9.47.227",
-  "file": "test/releases/pls-0.9.47.227.zip",
-  "sha256": "4eb15597d4fa18bb38f0019ec36754a5f649ff1602d6506bffadb0a0443826c8",
-  "signature": "ofpQK9JdmdGTXmFhQBddGXOLruXMl57YRQBN95w3iU0baWKnv0Yht9R+CZFNKPrF/C5vWz9OJEm1C3YRr8lUg+vHFKYZkzZTtDxceeuRX96m8vHD0A+eQFWm/DDKohqdLmNJXy7bqvmJdNRiQvp+a2jtLoodVs+51cQcwBLwFqk3Tq6TRxwNt1vmu085Bw4WHrtX43uUQIAth2kF9R3bHVmaCdezKAVeH9xxUfm63ayr1N6fHfKISPFGpv0L5LJHL6hAUR6P7FysJWzEh8X8b6KJPiP3F5tYVb1st866WxDS1ADRSjEGLHCoOTDvnKn0ctcq54jZD/UQKeXP1fKW9Qp+zurjZyhUkmqFgBAXKKjwUtUVwo5h7Q5aR0f1zshzoKCYnp1lwQmR8/LWXh0H41IvqSu1m+tlo8fofwDeNey47Dhw7R74m9HnoXOJZpFEO1ulgXCxdcszpBzbUaH+f6A+aaZ8olwf2962mt9HtXBQGNcj84MlhvcxkYCbxnIJ",
-  "size": 9642973,
-  "released": "2026-11-30T07:15:03Z",
+  "version": "0.9.47.228",
+  "file": "test/releases/pls-0.9.47.228.zip",
+  "sha256": "5d7e05f0ab78d8262f358b9112c4f0d05d66bf7ef250544dfd0f935747c08930",
+  "signature": "IjZEATblEttgsg5wofedMwaur9MNcr0rw0QEO6yaBovso9Fq9J5dBhSzXpeLpDZYZpmW7Jr3u5JLkmLs+B5aQj9y5q3i+c3huwMkjep4S9vV66Lshah4MmTGYtlyJqqEZfoCx8PJ73LkLIQL4y28szJUrppjgMCv5VjbLgwWqn4b0gbAn1CaCAnCnt153koWeeKunuof3+6YGSl0adJjYN41NQS08oeFH2nklN6xg11WOg2cohj832rY6Kk4BqYZg06y3XvdBGOzBrze5ZcKO6t71zpKNiDEVd3az+QgQARyru4l8JidMVSgo/DnEpdox845zAM4GjAaVEA7bii/tnr6sowcwGHvUA510boJQJ4IL7KxyIhglB7R6YmS3vuzQNZwyTp9AYJPyhWo3Ffk18gYCt2ZJdNoBkSvLgCQwMpxmIxvWR52kIxUEU86VuHdVdgEiPvHAdxCg9/6usGAwUGamDn6Qdm4PrEopFH2Jfd9qslNePXT4l9wef6fZL4S",
+  "size": 9645499,
+  "released": "2026-11-30T07:18:08Z",
   "notes": [
-    "#444 Radar 29.11 (#441) — `is` ilə toqquşmalar həll edildi",
-    "#445 docs: animasiya/qrafika kitabxanaları (docs/30 §4.2)",
-    "#446 Audit D qrupu: budaq təmizliyi, istinad yoxlaması, sabit ccusage, qərar indeksi (P4, P7, P8, P9)",
-    "#448 Dizayn skilləri: unslop, hallmark, anidoodle, papercraft + şəkil alətləri sənədi"
+    "#447 ƏDV DH: qəbz pəncərəsi, təyinata görə qaimələr, filterlər, yığcam dövr (30.11)"
   ],
-  "notes_signature": "K9adbrfa4Ya0VAGx+jRH4rvQhd36Q9SrnmCW+t+GVXcCwxARcSU1cAaziwDFhDHwyIluGVDc81jZczBTeR/BtuJokEwaqK0NJ6dgk1FJfS9b08kc2zOY6QEBewORz+NC341SlrGl+wql+IlLn/i1wFfg/NXWz2Iov8ba8ufim6sErDOv5EQ5d4le23l/ey9qzxlkK+z1fPs64O9dQUKIfNHGx5Dj1ofqyPmU4FbaZtSIPbZy91YXkyigaCd3qItmalIGx7t+zBd0pEIX1v5o8GatORR1DJM4Im9wbHartnovVYgtRvHdGnREpshtyqv9qpTjHhiI++gtLcD2e7Cs/WzyjZ+cg5jyeE+mkMQefZcb9pPY1lCoQwqtfJ4bWwRndqP8qpX2/ck8ZKTP+sjQ9NFA0TACY/qlZE6F52qqg/aQ6fHFjrraH0cZJRKR+0BFcHbQUl6lcXOLAffBGF3vc/0YRIkSmpBRr0eNKzQdQrtSsUUZYixsaFxJ+HDAbaFR"
+  "notes_signature": "mwc96fpok7qxpK4czVczqR9WoYosOv6HPalFbuEgZNN1jY21EAhOGvDJBSnKsz66VbP3w4HX1OyOaK2DGagGjk55UAu9TqOYuy1Su54QsYvxQ30iJEqCyrBjxNJgbapSbiXKY57Strp6OpaD52gjPXWEeLhXaOP57yv3vmQSg0kGQbOjpY34AmIdS1P2xSfix6lnW8c1i4wRUxDdb5gZOULzZs5zH5Y8SsTalzvmnj16xfSNyymhlLNr0txuFcd8Qk+swxkp9isnNs0e66unlUR3nMwgyg6u3mkEyuNvcr/mkx6cH9fX/Ex9ZHR2doXcKSxnxWHCHJAvQbzWDRftyIZBAxePrmrAJ2J556xx5hpSqGscCnGVWKDqMQ9C97+2Dc+6te/p7SXko8pv5Mn/sYe2aHRWNXmqTtA1BHJ8ipl9WLobSnYyYpmvHBXTvYRqCypUpfrAg8j7ACIvNj3VDLiHYd3WzjuJqEXRb7Ylq0x+vLNFvtrDojQWhCrS+OGv"
 }
