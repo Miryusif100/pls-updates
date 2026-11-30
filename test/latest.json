@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.241",
-  "file": "test/releases/pls-0.9.47.241.zip",
-  "sha256": "cb220231473bd7ffc0da3d639695066c0775d5d2bd42e3fbf04b73bbf9c618d2",
-  "signature": "sXBvfJQUK+6EXKIaGFhPMBPmapGPti+Kzr152n7vwWtfak+avXHbWLg9G0f4CnkwQBZ3YKxWWX+tga8ED64zcp22qHSGR+ExQ3WbrKOdA0RqQLB3EVAvtePh3pbNaAEy4AiSa36CGxMCiSuc5LrwDJDU7KUJqOOQ4ODdW3m0XPJkTLEX3HYuTS4403s0OpMJuwXK5I81QCrSzdqH4PVz4cTMusuclYYGXkxMfGnDOJzVRguqJ+Oqodwb/HE7bxen4PMcEXQbRoBIuNlB4ARG+Je5E/tZF6PiV6JCinIc0OCWwu6280+nn743TtFRweIfzrxJAl1fI57jyDF67aTeJok7RwetVfVIHgUGTHm2Eoqo1XNRJROB9zHETXb/klur/Zs1lo+qvf3lkkQ8QF+mMT1jrhx8lT6SFSPM6Q6yc5Yv+FBePt5oRqFrd/8zBpfJleTau+REHiX/KNg+hBz0+49rEhL6p6KytyNANs9lelZLY2tNUDajVJH2VFoitPru",
-  "size": 9664417,
-  "released": "2026-11-30T14:21:30Z",
+  "version": "0.9.47.242",
+  "file": "test/releases/pls-0.9.47.242.zip",
+  "sha256": "fa4bbe5638cbb93bde2344b8f7cf6cab0749507546f725a7ca585600391e2983",
+  "signature": "ZrTAEADTF4PuIeCidRznBSg+NjZM1ytNFMCplnmABYllYSXszYDlnFOEbyfBNIvt4aE2UY7HhKtOKh3omP7orDfoK0nnv0dLk2sogCS34qc+1LLbIHIxj1Cmg7AayHz+n/EQphUqrnqazs5vMaUcUIGr86tPddRO8e+8iWqnn9LDbDYMWE08M/X/3J2LGM8s/SMl0/YFn2VBkJ3dgFm7zhRHDocW5B+RWngapjbsVoYggs5tO18pDMEBVrtWFO1KVdoMz/VOjFIN6PryvSSDu9sNHA85HP3jflBfhrphrPLzNGzgiTM2fyYgaLmXEMKHwpuXBPa6XEY2ZQB+jWCrAv0T9zj/80NC/MJPo2bBbE7hEYNrtDHWN78ePykVx6eb7BBVjjyzaEZVbsi/0z1AAZo9cfLdZ4hR8vnq8V4B8KN4ZU0l31w3Nx3s3qHplns4ROEkTmKt63tJV155iLP4Zm/Xf74khghW0auN/lysMgVIWwkfT4QxPSBH9UACIwp/",
+  "size": 9664411,
+  "released": "2026-11-30T14:35:10Z",
   "notes": [
-    "#464 ƏDV DH: İmza gözləyənlər — Sil və portalın yoxlaması (Q-206)"
+    "#465 e-Sosial çıxışı: SSO yoxlaması dəqiqləşdi, testlər"
   ],
-  "notes_signature": "ob8gc8X9byGp5cRVVLA3poVBhBGgsddWmMNsTyrmrXSKoolM8vzrPeHWI/1cHjO0iIATXo49cT5O9SjDZQ7+Ga6COKakC4xiXclZmhZsazWl8YG7OMkZH1h9zOZk4OxUABIWvIHs0juuVronp+ZrUpZp6Bukmd2i3KAJyvSVpZlPhMpgWeNez1cGbVsNlbcnyuVuonBOqR0JMlBZFLM6/bFbGKqNKo5+Qj1iMqNFukmLkoufOiWuirsGTKAb1G9wL1aT1sSh0Egj85Zko07oY0GLKxJPlS7s9aNywB4kx4wtZkhQAjeAbziz9vPu7jb6R2wW9jwm1HB5GXrmy02xuJ5M6bCYe4rNwkdTU9XmDGQBC+hlnLn9bSgm4+SQU4pTM37Q9VzgEsTY9UkN3HJfsTaYQ0wPLPOv1MQf4p0Bv1TTpNPXhxEZO91QrwOBVouRHholWYXSqq5jKdcpYmbgojD0Dg0JalDAv5mV/Gzx65r81/uCwy3gpIn5EePyaR1r"
+  "notes_signature": "A8X2ba4f75dUeAwQKgeRhT0+qLMpe2DuDxABTDI5uZL9aVqlzSPwgDoNA8v2k8gN53YAB5yf4BBmwz/alYjTfXcHUYPNOzCU+JLWiyl/G402RZxaMKc8zbIn54yci1ZBqmkUAra4bNQQ8yf0RTcNEKtbzl0M9fN+jM+hXRwTmGK+HF0QYsau8ol7q9Z/ImNPKceAygWAuglNW7dokuK1hhZcsES8ytT6mozvDXt1KJDC77dhYZ/uAJKQdPg4u87KMmVGZSqrEQovfJvIlYMBU1OGpyHzfOFcFIu9K25/BmGxyDLXWEcp9hS1V5dtiazF3hQ2Dm1FMFx+ezfHMxLrb6JOiSNR0wOabaln2J+NeAHiIUM9oWMw5CJovNFg9w8JfdevWvy7W/1kw9Y+GKvTOmgiGeDWQIDI/TD9UBY++0ciTKq/6cwv/8fQVVLmB1rZmR3drV7I+Og75GW/Tcxs59KFmxnhAT8/tM47rmnmhEtRuwSFR+w9E30N5cihLwAT"
 }
