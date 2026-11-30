@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.240",
+  "file": "test/releases/pls-0.9.47.240.zip",
+  "sha256": "252e98d055fdf5625fa649f1682ebfc86a06539872b939cf42b5363794391fab",
+  "signature": "wtwp5UL8U50Yqrl+m6Ly4XODokhuA4VTWDRuPsivatZlJ1dEUXKm1z5FeB2JqM5Vf+lg/y8yY5FkNJ70SZfdA/duGpoKTI9EEA2amQVA5RW0yfN9i8S8kFGjSx1rJ6Tl8FgH0e/rfaSzhSLz2Z7035Jzy35ReKejqEKJge0o5AURi+USOcNHPohd5weRxcW15Sl+NIXcf2WaQcM3fei2+FBpaOAa92zJwULebS4RDunpGlNoV3Vw1Rg2XAyDXWCYWRaD4pTBNsCog/xDzNdC4Y6/2XZeab+1Mg1x7ZTnSiDgjvnlMmP+aRWXVfwJ/h+lQXlMefFPFC7JLI098JB0C+/lfss7rRhK20mDaXMs3q6xcCdfZUKHGVaDJPKVCt96ZMglSPg89iDU/e1r5+0xsMTNjzvguw58344TALtiLTIbR97VwiBVNt4rwqfZ7sbyIKQmJCISKF/glWL+UngnBuPAxdfoiBdTo0K3ivG0cJTcWDz6s+LpQLWjpFoqGRNW",
+  "size": 9661056,
+  "released": "2026-11-30T14:03:55Z",
+  "notes": [
+    "#463 e-Sosial girişi: çıxış və giriş daha sürətli"
+  ],
+  "notes_signature": "bg0uC8XykpUSTFBZN3zR9JpnoQHh3JppAgXAofXukm5JaKSMrdHB+iiA8DJ7P8GotxUq9LIBJdfM3w1KdFXcEQZbTlrnwMgdeHfS8EQlVa5RS5bDzrgBZ/a5HUMAcj6cAPbwpRVRF+6nDFEuqLG2ieBx7ugPzx+KPSZ47IlQqyj2bOiWm0dhCoADeIcJ+lVzMHt3QGacHwNHG2LYDeWyaEy65Fhu/Ql/urjIh/ihUA980mCmlloVbq+wiU2hBYgwsYmZMy70VdMmBqi7rptQzIHxVb0Vtng/zwmaaTFeMazL53FibSoS1l8lKcGhAlh7vl4ncyd27n2mNc8vS+G/E9Z7RQqzHwD6EI/uvtzqEaD9OOMpJxvNJW34+OfUGHAO02/BVKlBACVXJ9DbrjDE0JkJyLhOsLJT364GwWe48gAAcKJKwXsFsenYXWn2x9jYUiMGaRJBjtVhu5EReSiEbkObahF4wUILJ6gtpKNHh+MDtbwRzlbb9bEMLnQd2n0T"
+}
