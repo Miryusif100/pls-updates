@@ -1,12 +1,13 @@
 {
-  "version": "0.9.47.225",
-  "file": "test/releases/pls-0.9.47.225.zip",
-  "sha256": "4f0aa7f0d293f0f97b7d002436c8b4b17eb927983346a4f9ce15ab246e6853b8",
-  "signature": "J4ggn22vt3Yn8WrSD+J0bVWpQkYvOsjO8w4mvZp4Vqbynub/KStvj37kFWIH3wvEiXFIqf9lB5/Y1ddj4vjwqjWrW6cL/ShyxrICVkqcsWE8F6Cn4TkD5uf8XG1GtRBttkpfg1QPYbH6bptgs0PJOQePwcWC7S7LIVM/cA0Ppc+s1+M4AHToCFBJ772WHeW0/+IBEC7gDvllFG33UUUUfP/y68J6r/Oa68i+flCwlVcdKIVj61yDyw05yQPcGfzuMzCRuDctnNGTuJWUUakd4AmcntUXQhXgLXGPwkr7M0U6/lil0lAkWRU793JZF66rvpRidyxhrXmOWrX0eIkNkGp7mmTF/Bnyz5tnJf9hX6IR3f2rIJ5LzUb7Io43bRewuACaSsXmuFg72kvJNvcEP4ntdnp7hZvtzALJycDq4Ka6HOiTFKOz5bMLejo7h9nnjsPzyJt9uLfRWPb5OGCFgt+SPnDkES0CJIv49XX45ZXojhyYtlnSbq2bRNzfQx7F",
+  "version": "0.9.47.226",
+  "file": "test/releases/pls-0.9.47.226.zip",
+  "sha256": "5a1775c856f345d5b22e1a8c4dfd98216f407f93b28c75470f125d82e622073b",
+  "signature": "d+vNU4ww6RT8esnmFPY/XNc1/XLf+Htx7ZlvDBqjR+Q2ajMrlXAIBFvJvpwxalp6NLjMquImlfL1MxLdu/o1pSYkEv/Y40wjLGoSWPtg6B6/ok2Q6uS3PheU39w06yudyAzatvzS591KcV4OmdFZqARusQTAfeLQat6dPHsCMILK6nCZsKKlJ74ft7GdS+zSGz4JvP05uy/H2BEXrWL3kF8WQHMO4naAetD3H96pYY1PZqg1szCzFonZDwPc7CL4qfU17Q2LpnXhk40Gsydrkubipemx2MHsYe3Ujp0+DxOs4zne6c0FxKIIL3Kca0qGKSPryAdRmBLsqlAldOlMB2ITY/bt6YaSyoTAvVgWnTZzBcrzL79armO/3FT5vhq/x9J02DgLod7kfCMMHa/NcNipz4f5U8KuYVQsOzgnPq0N474fEQGAL99darOmPZ0l/Nw4mBFz5aLXeuHdOVmUa+V1qcuvU6Gs1ounXIq0igW2eDqCqmBPEnUHkJ31oIE5",
   "size": 9642973,
-  "released": "2026-11-27T18:27:50Z",
+  "released": "2026-11-30T05:04:07Z",
   "notes": [
-    "#440 Rəy göndər, Müraciətlərim, Nəzarət › Rəylər və İstifadə (Q-203)"
+    "#442 Dizayn skilləri (28.11 siyahısı): 62 skill + ui-ux-pro-max yeniləməsi",
+    "#443 docs/30: dizayn ilham mənbələri (10 sayt)"
   ],
-  "notes_signature": "iAkPwcX58LrkSu1AfWhqfDrFFIbGIQs/FWRdtfKAPBVyNsS7L3yPp6gOktNzY+AhibIEdt7u8eSstwrKU/5acigtXdEY0C4M8godeXBFGb5kOUcqag/EaHtTxD+P88OQzTRNYpJmfamhveagMMSLfR4eJZga2lBq4YbAPeo/e/79VN7KcTJuDkumaBrTPX8uRa6GeMnBDriZci5GAcMQFM7aP8y8Z3i72jgbvt41pDgfgTjqh+4BKTfmUFw360CXql9j9gnd6NnCKyYg9OB7kuHc+p3hHugyxSZ0xMreJob/9x72P/S+gAoAI2f9ETBmQaHrhqkCuzoTFaZfFYjedcHVuALn4IQS0z3bBjRJTjFYH1t4sSvn6DKg5RseD9GGYORMwAn4x/naYxfeLwBwd5MihYvINPNZHxaRlUouMVwim/1q0CKdvpSINIjzRhLOAIk2QJRSVvCW5Wsuri5fCsHbIPr6+13BhqZmu91EiBftD5QJLZFGNomA0xs6OHfW"
+  "notes_signature": "qR1XXM+hst+Ar37wzEQQjjXC4KYM9WwMgSBFf87aNa1pX7Rep0n/r4iKxACvnsmTLlTTqZ+S1gFRnr0YEa7wcNNroyMugu6UBnLjS3YO8w1ptaTbmZu84xt1lM6JpSf7+wEYkjg2QFE2l4XwcxqiUJERRq/nAtJzreM+dGmnoAsAIBQmCWbJsjRq0K7A0+02381siRQDV9mcosaYQUkCvdH0bfkgIGeWyPKEeQk2sIZ6lEm0Ul87XeUKMb5xMn6sJtfQWUNuOVzbcKsUYuD8bI+itxY5N7xcSQwgADnQvj1bJBwDRKXg1a4YEc4f/GcsbvT4VNonZmiw+tsjiQlz3HgxHuikxcQh0KWtkGaMhLhSgfgYiAHe/AF0v6KP2g4rTZyZAvJwXm0K9LW/NwzVf2L6EaEho+0V4HJCjhRBQtchRJQukMiFCKjW2CjDFImNmc/Xc18IWA93pNGugXJ8fnBnzSdTP1OOBvkxv1yTTAIKYovYRmuqc7DGIwPiyw8E"
 }

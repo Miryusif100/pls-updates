@@ -1,0 +1,13 @@
+{
+  "version": "0.9.47.226",
+  "file": "test/releases/pls-0.9.47.226.zip",
+  "sha256": "5a1775c856f345d5b22e1a8c4dfd98216f407f93b28c75470f125d82e622073b",
+  "signature": "d+vNU4ww6RT8esnmFPY/XNc1/XLf+Htx7ZlvDBqjR+Q2ajMrlXAIBFvJvpwxalp6NLjMquImlfL1MxLdu/o1pSYkEv/Y40wjLGoSWPtg6B6/ok2Q6uS3PheU39w06yudyAzatvzS591KcV4OmdFZqARusQTAfeLQat6dPHsCMILK6nCZsKKlJ74ft7GdS+zSGz4JvP05uy/H2BEXrWL3kF8WQHMO4naAetD3H96pYY1PZqg1szCzFonZDwPc7CL4qfU17Q2LpnXhk40Gsydrkubipemx2MHsYe3Ujp0+DxOs4zne6c0FxKIIL3Kca0qGKSPryAdRmBLsqlAldOlMB2ITY/bt6YaSyoTAvVgWnTZzBcrzL79armO/3FT5vhq/x9J02DgLod7kfCMMHa/NcNipz4f5U8KuYVQsOzgnPq0N474fEQGAL99darOmPZ0l/Nw4mBFz5aLXeuHdOVmUa+V1qcuvU6Gs1ounXIq0igW2eDqCqmBPEnUHkJ31oIE5",
+  "size": 9642973,
+  "released": "2026-11-30T05:04:07Z",
+  "notes": [
+    "#442 Dizayn skilləri (28.11 siyahısı): 62 skill + ui-ux-pro-max yeniləməsi",
+    "#443 docs/30: dizayn ilham mənbələri (10 sayt)"
+  ],
+  "notes_signature": "qR1XXM+hst+Ar37wzEQQjjXC4KYM9WwMgSBFf87aNa1pX7Rep0n/r4iKxACvnsmTLlTTqZ+S1gFRnr0YEa7wcNNroyMugu6UBnLjS3YO8w1ptaTbmZu84xt1lM6JpSf7+wEYkjg2QFE2l4XwcxqiUJERRq/nAtJzreM+dGmnoAsAIBQmCWbJsjRq0K7A0+02381siRQDV9mcosaYQUkCvdH0bfkgIGeWyPKEeQk2sIZ6lEm0Ul87XeUKMb5xMn6sJtfQWUNuOVzbcKsUYuD8bI+itxY5N7xcSQwgADnQvj1bJBwDRKXg1a4YEc4f/GcsbvT4VNonZmiw+tsjiQlz3HgxHuikxcQh0KWtkGaMhLhSgfgYiAHe/AF0v6KP2g4rTZyZAvJwXm0K9LW/NwzVf2L6EaEho+0V4HJCjhRBQtchRJQukMiFCKjW2CjDFImNmc/Xc18IWA93pNGugXJ8fnBnzSdTP1OOBvkxv1yTTAIKYovYRmuqc7DGIwPiyw8E"
+}
