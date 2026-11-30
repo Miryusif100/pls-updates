@@ -1,10 +1,10 @@
 {
-  "version": "0.9.47.139",
-  "file": "releases/pls-0.9.47.139.zip",
-  "sha256": "799bc02f6389ed4dce5ee373fc22f5924583c3de746581cdaad170fe7c6a6fa6",
-  "signature": "qyhKyBR7EeOv9rVmNWZ4IebezwoN2iCoWRNfq1ZlwCLoprpFkNQ7HtERvsUTDfLtPIVKzL1BUuwF8iw29OTSz5sKysJcjVxLFb9lDYNI4HI24gjGL93eyrm1FNBaX49sqmCDUqkMjiNmsAWsSPI/SeuhX/Bst3qB1yMwgFTQIQgES9tjeIOAb4HCDqKPFtckHXD/TLA3LXn+53Z86PpfvtqRTgJ9x+GMg1VQUtIsLZ6iLahPVOYxX8QkqddmdBwJVbYZGD/x0qFgjNIAKvyAsZGYYYw9gVcWTqNYp5SnehiYfCidP0kTWSR+Uw+RfIxnG71eCF2Bc5uHn7zYdq2XDg1yZcLyCCuMjwxcSfixEAUC2E/ASW2Gl7HE3qpKRVLC3RXjQuFAK9mP+TjuJQzSqDy72G78ni1cHIIPkJofDnk24jkLSqzWMiJlYszUM8+WkXkiRKhyXdgM3u+nE2aGElQswr5Y/EzVYIreLu6KY4H22JQ05lzOUkNLk1sGSick",
-  "size": 9436465,
-  "released": "2026-11-23T14:37:28Z",
+  "version": "0.9.47.226",
+  "file": "releases/pls-0.9.47.226.zip",
+  "sha256": "5a1775c856f345d5b22e1a8c4dfd98216f407f93b28c75470f125d82e622073b",
+  "signature": "d+vNU4ww6RT8esnmFPY/XNc1/XLf+Htx7ZlvDBqjR+Q2ajMrlXAIBFvJvpwxalp6NLjMquImlfL1MxLdu/o1pSYkEv/Y40wjLGoSWPtg6B6/ok2Q6uS3PheU39w06yudyAzatvzS591KcV4OmdFZqARusQTAfeLQat6dPHsCMILK6nCZsKKlJ74ft7GdS+zSGz4JvP05uy/H2BEXrWL3kF8WQHMO4naAetD3H96pYY1PZqg1szCzFonZDwPc7CL4qfU17Q2LpnXhk40Gsydrkubipemx2MHsYe3Ujp0+DxOs4zne6c0FxKIIL3Kca0qGKSPryAdRmBLsqlAldOlMB2ITY/bt6YaSyoTAvVgWnTZzBcrzL79armO/3FT5vhq/x9J02DgLod7kfCMMHa/NcNipz4f5U8KuYVQsOzgnPq0N474fEQGAL99darOmPZ0l/Nw4mBFz5aLXeuHdOVmUa+V1qcuvU6Gs1ounXIq0igW2eDqCqmBPEnUHkJ31oIE5",
+  "size": 9642973,
+  "released": "2026-11-30T05:44:27Z",
   "notes": [
     "Sənəd rəngləri: palitrada eyni rəngdə üç seçim (Xardal, Kəhrəba, Narıncı) fərqli tonlara ayrıldı, «Narıncı» → «Qızılı»",
     "«Təsdiq gözləyir» statusunun mətni daha oxunaqlıdır",
@@ -533,7 +533,18 @@
   ],
   "installer": {
     "file": "installer/PLS.zip",
-    "sha256": "f16f47bcc0e0902a46e3fa6ad02773d1fff765153fcd9ff92134eb6f51b85771",
-    "size": 9471554
+    "sha256": "09df86823dae1fe6175fa7ffa4e9715818bb5ff1d93dc243ee0041855d09de08",
+    "size": 9677905
+  },
+  "rollout": {
+    "start": "2026-11-30T05:44:27Z",
+    "hours": [
+      24,
+      48
+    ],
+    "percent": [
+      10,
+      50
+    ]
   }
 }
