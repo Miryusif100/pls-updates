@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.242",
-  "file": "test/releases/pls-0.9.47.242.zip",
-  "sha256": "fa4bbe5638cbb93bde2344b8f7cf6cab0749507546f725a7ca585600391e2983",
-  "signature": "ZrTAEADTF4PuIeCidRznBSg+NjZM1ytNFMCplnmABYllYSXszYDlnFOEbyfBNIvt4aE2UY7HhKtOKh3omP7orDfoK0nnv0dLk2sogCS34qc+1LLbIHIxj1Cmg7AayHz+n/EQphUqrnqazs5vMaUcUIGr86tPddRO8e+8iWqnn9LDbDYMWE08M/X/3J2LGM8s/SMl0/YFn2VBkJ3dgFm7zhRHDocW5B+RWngapjbsVoYggs5tO18pDMEBVrtWFO1KVdoMz/VOjFIN6PryvSSDu9sNHA85HP3jflBfhrphrPLzNGzgiTM2fyYgaLmXEMKHwpuXBPa6XEY2ZQB+jWCrAv0T9zj/80NC/MJPo2bBbE7hEYNrtDHWN78ePykVx6eb7BBVjjyzaEZVbsi/0z1AAZo9cfLdZ4hR8vnq8V4B8KN4ZU0l31w3Nx3s3qHplns4ROEkTmKt63tJV155iLP4Zm/Xf74khghW0auN/lysMgVIWwkfT4QxPSBH9UACIwp/",
-  "size": 9664411,
-  "released": "2026-11-30T14:35:10Z",
+  "version": "0.9.47.243",
+  "file": "test/releases/pls-0.9.47.243.zip",
+  "sha256": "da7caf3db20354f3b5eebb727fc00fc6d3fd5e117795ab6cde77a5739ef4f9ed",
+  "signature": "M7CxQaVU7v5H8UEzZVitW6i96i80LiBZq/XB6YSx0T4rY1WD1YlmYefEr8nN/vK0tR9/LfiwFHYczThXtDAfI4+zmeL3igYWfi4J3yXbUyCfAppi6ANW8hGkQDhNpoo8zJqU6/7iGuBysQvJ1fExuqQvHqTD4/6njFVWyrWu6hpw3qkKYGW2GXjpq8NguXWIWCcvsDgb5e6mAYQEqF6WlPJu//MfcpFgfP1qh6d8EjMgic3WpZOAaDI5JD5n7QgDyUqCA+fi9ZOhsMYup9LhCO0oZOL7EQh84DPUE94WbGZhWsM74TUNazAeGnAVLRZSk+DhxeRzIWdozJOVSAofLS1PTn1L3fK5Zc5BA0r9laF+57YWwJWU1+QT+cepT1KHGF9/SlYpFQ0icWtnddZuT+h2I6xhB9qc7RnWx77ry1kVw36y6d234goZTc8BMHsS4fnWoPMbq4LIseon0weT9DICZeDX9LjSJFj4R6DPomhWvUn0/PME/yX50sPqU1Lu",
+  "size": 9664892,
+  "released": "2026-11-30T15:06:30Z",
   "notes": [
-    "#465 e-Sosial çıxışı: SSO yoxlaması dəqiqləşdi, testlər"
+    "#466 e-Sosial girişi: myGov-da qalan sessiyadan çıxış, müəssisə siyahısı gözlənilir"
   ],
-  "notes_signature": "A8X2ba4f75dUeAwQKgeRhT0+qLMpe2DuDxABTDI5uZL9aVqlzSPwgDoNA8v2k8gN53YAB5yf4BBmwz/alYjTfXcHUYPNOzCU+JLWiyl/G402RZxaMKc8zbIn54yci1ZBqmkUAra4bNQQ8yf0RTcNEKtbzl0M9fN+jM+hXRwTmGK+HF0QYsau8ol7q9Z/ImNPKceAygWAuglNW7dokuK1hhZcsES8ytT6mozvDXt1KJDC77dhYZ/uAJKQdPg4u87KMmVGZSqrEQovfJvIlYMBU1OGpyHzfOFcFIu9K25/BmGxyDLXWEcp9hS1V5dtiazF3hQ2Dm1FMFx+ezfHMxLrb6JOiSNR0wOabaln2J+NeAHiIUM9oWMw5CJovNFg9w8JfdevWvy7W/1kw9Y+GKvTOmgiGeDWQIDI/TD9UBY++0ciTKq/6cwv/8fQVVLmB1rZmR3drV7I+Og75GW/Tcxs59KFmxnhAT8/tM47rmnmhEtRuwSFR+w9E30N5cihLwAT"
+  "notes_signature": "pesddZSHy1t/+jzgEITLfOjMh2ZBDt4EwzhpR9He3iaWmbQniRANLwM0zrZXlNk8SwJS+9xCeDxihSqI5wLuMzq7kwF6E/bH3gJDO9LZAVIf31pNejIoLJRM9I/CTTXWzq0aKcSIgXV/NlDYFnU6eZS+9RUtCv3ABbsgqDM4G+moUxr6couJ+2yeen5C/Hyc+/G+ZMcwGQ+46UdqijpCAzgLwqh3ClI85HnEuVPeswdzoJQNTIFrKg8rcvn+qRe2ugy2IyJ00PSK6mXHMvEEAm1exsoZ+DLPd0mfjD627w/NSgW8NkroUHXtc+nPW/1+0QZtcl0MqA9oKEr+wnsqUrqVKy4B9IT0wxGN5wZ8K1gkhICp0f97TfxUXdruu08ZTCEkFWgwY13Kt7FKshwb1UabopO1Q3NIFJmjPzYOtDrUKVcYS5nmV3AhTAOyS3MUHAyeonhQQ4PBZ/Yop8gA44m1gM1x1s4DM8lpEVd/5v60hnyppb55r6QivcPbx8Tv"
 }
