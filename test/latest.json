@@ -1,12 +1,13 @@
 {
-  "version": "0.9.47.229",
-  "file": "test/releases/pls-0.9.47.229.zip",
-  "sha256": "38e5603ec48315cee2c6d7e817e152ca03a68566fd7701e610b5dd55db2e5e5f",
-  "signature": "evUoKFMufU8Yr8W6i2MZhWjZHdsJDsL99OWAZvvYsn0kfevqn5YOTbH+MwEBgnI+iL4usrmL2WXQRw64aJKip7mSPPwUprbQEGnReQ1SmFWTy/6TwLwJzcqo9ZYFLpc19OUCdL74c4IR7At4LZVeLz8ISgxU0YsxYf8MXNbsMMMI5zCeYiRQWKxNzmDRa19EnoXG/Px1BU3Q3rkwqTWry4mnkwPh7oYZmYAqroflQZk27UEuDqMrZDjq+plHSysWTyslW3l/T0PtrgGKXnrnHkGrgPdtdF1I92NY7vqndBvTvhFkpyK0NGzlCwjM5y3ndF5DHihYc9HrH9wTjFFtXhcpdkLu63uMcIk7R/Rn34Gc8jqJ8ZEUXLGXreAvjLZYyxm1SC6+daez1meV6beq0qdmjtrDm02CQ0NHj6HV21kYkATKxni/UCMuLjmZQK0BVpi4RxPGO+5b3qsaJvj51iCMiowCDxQtj/bPiq1HU9jFLxkW9Dc+bY1D74yCw7Dt",
-  "size": 9645657,
-  "released": "2026-11-30T08:49:45Z",
+  "version": "0.9.47.230",
+  "file": "test/releases/pls-0.9.47.230.zip",
+  "sha256": "559c4ce0201b57c3b59173c4e0377851a415794d05e1774e27f964098e7742c7",
+  "signature": "qBMldFHXteHxyPjAlrRBeeyuwT4cL/uZIGt5BNCMKxBQJnlhkpWHHTdtNuJDfiOoJ6UX+ICfaPJQMurTdWanAmH9ai9bjsfqQ7Yp5E95wL1Pp/P7T4ocI2c/Hrt/AJFN+iW0irxlfG+fw68OT2chSOEwO3tyci6mJ4o1kG/Hn3h80jDt0QHdkJLwCESs04WTfBVa9U0/M2qmr5LW6OgMKVz0y9U6JNloobBj+RGCvUYcLB/evXdocPG/b09dPF88jpjISwiv90bPF86Crg27PTrXys5R9k6PjzFCpzMjfIqG9MPxUwYOf99RT2hRehCY0rlNZl71oXHR+MUU+47M6dKdAY2d0y8LnhqxqPpE9IPoyWNeC8tu4QGQ/kZzfzgTbPKcnAoHsIUlh2T1Qtmqn1zfsGZqwkw9hmP0yNglq1RLAM14jIzo2xFrgUFD1KKtVphvw/HAcrJuIltR7OatncyKbNr68Ylr+5aIHhAu/ZlZsfoRVJ3WmQFk9EwHBUJK",
+  "size": 9646141,
+  "released": "2026-11-30T11:47:07Z",
   "notes": [
-    "#449 ƏDV DH: menyu maketə uyğun, borc kartında xam vaxt yoxdur, il seçimi yalnız hərəkət olan illər"
+    "#450 Audit P5, P6: bug-bounty skill-ləri silindi, CLAUDE.md-də graphify və token qaydası",
+    "#451 Məktublar: sabit il həddi silindi, ilk məlumatın ili portaldan tapılır (Q-204)"
   ],
-  "notes_signature": "beayIeSa0JE/j8h6ApKFNUmfjwR6cs32kjvana1CVbydLIVlVs/vNjb/n8KxwN608JQ7sJAPOpVgYIxB+zV9rP2+bd8mnmmp+5fx/mE0ePZDPWRYE4fVYjl57aUatPEGbz3mldQU6CD95lqtKI86YEmVeg2NuYxGLzirkNuTcfODZNLfQjMBGm+TR1ttm9dO4oyyZnFBEcXHmJyg1LuD0jHrZEDBwxJWqhuPs2AsVV+y/ub/cpKn6xJNJQ+fevibPVVIN21u0bKBjLG3w4WcS7qyPOUOeH9snXJj8zJf24N50JRxXZ/SoLTCHbuFJaDyv39oKwgNbbqzIy8qLrIr+aGPhwUoWmRRq0zZvyYdZm8wuiQhBMsserRrhNVpwmiTvA6ihkYHYyV9CN7sJYQwy1FOS355d5DVPX3gkGXRH1YZ0Blppal0AiptJJL4BB9gOikJjSd5ibiTo42z5D9vs5rZfzh75RpNM3Idkx5DFi/+k9q37yGhOVVVhz0l6Urj"
+  "notes_signature": "dqamyoXWW8+Zcc00PaqxSPKoePrqQpLXEJaPFeZbfWcHrQ74X3mDVOWUKMAlJyUz/zZPJeMWRbEMMLfk2VQZlRBmHB0A+rA9/7yUxxJIQ4wHkYm7IKR4Ewjl7TQ2hEwiL9jBC1Z7ugO/yb+4YptrRi7vL0p2fbunVFfPIG/+l/eJ7IkQOcaQqARrTxdzFxQ7SyeVq2iiA5nu4mLMIXGefvpDoHkVhYK4sVfdt5L4CbQ14Mq9cGS9rveHBk06BTaI3cL4F0ShZtd13zNWgjmbBAqfFvkluF3iEUuDGhP0QFJ1CGihvXMVkmaMwv9D5yrSjlKC16p/E6UrQ7UgkZpa71vrOib/170YqwOgznH4T6i3iHyjm9HR4zNJ+Ztns+fw6Th2tkBvfwrGzk2ea67YAHA27MwY4STwUwIvxQG3PtY870NxEHCOr5aDy4goujKG2k+kWHraxvYrupJsZqRDwqpAz/GqweNlWpwR/JeCMaqZmyWkfADRYzn0kWJwLm7W"
 }
