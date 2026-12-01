@@ -1,13 +1,12 @@
 {
-  "version": "0.9.47.245",
-  "file": "test/releases/pls-0.9.47.245.zip",
-  "sha256": "689bf886492d02fbd4500cc9fbc20990321080d3868dabdaf095c0d493c19742",
-  "signature": "uujv+AiIeW98I2j2bW3y9SJF/tC9Y/xJQMDjsS4fbDjGX39xn6CmCrahSbVn7Jv4aU4oF5nakCzcLJbiH1NTYFTvP1yOQ/z0AZ6JdVYDfMpPLGjZVBdMeFDcR+LU7tRPyGXBTgLWtBACq3fHdAXE4oJV6QbiL+WqoTh9H4GFw/S6DSmiZS5sB3U4s639DVsB0yNmg7bSMRWneVz9EsbYxF5SqxlJ2tLRWAuDhE8fF9VO8RGMYEsewIgKzcZBAqaeST3z4acGMbhKcqz4Qv8HttwjttOvnPASG9Zi3jt6BcYA4nyYXP0fYIBUsBky7jvf/ZJaF+3Vy/iw8mLpH9t9Ra4PPGK0uG51bE45apkE3DSPL+kdp77ey7XZxtbjVYNo3Ks+Hq+OCq/tV5QGzehOos/Agk4eq1/Oq+PSwoJWx0nTwo+mPTKgLUub156DMD/Zj+wbhbpgg+c3iaMGWm1xYPQmwuOa4uzh3hzKTDyLbuC76TAWKW56LO9AijY2vEL6",
-  "size": 9670498,
-  "released": "2026-11-30T19:05:57Z",
+  "version": "0.9.47.246",
+  "file": "test/releases/pls-0.9.47.246.zip",
+  "sha256": "8e8b9f5deb4875a1441b919a328b105980084344f3d4e99033e5700f1b68432a",
+  "signature": "Fuo3RUyVOQ/mXE9o0CCDqoPIYDVOAX901yIp8eaUbeoznlf42QZS+ZeSeKH/QHNqO2+9JzojbzoJld+wC7O25NGWz7BWcfZKkPRFxTrdJ2rsWJmgqKMfoaZ0HxN+pOytGIX/0JcRHCDf2YYmFDj40zJtFZSrzFABlmIGWwKuWZzFLbnZ+ZEQ0GpwZ8ERr49HgJEEz+mtfZI0aHVAfAYUgNi8bZH/KuFq7k3/2YdzJp54fuQMHc/l3vGfrFAdutGKiWU8nUFsxvwCmJ9EPFPdXLFMw9tnhD86RE6PYRIf5fjipFRNN4FZsqQZBAM85v/kfJEAY7KfjoEInWFe0WaaZGrYJYjs5DQvMiQhYIYmtodGyTml8jGYzfzxTDn+kO81T26Yx66utxIcV5ukrRiIHxt3gfqa9eIDdalbpVKctn412IVZpnSl3cN4Ut+t/fVKRYDwjRCZVf68IF/zOXlKIzkwnVS9jDinvB7dVS0Ava0jsaENLMcmC1SMk7ksk0n6",
+  "size": 9674725,
+  "released": "2026-12-01T07:02:25Z",
   "notes": [
-    "#468 Alətlər: DESIGN.md, theme-factory, Playwright MCP (X paylaşımı, 18 alət)",
-    "#469 ƏDV DH: PLS-dən ASAN İmza ilə imza (Q-207) və «Son köçürmələr»"
+    "#472 ƏDV DH: Qaimə və Avans ödənişi maket v22-yə uyğun (üsul + 3 addım)"
   ],
-  "notes_signature": "W6gRmmE4WvGIfA8BxjaRurDOCrRvhVvZ7PovmzC+hUUbImHtz14Hug3chMtwpOxjQ+QeEhl6V5Yf4wotveFz3DyLls6EvxyG3ZOixAHn9SaSF/1g3o13ecYWMr2GtklGD+GKg1bJDxN1RpJXm2rKnNr7kqdscgL/f1btbGhFiY+KyMZXMEim2y+SuNClA6xxEw+at5H7hGSuO3Ro4fqNpDvNRbP2jB5eJ1rEJq5qvFtB8h6J1qZslaDKHtLIh7ULSsjR2rL3bBPzjgH0BJKGWDgoBIt3Hxg2ChmmeztbF1fc6AKa9JWCXiX9z4uQm7k4W6nGL4QhTErIBs60Pt3nxShGL0xKPMMILr5js6rDlmRr6vr3Ga5RKrdFTa4ofmd2f53lMyK1OdpOwAyWopDk6fbMdDJB6Pya8nQAbefydrdErbiDaJuYCU6e4IBq+BhN+55Vbtayj6r4SaTMoOcDlkd6qGyfYMVRVByJSBe+hIaB+BpRKTBnywmuwjP58CSS"
+  "notes_signature": "Smzo3U9YtML9yA9eZ7snYec5vztzEPCdZmGeF3o0wa6tiPPKR/8yEmbnV1ih4+5s9zSyswccXU7AjFDm76E0ClBmPAWdZYFN/7GIPJqEwEHWI+XOnZK+szGuWc7SpdIGrGmGYajIZhi1/BI/YTDd0nUGl5fRXTBVLf/Mx+IaftJkR0B60VKLXzZuxRXLMSYGXlzJR+iF42S4RnEQMK57XdWvNj8SbUPccdIDB759mNcyc3j+9xpozthZ1cyX04oeUFUWo5TbI7tPjDsdsun+WgYlBgTy/VJU5PvKPXxOfDvCuaHxjVhPLHCgwFtXLHXYg64QOeCo/OYMVF8ChhZ6I5xM0LA/XTwBRbxDZFuTj8l0kkyK9j38aA6pChhWTRfUTRrkMou0y06ZZl1YKWIAcJG6EZKBe5zG5jcRIx8vS2TYW+ftFg32/CGyxygWejQkkZryzLz3takfoQE9MLCdlES7GGGaNvhDR7EOe4B5LJK2dWnX9xuR6W+fYxPRnRYY"
 }
