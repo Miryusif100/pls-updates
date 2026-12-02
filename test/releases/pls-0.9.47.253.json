@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.253",
+  "file": "test/releases/pls-0.9.47.253.zip",
+  "sha256": "96fd89679d0e3c1c600360b007ea35cc4473488b6fefeaffa6eedcfd429fc455",
+  "signature": "KbUSHUJZ9p4mIuvlACpga2mxDkXRBEhw5FhdXbjWVteivawK4PSuHI9NqbK0d6t3/FmDFrdYvRNEFtmVklIe1XtOHeVKsJI1PUhBg4YYpSEopbT9thY82gCjeDWMy9+Mp3Mo6KemQY7hbqL3016vzVbcHyCyM4Ej0v7N7ezCrw0k3IPuh+Ul9XVcH4lDESzI5xsoDk3l+o9beNOm3QhZdTsGhPkokNGAFnFnE/zzGb9URLuXRwcAIjK6WoQw/SLLuIufLKO+K9sUj87+P/vUmFKMpq7hdDNOy/ySBba4trp+nX4PuSw6IDMNg6gyLtGKbOhkDi8dT+t+usHFX2KG9Gxp4oKb43KaWV6KwKKRGfPYGfnLk5nH2zT6Pf8nle8n1no+DH/be9LWCgU6FoUeFBhEtPpUAIH82Um5/YFqr5DYZ00H+hYxFIyE3+ya8GaoHps3rvuNZsbWHplI1NO7M7JE1hkASdc6C998zVLlj7Bb6YMtfxZGrTekPC0/hnJG",
+  "size": 9665107,
+  "released": "2026-12-02T09:14:45Z",
+  "notes": [
+    "#479 Üzləşmə aktı sistemdən çıxarıldı (Kontragentlər, Kontragent dövriyyəsi)"
+  ],
+  "notes_signature": "UCbOHw18rzUyhHF+qe/ML5S3WM18VrK9SKlQM13b80M44JnVLGF0CVl0ybt7ys9WotaI18NtjuSndm05iZV69sKO8glnHBEmpPjEkehnhpM842dEOJB9+YrrIAKPcQOaD5iT3b3xzlFWei6OT04IAiaOGNJ2eUErJLxHuHiwgBXMpShY5i5KrColjTem5dGYYz4dlFGpelrE//TzPKkNkxaqqLixX68AVIvfBZHEaMAT7VmZgFO/d2rwbm4SjoQ9gwoGssSsycLdgzjpgLZU+eXN5oRxHg2U+aI+KNHzRzUl3DQ59iZXFwjwZZDu5jw5EZfS8AarB0+lYbufrN1NFa56V2Vxsj/1MY3Ulc+AvqlAfGOzceMxrAWgcPhnBwVSxAHW8GNcF4Y460o9aDenOknQRiYRBVo9au5l0uRM7Ph5u7LZKx085uZuF6O5SXnNA9ZY4AKPIyHlB91bnT7N394CvS2gwnJH0P1uGlZuz9Kgf1QI+cxM5a3cSdjrg6F7"
+}
