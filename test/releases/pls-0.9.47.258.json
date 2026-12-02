@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.258",
+  "file": "test/releases/pls-0.9.47.258.zip",
+  "sha256": "6c08d04ab8ea4a7e9947fff5f1805cd9ce05488f6e01415de2cd79ec525e19cd",
+  "signature": "OkwKEp3fHJX3KUtaNT8XzQYUt/xPUDPuUCRyWL2jD4jDLRk3qWX+4r/WVI/tvh9UQVO7OYDhxtLRFCqKxLK8jzS7iO6/93nmvGwkUuHelw/i4FH/YfZ/D1Iwuh4f2j9iFIIa1Ik5X5AZi7Su+tiBEAhgpt5i4SVTI2mWT5sKQKtAldghD5MDnh5AX4g3Mg3z3In1wIVz1STOgZGs10JoHt3ycajJat/yks9c6FAsC5EPvUvu0JN6mOOPiapsZpj7Bct+gRVRipIfwJEHikRG3RXXnZPWJk4ckOkZeYrUhY3swdGM9X0kTPKodjYZHVlfziiP5DQ3uq2XeTr6NHC9/beu7tZMEbY3SekqPjlXVtm+uzk7bmd2bTNdXLBUaDu3fShNDhBOBNetpnBCpSkrw1a+E6Keod1RuTbQQZ+iZEAxoGkEVt/cvzFqVPEXwPo22zoogcWwJ9e6lFNnQU51ACqfDAbN34zb9xwfkCBCGu6nqjjt3FNz6thiK4JwYVlS",
+  "size": 9679485,
+  "released": "2026-12-02T14:33:55Z",
+  "notes": [
+    "#484 E-qaimə: EQF PDF və filterlər bölmə rəngində, qovluqlarda yalnız PDF, seçim zolağında Excel"
+  ],
+  "notes_signature": "k12VNvxHO0WV51zacsc+XPHP8n529nXgJHmIIaQzrGevETmvNjdX7TiFMJ6TvX4qq8YkFmAB6L7rin5ZB1ahZ7jihdySjR8Gmo+kV220/SldQepGl6QyqEKqldHm+Gw49ApSYdGbBPvxLN5SZqq2MTalYvteJe4v85hxBZR5lF9ZdjRD4UpTC3r4WyHYiRVJ1buUKMrSorIhPwUCiUvPU6gxb/4TD9mvRIrCeowvhnMiYPazAt1myDplTFpIJAyIjY2W2ab174iTlTVrbQt5v4Xp95p5pkek1UnFAirOY5KNZn8kFrcq5SjpV9aGXp1XIb7dw0WJCI0Ic+Fy+lzRire0uMndrZmH0ZXHy11C7wPEB87uWDTY9Yv5uKbySrZjyOJ4LHNyRhwQAyzfcCqH4EKNuLqhlybumiIBKoh8GlGr1f5Z06D6A8L4POg+4WOy48WO9Rs8J8xTL65y0YTBGTfhXOuCTvn5tmXQAMag9romHm8dffxKo57oK2W0vK+/"
+}
