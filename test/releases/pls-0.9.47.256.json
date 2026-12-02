@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.256",
+  "file": "test/releases/pls-0.9.47.256.zip",
+  "sha256": "6fe90e14142ab2dea0c78664b4495bf90777c36338e9e6a3a90c81503b0a7680",
+  "signature": "aHK9hn7RA7DVy2Sn1JVa0I2rmAiTsoanzO+Pn5cgqP/sgngmUawLzPt+tG5xRZ6WNwc0A/rylZyYN2N186SEYkFryWvpfRPIfbliykfpfPPmWs0QI3b0lL/tFNvatTjrtWFCscp3I50oGJ2wNis2+81gGOVWGKjt3i8gZWHn6MHMVvhhV/vAddKo+Ubcqn16+duyWedOZdJYAaFl3X2lyjfAzgxHJdyYQl+4voY80ZdT/JvpxamWTvArc7nLbJPI+q3FptixBjZ7KW79dKGvv5e+6EoQrnXpnV0Ffoa+sA/F0APUXKRUZAHhlzHQDy/STNm0OCygFm0X71TUjtD28OLBgVBxF5aYZP5jrR8KLZSBUU+UF9xfw/OUSR7ekxk8Emo9VnzNN/CN3u273UULap9WqSTd21VHdb9gg8NccVSZTQ67Uy19mPhlu7vW0Q7BUIj7aNX8b2qDzKctROaMwrRTTGF7/rsghrkotyKD/CnxgzREzBoD61WAZdsSjD6r",
+  "size": 9679253,
+  "released": "2026-12-02T13:25:02Z",
+  "notes": [
+    "#482 Kontragentlər siyahısı və dövriyyə auditi; Q-208: qüvvədə olan bəyannamə — ən son təqdim edilən"
+  ],
+  "notes_signature": "DCLAvYH5YOxP0ndXQiXD2Sty+FB2NAhuyohSFuvXfBc8f8iinIQbYdmbstHSMTuU2/6U7ODRFISvr5kzYcMCneMiJUD+elJnLBovzKREOuNZdFsSJjAazFTyS2qbl0JF/WoOdc97x96SucR0xIt4DFztfoTC7BXEyMjlWX/mCVsYCJDcaz4d5os0Oqo4gUyI0WIYWlQ/CTUNlRmk57Ltkfjou7QEh/yULSzC7Ma61jgHHwbRBNiRhjDf04+bpRZ9l+Md7qoV72oyDG6+rNMVte8kICPUKwiFcWsnxvvLoZwx6amiDc5aimszbrYb6h3v2dbzK0KEVjYargdEBUJq/uHwni4nzZq+FAdyni+DzKcJGitLPUPvhrPW2oNhnvMvlmlLrtjPsUOeigMMgJTbjbur3yhkeH6jMUcHl0AZKIFGAh/YsOkciqpoP9mbkVqtSS4KSokn2DibBbg9T+fivWmJbZ233cTT34VHo9elCNb25a4W32pvRBD6KBaT75kJ"
+}
