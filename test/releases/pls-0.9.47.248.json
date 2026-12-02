@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.248",
+  "file": "test/releases/pls-0.9.47.248.zip",
+  "sha256": "48009bb1b7527702277019139eeca98c2d09f22a40be387f3feebd31b3de20df",
+  "signature": "PNqQSvIVMji382i5JPq4KMpZXOkwiwQiOnxxvK/vbFSma7uuQJ7gd4HpAOt8vhva8PvPsl18QWS+9oxQ7nF/oZpobQvri8INevYJUJKjmvgWCSPoHTx1XuTgkaw5x/8Do6kvuek4Rmhn7c33D673D8GaFQbp6dYFMOeRNbNDVM6j1gFSK56ofJeSFPxCEHGfFb5RwgsbOVXR0xrcUTzVAfFvnL1iFMOpKuj1plVs2SKLvAAUJYzZkG37buAK/boWu1bnOengvmWtw9uVSfDjeo8O2cSaY/QZm4L9t3bPKQJxK8a54uwVMUPrmQeT3oMkkh0yr69WJwutudXjyDyKELxh2mHHVEPi0FVLbsWpLV+3yWKNVtxjsc9/PkOdbpuHvUOs6gmPAoKQvdWI+U4jCIRjhk57Fhv5QtfW0SC/gwrnJNj0PejfQz2CtWD5hny7U6pgIEbBv0QERnTMTPRjiQITHnB+t06jiftU+PqPUjYUr7c0G1ztlTedXLN8YWkn",
+  "size": 9674473,
+  "released": "2026-12-02T07:51:43Z",
+  "notes": [
+    "#476 Vergi › Məlumat: təsisçilər düzgün çıxarışdan, yoxdursa Nizamnamədən"
+  ],
+  "notes_signature": "pQSJkcjcqVxNTYmkk/jakPKviqEhrQ/0QVIcY2SnYaDhYu+7O8Mwf8pvD3kYWMnnMAjQYqRFoK2XwwfPNkYsQjx1RvcG5PeDbst2PH8Vn2d8bM0+12FRQxMwcrhiUNf5qDs5X33LpKpQiuVOjGsmqDkoYPiVHXFX8iFauaJLzcoAkr7daV81L5a8xDTe3Uksn9uqFGRkjopVyA8ehuYeVz5CG1NxAXPWgK9yxrfuVW24ESfDI0+nliKr7NhuM7h6s+BiBZTat9x5y1AUTiuKMrWWfDS87ICc/kbXJAJD8GkK8JmU05ac9hjSj9m2N8Lp4N3KeGaakUuU1Yg7W432yzhtAUidF+jKFfjji2VXiCg7ZPkAi/Hvwf5b1RdqgwEzLpO8pwuklvMcX7oSg7DcvS8rI9jliCqRXzGy8qCdQUYNZIc+2mNYA87xV2El3/l25O/TpTSzwVVASjrPhpvaaKdnaKv2hPFw3JZtGYDddWPoYg5sqKBsUSsu9plg2zPg"
+}
