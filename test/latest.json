@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.248",
-  "file": "test/releases/pls-0.9.47.248.zip",
-  "sha256": "48009bb1b7527702277019139eeca98c2d09f22a40be387f3feebd31b3de20df",
-  "signature": "PNqQSvIVMji382i5JPq4KMpZXOkwiwQiOnxxvK/vbFSma7uuQJ7gd4HpAOt8vhva8PvPsl18QWS+9oxQ7nF/oZpobQvri8INevYJUJKjmvgWCSPoHTx1XuTgkaw5x/8Do6kvuek4Rmhn7c33D673D8GaFQbp6dYFMOeRNbNDVM6j1gFSK56ofJeSFPxCEHGfFb5RwgsbOVXR0xrcUTzVAfFvnL1iFMOpKuj1plVs2SKLvAAUJYzZkG37buAK/boWu1bnOengvmWtw9uVSfDjeo8O2cSaY/QZm4L9t3bPKQJxK8a54uwVMUPrmQeT3oMkkh0yr69WJwutudXjyDyKELxh2mHHVEPi0FVLbsWpLV+3yWKNVtxjsc9/PkOdbpuHvUOs6gmPAoKQvdWI+U4jCIRjhk57Fhv5QtfW0SC/gwrnJNj0PejfQz2CtWD5hny7U6pgIEbBv0QERnTMTPRjiQITHnB+t06jiftU+PqPUjYUr7c0G1ztlTedXLN8YWkn",
-  "size": 9674473,
-  "released": "2026-12-02T07:51:43Z",
+  "version": "0.9.47.249",
+  "file": "test/releases/pls-0.9.47.249.zip",
+  "sha256": "18f4f8934335189d147f86bc06571e681d5b36e4ce6de3ce8aeee7231028288f",
+  "signature": "wMUjK4Z4bUwrY/s6xMBLjnZ8TnKOENvo7rFiWa3wzsie5iFgvSIS3gUuy5101ZA0VL4AxOEHky9HNkata3o2CEjoGGdhGNLRZqEZFJp8pXKUOAfMuJMJOxreoPpRT2fnHKO1e/78CGw3Qp8e5XLsmlK8/OzEIEKWfnkAcMry241/LSZibi2njh0uuShTm+pfZwd98OCnHaf0zb7RM1f49P/wt+gOWi88oHLkLT6wu87mH34GQB4RD1DX7queeooXMdwMYJHAPGJXLF0NgCa8rW32V2UiceoEjKwnDxRInnuMCkf7kwzdjJfsJGMeh98xlycc+xncBM5gAoxl0zLNQH18YMWzhFMBL7K25tp+1I9eU1daQ80UhT/MszVgGjG4vMwSsMSuYN7UwqI1oV3ITHH0NQUKXEhK1diD7crB90eaJi4SFsRKYfDRplXk4fvN/MUqOonzXRb1tIgj4XIjkrBhk8j6+xQXVnuUkLxFhfZOrbUKOOPUKJp9vfut+tdW",
+  "size": 9675049,
+  "released": "2026-12-02T07:53:20Z",
   "notes": [
-    "#476 Vergi › Məlumat: təsisçilər düzgün çıxarışdan, yoxdursa Nizamnamədən"
+    "#475 Kontragent borc yoxlaması: aktiv ödəyicidə 404 + «Yoxla» nöqtələri"
   ],
-  "notes_signature": "pQSJkcjcqVxNTYmkk/jakPKviqEhrQ/0QVIcY2SnYaDhYu+7O8Mwf8pvD3kYWMnnMAjQYqRFoK2XwwfPNkYsQjx1RvcG5PeDbst2PH8Vn2d8bM0+12FRQxMwcrhiUNf5qDs5X33LpKpQiuVOjGsmqDkoYPiVHXFX8iFauaJLzcoAkr7daV81L5a8xDTe3Uksn9uqFGRkjopVyA8ehuYeVz5CG1NxAXPWgK9yxrfuVW24ESfDI0+nliKr7NhuM7h6s+BiBZTat9x5y1AUTiuKMrWWfDS87ICc/kbXJAJD8GkK8JmU05ac9hjSj9m2N8Lp4N3KeGaakUuU1Yg7W432yzhtAUidF+jKFfjji2VXiCg7ZPkAi/Hvwf5b1RdqgwEzLpO8pwuklvMcX7oSg7DcvS8rI9jliCqRXzGy8qCdQUYNZIc+2mNYA87xV2El3/l25O/TpTSzwVVASjrPhpvaaKdnaKv2hPFw3JZtGYDddWPoYg5sqKBsUSsu9plg2zPg"
+  "notes_signature": "J3yxJthRkq61uP9P6/P78F6PsBk7bZKnIk4qdY9bTALKe47DxoJeXncWEh47vV38N15U8Rta2ACZwGL4bWHpobo6w9vKiYZ3uD92RIJUcBt0bwxbAykThoZSF6uTQBGeaqBd6sM4yPHPw437f89KP/EXQGB1xAkmxSc1FpFxwjq3xswMfp2XbPURlBYGN0ZwVQqM3L2xgmRGrYM2aWm+hxztk/ASU1bBxMIb6GniZbugl6pzlW97Kv2Mbda2INbXnnyq/P6Cxyab9CHCyV9Z5CsLSNSqVXGxBNKFt7TE/rv7ll9UbIqkgqM075thra9PAmOjEJ+nZU3ksaXL76jVbujbZqD0lsijiWoY5iMTehkz5C46E9t+sC3ZnvMq5EhGVTiNEBjgd5Qrk7CahCiAMJ3u6530DGx2ytgk742syBbVFRq5uSkyc+QwKvwezP7KRAu5JMy/P3JDnYr+967GI42+/H0FmmejvMpOjbuzF73pB0e52fGVf/wljGiQsj66"
 }
