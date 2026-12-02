@@ -1,12 +1,13 @@
 {
-  "version": "0.9.47.249",
-  "file": "test/releases/pls-0.9.47.249.zip",
-  "sha256": "18f4f8934335189d147f86bc06571e681d5b36e4ce6de3ce8aeee7231028288f",
-  "signature": "wMUjK4Z4bUwrY/s6xMBLjnZ8TnKOENvo7rFiWa3wzsie5iFgvSIS3gUuy5101ZA0VL4AxOEHky9HNkata3o2CEjoGGdhGNLRZqEZFJp8pXKUOAfMuJMJOxreoPpRT2fnHKO1e/78CGw3Qp8e5XLsmlK8/OzEIEKWfnkAcMry241/LSZibi2njh0uuShTm+pfZwd98OCnHaf0zb7RM1f49P/wt+gOWi88oHLkLT6wu87mH34GQB4RD1DX7queeooXMdwMYJHAPGJXLF0NgCa8rW32V2UiceoEjKwnDxRInnuMCkf7kwzdjJfsJGMeh98xlycc+xncBM5gAoxl0zLNQH18YMWzhFMBL7K25tp+1I9eU1daQ80UhT/MszVgGjG4vMwSsMSuYN7UwqI1oV3ITHH0NQUKXEhK1diD7crB90eaJi4SFsRKYfDRplXk4fvN/MUqOonzXRb1tIgj4XIjkrBhk8j6+xQXVnuUkLxFhfZOrbUKOOPUKJp9vfut+tdW",
-  "size": 9675049,
-  "released": "2026-12-02T07:53:20Z",
+  "version": "0.9.47.250",
+  "file": "test/releases/pls-0.9.47.250.zip",
+  "sha256": "75da76b4e34781fbbe3cb1fa44f0ae2f742cb8850f858a7e961203b074a23259",
+  "signature": "n1So07deEpYmMG9STv0XUfKkma+BUunQwSytU9rUbpWGSdn+99c6bjlM8UB3loWyapmMBVR7uvHH7lXejk1bpoSMVD5CEkoUbXGCvBiDnusHe1w04AJlSAOGriM6yZDcIIybQp5ogWAaRvZ0/VN4oHRSrnCqJt1iDSq4K4F0yD6D1rbSXjdesnl4Nv0GPF1vgZF7+ENSuNR3t5xmvQvi1pp1+D828zbd8R4La1PokMb65I1teiuvhVVGzGr/atF2+RL1AuM6LdceLWwDI53XYXTcSAT8H0ANiOzLYUJJ0FZ3AAyFzdc3aBAr/tOaGD395xPhx4URsckBO07PJc17Ed5ScJR5Dak/w9xMB8dKbjtksiMjOSHYWsDQpOd5ftl3sR29ilx3LzuxOsxfSCp1NTa45XWBbnUhm6BzMTfgCUu4ST3MSzgD5io3cP9OBRPI5ska3Buj3nMkgLXyW3BJrSweVHcpae0O74OiTOyG/7FvEr2POIM3jD7HXcBlSqK9",
+  "size": 9675141,
+  "released": "2026-12-02T08:06:09Z",
   "notes": [
-    "#475 Kontragent borc yoxlaması: aktiv ödəyicidə 404 + «Yoxla» nöqtələri"
+    "#470 Bump the minor-patch group in /server with 3 updates",
+    "#471 Bump the minor-patch group in /extension with 4 updates"
   ],
-  "notes_signature": "J3yxJthRkq61uP9P6/P78F6PsBk7bZKnIk4qdY9bTALKe47DxoJeXncWEh47vV38N15U8Rta2ACZwGL4bWHpobo6w9vKiYZ3uD92RIJUcBt0bwxbAykThoZSF6uTQBGeaqBd6sM4yPHPw437f89KP/EXQGB1xAkmxSc1FpFxwjq3xswMfp2XbPURlBYGN0ZwVQqM3L2xgmRGrYM2aWm+hxztk/ASU1bBxMIb6GniZbugl6pzlW97Kv2Mbda2INbXnnyq/P6Cxyab9CHCyV9Z5CsLSNSqVXGxBNKFt7TE/rv7ll9UbIqkgqM075thra9PAmOjEJ+nZU3ksaXL76jVbujbZqD0lsijiWoY5iMTehkz5C46E9t+sC3ZnvMq5EhGVTiNEBjgd5Qrk7CahCiAMJ3u6530DGx2ytgk742syBbVFRq5uSkyc+QwKvwezP7KRAu5JMy/P3JDnYr+967GI42+/H0FmmejvMpOjbuzF73pB0e52fGVf/wljGiQsj66"
+  "notes_signature": "zQK324HTUIHIZz57nrgmBotK7MV/raIVb32vftM9NNug4u3m+K98h6m+JO1uInMKK4oyLN5e6yUluprFh750UMVUGmEW/sTrl0+H9sPzN/shDihgxaIFzn8+P5eUdlAxnWFAxnTHBNI9ojqNT7D1dkpB5ARBLSwrYkeIFAz0l2uYlDaxIleX/NvhKnt15oydfEnlT/GN5+n9l0k5YKppIm9PTkbBEBGvRw3vZZ2Cc2bWjJvF6ke59nu5c461VBPKvTi/RaCoh1CqqvxhhDMCmj5rbqBaRUdMN5yyf35vF5P8LyyU6Xe5Nrq2srjSmbUpXIcwBLn7GRsPCbHvxlkYPOpVnhrYE39kI06BRIaj9qTVB4Lt4a3uR/XuVD7PCYlNmbOvtWEfgv0Ewbd3uTpY3fc3tcgrOKdy9WYXCXQnWzHKhKDTOZUmxruMdaJvbOc3bZJ+BC2cA92CjetLFGBwjYjOPhBBGN74e2fStCGUre01Ft5rn0hdn4nfP9rmqIM1"
 }
