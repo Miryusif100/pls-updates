@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.263",
+  "file": "test/releases/pls-0.9.47.263.zip",
+  "sha256": "5c81b14d0fad34e0a0f013783982c47fdafcd3de37b20f3a023ef5182e45cef1",
+  "signature": "hZ2s05NkFq0g2QUDfWRvErjUDtnCdBKoKhzHL05mz7M9UEFfmgjPjOCIlnjitArG4/nVIrMmK1NZ79dj21ST3MV14iRMlpps51Ivuax8yPzula+tUrN+ftCiKvEoFQSWRF+BfPp+5Ekbi/Ht8qLG8Qp0WRLVpWyPrSC5IOhdYfhkuk78D0GhpqSRa/yzYm8iVSlw6v91vTU2jY8CnmwpjOzu0ZBcKgs482n7BF7tuQrF8hvdVcqtJywPq8/J18ram6Z3hdRTfEuBD6Q8aErpDpx2bScOFBBkjMUzCtex/8CS6ljkhrK2pgBrVZyIyn9ZC0NB59Th+oN1suRZVoxt9mZed+peNUuH1Umjt1JVcIiWpIXZKxPG+OXYFcw6LKtc/grc2y49srh4P6bxywMoj84uCt5wsLuzheH6IvAtTLJeGNGah2qJY3cMWlt6zPPnzWkkgNjEvJKfkXEp2+FgsmntHRgJG7931OH8NMBcR0zyhQxa3ARmFXUzVqjL1Grz",
+  "size": 9694061,
+  "released": "2026-12-03T06:57:15Z",
+  "notes": [
+    "#489 Sənədlər və hesab-faktura: AZN hesabı, ulduzlu dövr, Fərdi sahibkar, şablonların səliqəsi"
+  ],
+  "notes_signature": "G1NIjlSUtoypX4vR6Hhm/AbWW9isQk9N0B2OYEJci0IaFbghvsxtp5l1uEv8PyvkBFt7AQv0EXYlhvyI4hfeDi8TgK5/ALyFlzDBWZ5dS2pCcSny6zGtm1vI5SOkKs44NoU19coYHXD6KHagxsbMWppf9VwWtQe2m9a6gbmhBUPbczO5WRSu4vmoTHE+Uk+NsiNU1xz0WSDiysqB/RxJiMZ/v0wSxe4jPgoW8pRS36IKnRqL90xS5buBRHUpYav3SIeNWMhuC/GAbDSrEda/k5tBijotxf39v8cTtRLT5d1Lb4LMRVUDEbD602zL3f/dFFY5ydFN9JafehPyyU0bEXzVJLDsLQgXgtGp+LjYAHUiLn8oJGV2hACCL7xDvFB9XJLDDZo7GdNn1RGrENpQtOsFGSO/6NBmNPtTvhiby9MtP8fllxj4jq6kjToU5/TbeLlGfaIY0/617pbDMgvUEsw5H/+p9g2OxILhxgLmgoK347nSgUpfgCa6sqFD9RO1"
+}

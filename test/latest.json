@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.262",
-  "file": "test/releases/pls-0.9.47.262.zip",
-  "sha256": "8d077f8410de3a5967ad2d23e2877187111bb123878931fc1e4be9cb7776371c",
-  "signature": "Vk/W2EcWyFGj0aSkYTr6+H0w/ZbKG9wKB+BQ7O1KWWYIUd7G2NQIBwfbF3ybcMnLR3M6eETzWBw64Zp6as/P/QX3j7LRa+qxZkHyzI8L83ybiiUMdAGp7dvuNx2iPBXtR6sHvgpo0wx5SCKXpNgvWYR3UlDqas7R329y/QIFHr2IGWmYoVKx3knRGgsORUnjNUEIY0rrY4ILc3bEyHw9EOmLbvEuY6LWpK9gRHfUchH0S17OQIzCDeo4ejSvkN7SNZBoQRnZo4v6mp8q9Dz2AO66aPyL8owArtCGcXw2uZOLPckjAOmaz/+PZ3tbdw5vMsfcz6gW1xfjdsOL+tntPRsa6lIDpiYXfdo6m8rE1RmQWIHOKwK/TjGAwIGh8VBNCmS58fm7Ms3G16NXrIUUiSonYkq48ERyAy87kjWvOOYEjlkxSo/W3yP15lDWVRbnWI1YjstxR4IaBFLR1O3mg0j6Qi0K6bZQpj9x3q8mh9n3AlrRjgYc4ajGqnM7sciy",
-  "size": 9693662,
-  "released": "2026-12-03T05:47:22Z",
+  "version": "0.9.47.263",
+  "file": "test/releases/pls-0.9.47.263.zip",
+  "sha256": "5c81b14d0fad34e0a0f013783982c47fdafcd3de37b20f3a023ef5182e45cef1",
+  "signature": "hZ2s05NkFq0g2QUDfWRvErjUDtnCdBKoKhzHL05mz7M9UEFfmgjPjOCIlnjitArG4/nVIrMmK1NZ79dj21ST3MV14iRMlpps51Ivuax8yPzula+tUrN+ftCiKvEoFQSWRF+BfPp+5Ekbi/Ht8qLG8Qp0WRLVpWyPrSC5IOhdYfhkuk78D0GhpqSRa/yzYm8iVSlw6v91vTU2jY8CnmwpjOzu0ZBcKgs482n7BF7tuQrF8hvdVcqtJywPq8/J18ram6Z3hdRTfEuBD6Q8aErpDpx2bScOFBBkjMUzCtex/8CS6ljkhrK2pgBrVZyIyn9ZC0NB59Th+oN1suRZVoxt9mZed+peNUuH1Umjt1JVcIiWpIXZKxPG+OXYFcw6LKtc/grc2y49srh4P6bxywMoj84uCt5wsLuzheH6IvAtTLJeGNGah2qJY3cMWlt6zPPnzWkkgNjEvJKfkXEp2+FgsmntHRgJG7931OH8NMBcR0zyhQxa3ARmFXUzVqjL1Grz",
+  "size": 9694061,
+  "released": "2026-12-03T06:57:15Z",
   "notes": [
-    "#488 Hesab-faktura, 2-ci hissə (Q-209): önizləmədə tənzimləmələr paneli və avtomatik yadda saxlama"
+    "#489 Sənədlər və hesab-faktura: AZN hesabı, ulduzlu dövr, Fərdi sahibkar, şablonların səliqəsi"
   ],
-  "notes_signature": "XvnBdi1lMjesTZ6FuohhOXFKHKV2/mdB2S6n27k5p/TPe1KmOaesRR+mqBdQ+GLw3aAbuKmG7+yaq6kv6wzrioVxuyCWUcBORl4pDTJPKoG7U33U2tvsMltW6aVi1IjlciAmkjO/1De2B6vVMSy1ZADQ36F+4TDROf3dEtRLecuiykv7rycWcT3h/O6Ea7/YL0xV8HCmvxetJ8jme/lgROwl+F3rYoVT5y9hSF7XxzDmgALkJYXmtQa6kGjBbVsj7/P4030sucqjYds0jk9UFK8w8A0UI4+q5U+EbN885ycJMq117RNi3QWWT6MDCSOkQaiv2+fLElYoJL2Rf5ES6hWbOo8nsu9zYfrm6HiZkljnnLLg0BguXFHEkCxZmFNG+6H4R7+cwIfnnNZqXu89M9pmCeUoFIsfNeHS+qW0ZF5hvVg725Eq/gr93BmKFkWng8bBjc0EMVyC8xqZegokBkya9DGabmSOLkJvDtR/8mIahwUUW3HFD6OZYCUIYuQl"
+  "notes_signature": "G1NIjlSUtoypX4vR6Hhm/AbWW9isQk9N0B2OYEJci0IaFbghvsxtp5l1uEv8PyvkBFt7AQv0EXYlhvyI4hfeDi8TgK5/ALyFlzDBWZ5dS2pCcSny6zGtm1vI5SOkKs44NoU19coYHXD6KHagxsbMWppf9VwWtQe2m9a6gbmhBUPbczO5WRSu4vmoTHE+Uk+NsiNU1xz0WSDiysqB/RxJiMZ/v0wSxe4jPgoW8pRS36IKnRqL90xS5buBRHUpYav3SIeNWMhuC/GAbDSrEda/k5tBijotxf39v8cTtRLT5d1Lb4LMRVUDEbD602zL3f/dFFY5ydFN9JafehPyyU0bEXzVJLDsLQgXgtGp+LjYAHUiLn8oJGV2hACCL7xDvFB9XJLDDZo7GdNn1RGrENpQtOsFGSO/6NBmNPtTvhiby9MtP8fllxj4jq6kjToU5/TbeLlGfaIY0/617pbDMgvUEsw5H/+p9g2OxILhxgLmgoK347nSgUpfgCa6sqFD9RO1"
 }
