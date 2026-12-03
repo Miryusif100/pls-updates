@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.271",
-  "file": "test/releases/pls-0.9.47.271.zip",
-  "sha256": "360af683a3d57605bf8d64628b1704056f09ebbc8f882565e2d5f3c503679c32",
-  "signature": "WQYLF91cD3tI6SlpwQgAYOLP3V+LsOXWi7RKXfoRvSRXr5lKPvYP/U+/yeSCAYlHsLk3bFGUjqEIwImuv9sZgdaL0DBmHS3xAylpl9GhzcoPeA9x3eI8GBFh2i2ZrWgiZb5iYtfcepD8IzQHuCkfNdWHGdxPM8B5UwTBecUy+ikXaz1Fygi32u6P2+F2CNQ3EtTJfGePp3etm3v9xdk7nePQbTJtwX3g7jFW/QfAocYOviHPCU9hIoJYj62KfU+wGILPg0ca/JGEQ492AbQcXJirjBbEL+PEd2t4LAX0Y8tI7uiGp/qbCd+9fYdfG2CCHidWQ0UNvFSEJ3DAzO+7M79bWQdMo629bRLsNnfXjGP2a32piSjTQPsirNjyKGleukrPxnJ+ZbI4DjPrXHjx7jOuLGqI6JerFdwiGDC6x10B8WGczYROhYajvEHXKJiFmYxQDjcJanL6zkEsDfJwqChQ53dybN2tW/uQRunjOSPTQPL81LP1CSSRGXV8yt5k",
-  "size": 9696290,
-  "released": "2026-12-03T12:27:02Z",
+  "version": "0.9.47.272",
+  "file": "test/releases/pls-0.9.47.272.zip",
+  "sha256": "e9f8c432ec266179b4d3c9ddbce11ed42d242f350196f3bd98eaec18b097352a",
+  "signature": "kOghrBcWqLLuJAf5NI2IruzbqGW+aTs4gRTaBfWvXiDwjR0VdPj6dV3sJJenyZ4xCul3vSfomv7ECIo4/91BxVBTkvCNgDtr/5MIGuBkhzXJFYfb4ePzBjRKFpuJJTP2lYLkpQ3+GM0sL1osY0W8LJXxyJHoi4cPMb5KDnGg0IJPyZVTYleVnUbp89ImnbwJxUKl8ag7MgZxftH6XB9P2l/KgT0i9/FffScXEH+9XRJtQC9fA0z+Fo2yZA3/Ge0YWUxady/Jxxl84JBo/feDdIniST+BiaxQAdb1x7dHlS89REhA7LOrph68EDmQTjm/HRYMNS4tS9MfpdoSwtisVNiDiQ4v2Hs92mQhrR5mrwiv8ukphwAw8rfpOuu71neeH63WhXPgniPYwy+SffsFH2+de5BLgx40IzsZJXQEDoBNE/ogrjF1cP9m7F8rWg9pKwrviKk2WZUxNmTQWwmygpKOK0/aw/seFJacN5fOxVV37GL1nDiw+anqs6mHBk2p",
+  "size": 9703553,
+  "released": "2026-12-03T13:10:06Z",
   "notes": [
-    "#500 Alış aktları: portalın yeni sorğu bölgüsü (400 «Sorğu məlumatları yalnışdır» düzəldi)"
+    "#501 Sənədlər: qiymət razılaşdırma protokolu hesab-faktura quruluşunda; ulduz = standart şablon; ortaq panel (Q-210)"
   ],
-  "notes_signature": "H1XmRIZ8ejynVZXlr2icViRkSgftUP5bEGZv0Osp567aZERRXP+MVzEP5+LYSlo6ApxP+X0f3M9lCFcgBZLW2kJlia0JeYhHJfNdbVi0xsyBp8WSfyyjcCds9yJvxFI6jT/nCdgk0w2E6cqWUyC6KjHE58M/USEMpl8N3LEDSn9JoVbk8FwShoCuUd3AS4stHprmdC8FPE6hv5GplR1aF6/NkpUIAyHSjCMPPPzG+X2ULuEM9yuY8XbTWh4rs1U0YvMhMpLf1R++wss0Ca9gomkD+sczrOR9U3v3PD7tLNP5IFQd8TOlinaU+cQXo7NH/2JI4jK86MYAWnROB8rL/2xpLLBkcIDhDSOklbPHqT9VuLhwNBXz8ScLEAoYvCX5DGfFGJ7xlLDtUdySjulLKRlZYqT775uLdijrT/NYIgZMc3wL5a4NcYtsG2cl5KtIcyMv5Ggv+5lMl1GSVpdQE5HlbWjSRzrzGubqIHy6yiJR2jrOkOuyLJ/K+iJto2BL"
+  "notes_signature": "A0egGCoMDQpt9rwVsLDb4BqWUlcpDe2bMkfgD/FeuAjV2SAQBayh6Pipj7gNFQfjs/WASl37Po2pwPOKcuAjGuBiYlCoLs4Qh3ys5xxC1HlfiOD84HJlZaVHbuaMW/4hRgDYUvR546wyp92OAHxej4/Hp2/0s9SfNKqn95hiOOAb0Plfjec5J1DNkUKoxJ2Tu8DTpKjzuLxafPONScU8SK3tpV90yIae5IUr7cAvT3nWAkW0qfTM0wFVU7Ww9146GhTrDyQEvph307PCl8zYMxedeeSn3KV3Uo1w3sy7NQA/4pabWzkquy0ImJ8Y1Ie+vMDM5QXhjJ85cvvC94okU/LhbEmycsWGdVcIngH5f6d6o1T/TDWbEAoGFeZTVgxAiyyr5LtNCC90ps9HUT3HvNm4gzpzbGnrG87CTrIgRZOXcVjIuVdjviMgwPrLmx3se800UsRyIVr1HhXbm9nZSGTPoC4Rj/7RRhtLWi2bxLNutztMI5NYaLg0bfnSRTUY"
 }
