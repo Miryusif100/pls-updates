@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.270",
+  "file": "test/releases/pls-0.9.47.270.zip",
+  "sha256": "690070fc92a69be84c88502582114fd2f91445a3ff13cbc480340c683e4ab70a",
+  "signature": "n8UZ+QOJR7SvSNqwF4/heBHi0lVn1X9Y4L5USx09u8z5ydpXsN6io7g5F1CDsDoF805aHnK3iiEN+3g/BUU8VWq2CiAmAnQouv9SM0Q9Ji5/mBss0dIg98n6QGlLR6IknyOKwfuonh8Y5wfDyiFtaD0wKLq5qWWHQ4KXBFfb2ImOOYIq+aInuzwnEXSan77y8KhIG/t+O5cDyM9VOgyl95cm+2ta3qwFVUYx43Hd7krbog1qmeb2YbrEDCYEUy5pSCONv/EYtPpkkCn7in8pu50aWAJJG8QWesAPB1ZXvf+DPBu3v3SXwz9RpNX0Qit6xX1wmCDYWwft1mGejWYSC2agCb4xBLsy+YQ07mfszA+zP0q58sWnfd5rtg2loIveF+wk9ID5UrZnrCzDkH0t8eaW/HqqWCaPYezrwNi8qhrF1lf6jXMiJjET3gczBfWOLy3FjhiHSm9C4qbEWnEWl56T8Loj1AxgFqXGpsGTGlgFmxH2EqUjNM0ebB9brcr3",
+  "size": 9696165,
+  "released": "2026-12-03T11:58:53Z",
+  "notes": [
+    "#499 Sənədlər › Hazırla: gediş paneli itmir, donma azaldı"
+  ],
+  "notes_signature": "ZcQ2tU6fA8G0++YTIJT0JV+DcQjlOcfAAZ11ozOj7xIywoZBDddiwjcS4aFHOS46AKPNw5ZwvFECZgRF7wrzePZXk09i8k4a4LuYK7ueJ9fCSdbBIQKCostMYYEa/pSM8tgM+j13+c06vLHYgEgyVmBzaGUXfoKcqXWfa9Vng+6t07x9QlqnaUUgeDQOkqC0N8mlpsdAtd52KcUEj0qqnJJ6JYgty8SHgW92zpRWMBJ+vx26quJCdjJoQAFdKhWqdZP60yARNPAribEWLmVIXUXo/9Knj4CEz3kh+vb8Qr7pQEx9AyBEN45qJfDmgAPRr+gh768xUewM5WdPtCSuYFAVMrkonXr20dIGcQMbnOPkbBbZ4LjezaWgBzxsZmlMcgy39UAca+9L2LbqcVxhe+KQ6ifONb/y8sSo/cHpflcWqLRn00OcGdu0ujNAIyP1uIe2jFTdgPCtneYgSsuzSIclzLA+Tcr60rJjFJp3XoahqD4qtApcmeAFLozbfmQ6"
+}
