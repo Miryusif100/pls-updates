@@ -1,13 +1,13 @@
 {
-  "version": "0.9.47.267",
-  "file": "test/releases/pls-0.9.47.267.zip",
-  "sha256": "71cdebf94dcfc6cbd10a96f03400a993d0025daa106a3e2777298a0093c20b87",
-  "signature": "nJzIFsKfSJK4vKR3WTyPuxDdzdxl81vCtpx44w3cjhOKMBOwFYx8rq1dzkFhoHWhHREvpxwc+0adc9uYYw6M8uci5rfgZUgah+CpGCtA4ghoaklfZowDMUUoAf07GQjkhjpBKRrIwPozEKkfy6n7j8FQ7k7cpj+xiZOe/Ad6ghzI31HghQAJ+rtri6ybCkE/qBkst1G9Z0dfFgekcmi0StL3Bysngyb6yxpsGUGeeS8Dku+A60DZgXBhoSjPcb8Ptc5PsjWeRJ1eu1CwzRDW4X3OfZJfmpzxNjw86+UQu+vJv1AgNhVfCwX2i1g7TRQ+xy6we/cOCc4XIPRDSEf9x/hj4crJJznUWvn/9Lb4u/dMTnoKro89563AziE6L4BjUsxHgIGwg6tLurncOG9Qdy3SBrnu84wqyOYXaK9XmeuZyF7/7fBAfn1Jq0PWnjVUnTHZZyvmmeQNrL612eFlD6e3SIo7bv0CDZBYUGNG1FCIt2CSsG8BHHsFRqjv+2rm",
-  "size": 9694175,
-  "released": "2026-12-03T08:44:57Z",
+  "version": "0.9.47.268",
+  "file": "test/releases/pls-0.9.47.268.zip",
+  "sha256": "7e6a23653c3bb03ebc161c2ba5f520a4405156d8178b3c980b92cb7e7e259ef8",
+  "signature": "JqWeUOEMFvolwcaGnBkUX+4tOdDI2mEhKxFoCgQ4LalLXbvzmNK+oghhGuGLDroAxiH4gzjr7zmqyQEAclplsEMQIEkBMA8VizK+JyN7VeJRHnU0RC0z5MEkcY/IgrimA9vD88l7QmKQJR+cpCEw7qCyYoLIhwbsMwmw3khoP+tthmgJsTl7mLSaBzWUP/ein9AHZK+MVXmUsSbJcv2/efhvQi0HBvkNtQYU69rxo0xO9+cc3APlnRVyE9CMToaNkDuQn+/UWLa2zv3GLeJ7ZrybAd8RCLPdVJdd3nI5F7R400zl1M0BadCf3hpNtm81M5WPVpxc7WDK1E7kJCQhxGL4TB3xCEJi4jjHDDbDltPMZeYHJMkBHJn6MpUh7+bTCoFekgJ6u35PWz7ggQIuvbpJOmujUe53ZqhsTSlOvjNN+Z38vcw2gcRWy+nvlOUS430j0w9zi3xvQMTEPXikkqGMmRlT5E2Ul3UEtKH9ip+5KxyXG0GZpkPOCV1ypSLp",
+  "size": 9695946,
+  "released": "2026-12-03T11:13:03Z",
   "notes": [
-    "#494 Craft Anything MCP: Windows MSI qovluğunu özü tapır",
-    "#495 Sənədlər önizləmə: Fərdi sahibkar və qələm"
+    "#496 Craft Anything: enable_toolset addımı, shell-siz qoşma",
+    "#497 Qrafik oxu uzun dövrdə: Avto · Aylar · Rüblər · İllər"
   ],
-  "notes_signature": "kejMsmG4g4jEiyi/DLujMN5Qp7Z0sX3FClrJGTB6vXXXeEG53aLNuDTRW8equGLyIXQpU6dKJegTcov0JmnL6Wgz0t6tZOHlLFMjnuxxcCTQLL+Ey14/Zn+nkZGnzOc0/FdcZtAIiKHEfZyM++NmqNbpGk6UNaS6vBBu3Pj7pUGzrOSDd1aMkY5Zx2h5sEc781aV19wiLVoYuOtJlCofgqgYPfyKM+Aqd+G3KS1A62CnHPqbir//RbF2VpNWxQEiW7/ueJXEN88IT9l6oEDbRAtrrFnzEI47wbn7MQpT6V4bTtEiiNjlVjGnaMFq68nt9WC548nexWAGUhycZ/09P1SeKI/MQBIjpW3Hnf3EYprRqi72XkyzU35rjF5l6vefMtHBhhFIRZh5AfPe8xl5KX4b2R/VnOj36196Qkd2r8KCIaGvmwWHtq8Ns8/xfHkVxp6auuLCzueO29v2+qOyS4NVaqEJjF0sYokxJIGeCemHjl1FfVxWC6rVX8ClXbAw"
+  "notes_signature": "aIYd+SLPDiZu2ljPFbzRSu8blbXY7WRnfcsSDSoi5YuDH5W7JjGD4r9R3zGD+YSHoRirXPzFnKccqIG4/KFgZw7O7XjalhAW4uApRhgLrYtTzDK7lT2EQhGQLGHOuIlQRiARXCL8RRDxetVmAtLSL+ysnbXHZNctz3T3sv/2fgMFKoe2UPqEP2eQgGhaH7GxEJNlfPgDktJ5VNsNxsyoCKdadsWAvQjh/DbDXswEoCLs4qYStocW5TfZ2O6DKaaj2fbLEzgrZ9iphIkSg45p7CQe/Zb5AILJPbXSRg5NcsvQg9zm0e8+eL+QVdVC/1lLcts10g39FMeXSgGIusiTTwU05QS51+qKkYR0GsEA2jUwZm34ye0OioOu1Kuns/YbKJ0klDNfGx20SL0iVvZWSN5L53FvuuUGaYxEBiQD8uG+ssvb2zCpEGdubOcEYOUnPJeWPTMaD1dNivC1TBBbnU3KZlzKWm+MWj3RhX+GLZePqICQG2pDMH1mILeywQoW"
 }
