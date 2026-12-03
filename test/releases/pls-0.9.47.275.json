@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.275",
+  "file": "test/releases/pls-0.9.47.275.zip",
+  "sha256": "baa09278d7bddd910e2adc36da4b101fc7d0346843fbf058e4396dec7a81402e",
+  "signature": "lbugH9sKNP614k68QfdG3/cJO7WMLs5+4CW8y0pf/MPcA2YqFuNq7XXmE34E3vtwqc/rZ2I4e8zP6vRLXfFVHjs3TtU7DRra74GLtpmk+B32e2b8TgWnSkUuxiAjNBL4ZQBzrEPDTdvwlqa0he97rU+9UMIZ8pgauK9iTjUhcydKiifekXRhjuZeCD/EqqfSunjGQRtFvAe44pekdVmRCnxsZYyb6geNPtOMovITRXqHopvTn+w9LIZTc1KP26/d4HrWxmEgasKAO7SIq4cMjBnLGywYStTASruTJOSF+zVqo6RwSwhy7QOof2hYvRCdE+M4qeKDQ+1kkrh8tf/QQrQkzmEz38zZ2xw9WfWn8T8SgSOdzf+rzQRK0CePloGo03YJ16GBpTHTe5u92Vv/XeogU/BLpeWO9DDUEuS27RDmuT34d67Jh7WaAQ0uzQiE1IZjDWLXWpINnGj3UKRC79Nyn3tSQLHbXIZZdHtqvMNBZpyvKCfO2WNsLVzOUYsi",
+  "size": 9705406,
+  "released": "2026-12-03T14:38:01Z",
+  "notes": [
+    "#504 Lint: #503-ün düzəlişi (useRef → useState)"
+  ],
+  "notes_signature": "eZxQkLc8gHRV9WOJ7l7xXV9tIKop/aFqMH3J8yQYvHv4EhqtJMp8XYtCP66zXatdtH06lzTjhBz6bnCM3TFOLk6XybsNQE517R7czGoGXKi+5CGUtfmAM6PLVMZLaRGY4t3qLc7EenC6BmDc6Eu5tozA2BFuAXCFA4pconnDQnIbbrFVVPyXd9qCTd446d9naTNpAV0uB3/vHU+RUJdNXCqs73t5lmYjzxJ3cEmvV/SWwpGvPNfOE1lEZ4WpSkHgLa4MlOhOrJe2TCtesWJidx9Ipujoj/3H0wKERz47bjRSNUoGUICP73TKO9Jiumhy8JV6j4uq0P8EzZowiwlSQD7yMV8GQmK87ZD4nD7JUotoUhEhgnAyoaquKYoN60RSRjaGdqi2Qz2pZdK+HSOSo63eKre66CIUGAneAA3i44zrY4IGc531xTewSLkHMASanGt8yy+4hkPf69YM7y2rI+9BthkdmLjQbvj8Ueu7JzGPwP4bbo/oGAsgIQ3kJOvx"
+}
