@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.276",
-  "file": "test/releases/pls-0.9.47.276.zip",
-  "sha256": "b50997fbe666e677663bc3cf65d33bdaed2eb20e8beb300622ba2be260f6e25b",
-  "signature": "0VugfmkOTfV7MCtaLLsXEqrTgm3wQUQXIb7CS9tpI7sg1N3OKbm83XP9oJ6bJm3zVo9cmwpY99/B2kAMeBHQ5Fy8zlEKrQvF1E87rsgOMT3hQkwpIemv/5RsJqxn1tlLBQpnCDqtCF+px7rQc8J2VxsUwfVZtjia5qAvSJSiQixl6EL5QSiHvUqPXaY5kRAS+NEhkpOuIqum4952QEjTTcJqFXQa4DiZVSUAXx75DDA1CZQhGm8oyfwkNBUScm5MtvCIfd9nzkQHi3onLeYxa/Xbr6EN8E5MabOkqy82kZIGxZMMFTusrMfHhRR5DbNMC/ruWVW1Ktu4wGu8kHwTxGBquqVpqW6VsppDEsBGePRsXLdlO72OA6Pr0ySZY7uhiUaaS6dVY6oHqzY4At1QQ3csHktQN8hTa3PibVsbqpbAIRffvCFI5Am6qMt++MO0PoTyTSM6gNFmeJK618LdEdPJglQbd/v1M3r/Tj7TLBTJkU5pJIBSUC7NJC8g81Tj",
-  "size": 9705557,
-  "released": "2026-12-03T14:46:57Z",
+  "version": "0.9.47.277",
+  "file": "test/releases/pls-0.9.47.277.zip",
+  "sha256": "a9e54b07b1b61e2894a4a8b4eebb76f55f627a3f859a892a0d0b92dad5caee81",
+  "signature": "tiQR4vlZ4/NFEFtPO+nl8vPm3AkJJ3ZYWkUauEVULBzjMJa2akVZQX/uQuFDQY4853wlYZG3HN9oFGHQpc4bp5i6fV8C4L402qFKS1Kvq/NwROE4wClbAtzjmo0VCejSza772UTpICwkOkMniPg2RwTS0dT7Xv/a1I8wjVMu3uaSAim2PyoYNz17V6HIoQMjjgggvNsBT7EKzve6AuQw5QfdhKnKOWT/fqNpRBpMJOfc8WAyOejXy9DL8h5pV7w6+ppRMa9rJQdS+lpIylpRbzr00Hr5bqWbrb8YyqUllgZav4mDh/GZn36QsV3oJ7tqWkIKediFgnBeYnOW+tkpP2BEpYyGEAwm6akOMzXOOxjIrksSDZ94JhgmUsDGCiEoV6P/D7O5nyoeO+ib5uunA6/iQMMBicmo/DdwrzLTbUgYHTya8LTaTrwwUDcrq9HSBTe0Jbhqt0MhVvnnlglYLgONDFMHFcnfix+bg7x+HV1TYs/8Kqy6DhtKC+OHA04Y",
+  "size": 9705989,
+  "released": "2026-12-03T15:13:08Z",
   "notes": [
-    "#505 Sənədlər: fərdi sahibkarın ünvanı e-taxes-dən"
+    "#506 Sənədlər: nömrə HF-İl-Ay-Sıra, akkordeon, FS-də «VÖEN», əl ilə vahid/miqdar/qiymət, ödəniş üsulu, depozit qeydi"
   ],
-  "notes_signature": "adr71SNjiJ6ljs4cBVWVokZAvsshZEw0awwkFCZmToWI2EXRT3Uz5S/+2TkxlKaYgMr7j6dHzO6u0WN2gQkidXQQ1IKZ2iEIq0OU6S2pazxVorJiBSOBAceBw8I0TLWRHRegyy8L6Na++j9+tw9DXQXCYv7nWdM75A8Q1g96Am6QBcBFpapg9T37yAMSrl2s76G6fFVCdcVNdbxB0sbUbZSFyyl1vbpaUM5Su6wVHf+g2XIs1HD7Ky6J1w0fwibvU/wLzHtCT7EHMDUC+e0GGStpnYxiuD401/601KAvgfgI0bkqKpyb+dV31ufcx7IWoaUO0YQWAMsKGqKo+I1lMVY03SOL8fSXgxBxu+PbLBEZwatL3VfkxaqlubyQdJ28O9CVdmCv9wRoR0J97hjgAf9vpGKlTKzo2VnM4NU1NxVgzxRgcdBnl3vmPbU7hUVf8T2pdDodZZOfHGbbGbCREnad2LmekryAtLvQOapJCWq9GfhKMsmKKqGM4LDNVkbd"
+  "notes_signature": "gGrPvTitbK0A5E1aEh/Mi9IJRT+yui8dLJ9s8TcNu4OTUplA2P4rVi+SzSs3swVXyyEBFgZE+2wgUsv7xTpX0sEsotmtvGPe5YGAnVxZW63FHCMA7L5df5waB52OrGpTXMYu6VpT39/k4XSsYYjPSodWy3tTRidtAPLb9KCW7Bm+hdGbsjXlay2Khs57m4RGYBlbkSU+ORRKD7nZAkQUeAO8GQvrYiIAsdBHm+3IPKKMoi2XeXu6TgL7VfLFkDpPelJPTGvMi7PCSV9kuou/IhJ25SIEFL2/e9vynLdMzxhfNOszXaXcVO30betWRMj6+FUBjV/nBBacoO13tOghQqdOk2AtwH/w/+k/chkpbed0tdAXRYf2aE/WECkdTdyPTHIEUCRt/t3fzY8JyDEHMPdoxXU96uoV0pqpNGPnu4QOhKUjsNwTAw8gKrW6ibnAFqkJTN+cpYc6L+oRFJh+BfM03F6eC/k21bREL9if1hgiHFRyGQhnKd6uSHxzuxNq"
 }
