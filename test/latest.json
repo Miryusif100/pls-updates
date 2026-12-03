@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.260",
-  "file": "test/releases/pls-0.9.47.260.zip",
-  "sha256": "d7fc716a2582024c1a984c1c96e432b3737254fabc4010aea32c3b76fffb7aa7",
-  "signature": "LT/4y1T7GO61PRdkdSC/KoaE9KbUB3YbrsnSzggRA6ZBKLpTCaSr7y7S4XT/hDYCN8SfjjouxVrjHpEJmzi2pNf2cVdvb1qtQqSfz8ZQEFsX8JlrRxDOKu1uXlj/XacCqheNiA+yjrGtP9wOB9RjE6ajD58Y7JBQjNB8S6Btc2tiOjRq0WF3F/6maI2V2erLB/3Dnz938qo/hqUyUQT2bHXcwQMm1j3HHSpIdlzVEKI7lrJRsqtan/KNA8RmeG3z06m6c/ukU2bSccXzwaQ0pI/gXn1t0RlVWo/DjP50eb9u5BlFEpfAtFgKDPp+bZbG80b0puLhfb3Wl3ZJ1C44+Q8yg8Ghy6tLtXBzOayi9ZaNyZ4Nm6iPvYDNuK4jfwjz5bNrAL2TQugpt9cYnsOO/5+9BU9aa7yuKAr+0BaIvTeXWaxC+sGIVYXuZ/cEnhv8oVDVWbKQGVvWvGdXV364Af1GAX9wLUdnXwh4NVUgfG+RmMzI6p7P+cln+EYjW/Qb",
-  "size": 9684704,
-  "released": "2026-12-03T05:16:24Z",
+  "version": "0.9.47.261",
+  "file": "test/releases/pls-0.9.47.261.zip",
+  "sha256": "2f6f69d84bd98c2c8dc4d19e8f59b2acd55263192ed749d9a11ed9688e125b89",
+  "signature": "S7QbBXWbI5yl41vhPqG9gv7dYo18RvmPh7C+IHc9P6n2lJ9dO2gjMEWq0Pfofh42Wzds2pbhxzv/oK4+elWPZFT1i0YB8jewXGAzcVuDfOmqNpmHt30n197GzfXgSNNzDHAo0OEn6rTYmdyAb5R7Bc/+hQ7NJOM7JhJQrk50RPvblYTVFhmRYbvp7x+TSH9ulHp+2ZcO0WymM8ezmdDePIlwttx2W2u8MtqeFB0ro5ND1ClZHyYWmWzCGkLUk61Ewvu9otdFjHn+l1UPkGXN+rdCR3gR+HC3oHgnGqsPpiWtzyu6yGZICHX/Brkt/xGRpV4oXwAzbFCgBXge3EUn8AGeOwST2/R6Eo7psjT89f5c8Z5JgXzOA7kSHlAM2FCYojK7JQRkN5Rvtdd98Jpx5DFKD/u78U7fFeyXZ9FBPHT63hK/13exwrf7sunLmcZca+z80szRBiwCBXY2R2BzBuea3SbX14FFYzqkk9wZG9ouwvONEm2nfFqVppqHWLj8",
+  "size": 9685476,
+  "released": "2026-12-03T05:23:50Z",
   "notes": [
-    "#487 Sənədlər: lint düzəlişi (doc-numbering, #486-dan sonra)"
+    "#485 Sənədlər: önizləmə və «Hazırla» yenidən quruldu, şablon dəstləri silindi"
   ],
-  "notes_signature": "ZUA0RXE8jVLFqy4Fr6b5FqeQgrDzfIKTpbF9qLYYoIYHnu7jG6ToNswOcGoxjJArmMsZoevuClB3MPDk3M1hP1gP/Bazz420098XP7eePHWggiyHRvakgy1nxn5thTk6zvdu7Zyp540BapMJQsuIzWP4oA9z2egDM66FUiogqzdCSXGcfTQJ1J/Y5EvBFLvWrzpgTHs/m1//tFBvolPxGFj5bTKhBznYmkZptBrgGHqDvff7VCDQyKQu3UZwefCscOcXyzZHuxc3cVpDlJNFESG91chy9+1ur+oLRqACqg89uREDHW5WfvdxTtaPPXXQ8SOfKXaubXQj3WmgkOI49DUM3kE08X+sLvqvjMvXSmH++3i85Src4k6HhASPjIvdtVxo6m/gYZMson75LFHu10Cqe+vgko9w9OUjJgl6WwtT39KQYpUmH+yMTPh5WQHmQjCIi8k0srFX9khvq+KfpDlIxiLPv2Xi1Bug75c5G8wS8L0ROtXSd6XoGdyPQ65B"
+  "notes_signature": "VmxXEIpJdFQxsW9mh1xBZxjSdY2rHK9EPLu50jIwf29CSgSYzIWnYIO+t8uDf7UX/zH3UPm77h0kcrZRtcOLrQUlHWUHTPT/aki/DJ9Ib+GVi9z5RUlSFmtZo070sRDWINIp/t6IF8PLxpwJS4NSLM5SDjA3Zhqfst9x1VWZNWDovtA0EuMG7zEVBDPuQJ8debSUKQqtH18WtyT1FuPMsOTAEg3F1VSz6NZZfCRLFyK2vmIWKFIQbIxy91ynGkaFepihfgS1Rbb9ZxQ+FNK6F0bhMY5K2c/eqUeZgnIZwnZQZ8Lyz7XMNHFltFNGHaU1dURJuIUuyQzkXEAGvPuHbzjWVNL9Ls9HDY9MAaEZ2OoA7ITZDogeeMwzCdcgW6XVYwJiFRoVxziRBBFMegJCVR6Yx1GRVc9MRr1sMJkOmkFcDjC1xgxDinIWU/ydUzjSwG5a978bc7zMRvPdBg+x36mCe6CzNP73bsxPf1gQQg6xBqDju59UYvBBjpwDNZdh"
 }
