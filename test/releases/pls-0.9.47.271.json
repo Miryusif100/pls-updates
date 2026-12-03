@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.271",
+  "file": "test/releases/pls-0.9.47.271.zip",
+  "sha256": "360af683a3d57605bf8d64628b1704056f09ebbc8f882565e2d5f3c503679c32",
+  "signature": "WQYLF91cD3tI6SlpwQgAYOLP3V+LsOXWi7RKXfoRvSRXr5lKPvYP/U+/yeSCAYlHsLk3bFGUjqEIwImuv9sZgdaL0DBmHS3xAylpl9GhzcoPeA9x3eI8GBFh2i2ZrWgiZb5iYtfcepD8IzQHuCkfNdWHGdxPM8B5UwTBecUy+ikXaz1Fygi32u6P2+F2CNQ3EtTJfGePp3etm3v9xdk7nePQbTJtwX3g7jFW/QfAocYOviHPCU9hIoJYj62KfU+wGILPg0ca/JGEQ492AbQcXJirjBbEL+PEd2t4LAX0Y8tI7uiGp/qbCd+9fYdfG2CCHidWQ0UNvFSEJ3DAzO+7M79bWQdMo629bRLsNnfXjGP2a32piSjTQPsirNjyKGleukrPxnJ+ZbI4DjPrXHjx7jOuLGqI6JerFdwiGDC6x10B8WGczYROhYajvEHXKJiFmYxQDjcJanL6zkEsDfJwqChQ53dybN2tW/uQRunjOSPTQPL81LP1CSSRGXV8yt5k",
+  "size": 9696290,
+  "released": "2026-12-03T12:27:02Z",
+  "notes": [
+    "#500 Alış aktları: portalın yeni sorğu bölgüsü (400 «Sorğu məlumatları yalnışdır» düzəldi)"
+  ],
+  "notes_signature": "H1XmRIZ8ejynVZXlr2icViRkSgftUP5bEGZv0Osp567aZERRXP+MVzEP5+LYSlo6ApxP+X0f3M9lCFcgBZLW2kJlia0JeYhHJfNdbVi0xsyBp8WSfyyjcCds9yJvxFI6jT/nCdgk0w2E6cqWUyC6KjHE58M/USEMpl8N3LEDSn9JoVbk8FwShoCuUd3AS4stHprmdC8FPE6hv5GplR1aF6/NkpUIAyHSjCMPPPzG+X2ULuEM9yuY8XbTWh4rs1U0YvMhMpLf1R++wss0Ca9gomkD+sczrOR9U3v3PD7tLNP5IFQd8TOlinaU+cQXo7NH/2JI4jK86MYAWnROB8rL/2xpLLBkcIDhDSOklbPHqT9VuLhwNBXz8ScLEAoYvCX5DGfFGJ7xlLDtUdySjulLKRlZYqT775uLdijrT/NYIgZMc3wL5a4NcYtsG2cl5KtIcyMv5Ggv+5lMl1GSVpdQE5HlbWjSRzrzGubqIHy6yiJR2jrOkOuyLJ/K+iJto2BL"
+}
