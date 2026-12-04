@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.286",
+  "file": "test/releases/pls-0.9.47.286.zip",
+  "sha256": "d8c4a2b46b22f029e742c05d3de0b7a36002b783580033504372e654cbd2a6d8",
+  "signature": "2EEpOBOnjR4algVHiKH//tQvnFkfbDLt3pc9NfPpdttUwZenOXHBCKLELbldSRS1Onjf1ke7b1OLmRZIOXuOWMaaQBHQwx6AbI/+b88F5EJmnhLrWdfusWGVQk05jvQ/vddh+1ri50LoivrYMxcgqSlL4T3uItyqrb+wxCP1GyzvA6qi+OwAMfPVHBzhSBcTHSdjgjA5unwJD6m0MlRE8ZPsfUTBSIOoad09v9vPr0nGZv4TWZ/D6jPGTWrw58yw7DBNitssTOlvDAPN/f74WgPU3MNBVLj0oiDIez2bbmS3TBI51VLes/ookILYeWwy5ziF0BLLK0MYQULdXNebjLNq2kaulqD5NDRoKstyIIOD7X9ax7i/saAs2UbQUJPMjjxJpHyGnr0OF1TSO5ogLzwPS3lL/RF4s/SwXHtlf+29W9EINxEznpI7ILW37ZlV5bA0pAM6arFPcTGo64lAQy+ulb4bXEHU80HdVmw0QzpYvgL8y205xtM7NqfiYWUA",
+  "size": 9900090,
+  "released": "2026-12-04T09:06:35Z",
+  "notes": [
+    "#516 Uzun yükləmənin gedişatı başlıqda — ortaq kapsul (Saxla / Ləğv et)"
+  ],
+  "notes_signature": "dXjuVMZOJ5FJqVa16L1I+rDNy0vTLx8739y8zIjHC76PE8Qj0y8mnzn3KcIfY2pmV98MB1JFMNiWGlLYmU0xVymS4/39m4/IFrUe3MrBmN50rC5aGANdl+uoWXS4x2FMQDsFDmPg2UrzJw/MFQfh/eTXDMacel6t04p/uOA5R8BcxI3AXFB1LcJqCVylNrGhBsOQWD/hGZJaRSEHo41MH7aQ/607zhkLI7NIcfNMbBYxDevL6uUXbSHhMYTISp/qtNe8vcNtwf/Lxed1Q/FlMioAAnqEWOLq1HkvvPB9LcxupxgeBADI4GYzCzmeJ/FRZW9xnbuuk/bZQxd9UCc7AMIgyuLIOF+yTndZ0J94f0a9bJcqPj9toRDI/OnRkOcMeWqCFQj8BGNkteTMeP3P1HlIqxRtsk1NaCoedXqdq5PPBfiUObSpDJL3RA8KIdMxZh/l6EcdqfAQu6pYTvDal9rV4dOEXSztsLlLT+xQr0m7lUDfuwJMcp6kHlt+CWIt"
+}

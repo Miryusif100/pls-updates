@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.285",
-  "file": "test/releases/pls-0.9.47.285.zip",
-  "sha256": "5ec1473238c50131f6a0c6221910fb66b98016964b9b9eb798157c6775def93b",
-  "signature": "qE+1ECeT3MHfE5xhVkfbasnM/ooFifDHIS5fgYTu8O/irJhWK5PlmgAen5Gor00ovgTK0i4WWQSGP7Sn55T9a8Km0M1Vf2tyyxL7wpqpfVUfO+zIkgnEypyjwixprAq7bGgREx77S6QdNyQBpbyMiINEnmaztKVB4y3lkmeRFhohSPtDrSXjcZK1zfhD1TxrRvghWeMtBe15s0rfN4Jpjp477r+cRgcG7gvUDw6uLL9hlTjICShS07YebL3WS5F74mJZF1IPTRF4dpJpa+rBR4vnAPfb4L/sU3fMJE2tGGh9/w+Cm7LcK3VsN5qaqhGS72XF+4DW/4nKh0Ro0ZlTc+kVh1D6cxEdu9AP/IKq0PpRT+nTU2siTUglC8lTmbrCLyC2FaeN1bPi/Gxn9HBaPQjgplDyF340IPjq2gGMuxhvSkEsOJ7ZDHfYtflEyG+WBMmH2/YCGvROrLSMH3Z/oJiuaDLvjlUjqtBElba3K5m7g5bWY2EZLl+B2epRkJig",
-  "size": 9896089,
-  "released": "2026-12-04T08:09:31Z",
+  "version": "0.9.47.286",
+  "file": "test/releases/pls-0.9.47.286.zip",
+  "sha256": "d8c4a2b46b22f029e742c05d3de0b7a36002b783580033504372e654cbd2a6d8",
+  "signature": "2EEpOBOnjR4algVHiKH//tQvnFkfbDLt3pc9NfPpdttUwZenOXHBCKLELbldSRS1Onjf1ke7b1OLmRZIOXuOWMaaQBHQwx6AbI/+b88F5EJmnhLrWdfusWGVQk05jvQ/vddh+1ri50LoivrYMxcgqSlL4T3uItyqrb+wxCP1GyzvA6qi+OwAMfPVHBzhSBcTHSdjgjA5unwJD6m0MlRE8ZPsfUTBSIOoad09v9vPr0nGZv4TWZ/D6jPGTWrw58yw7DBNitssTOlvDAPN/f74WgPU3MNBVLj0oiDIez2bbmS3TBI51VLes/ookILYeWwy5ziF0BLLK0MYQULdXNebjLNq2kaulqD5NDRoKstyIIOD7X9ax7i/saAs2UbQUJPMjjxJpHyGnr0OF1TSO5ogLzwPS3lL/RF4s/SwXHtlf+29W9EINxEznpI7ILW37ZlV5bA0pAM6arFPcTGo64lAQy+ulb4bXEHU80HdVmw0QzpYvgL8y205xtM7NqfiYWUA",
+  "size": 9900090,
+  "released": "2026-12-04T09:06:35Z",
   "notes": [
-    "#514 AA və VM 177.5 düzəlişləri: dayandırılmış alıcı, ortaq VÖEN pəncərəsi, son qaimələrdən mal seçimi, barkod, Dövr paneli"
+    "#516 Uzun yükləmənin gedişatı başlıqda — ortaq kapsul (Saxla / Ləğv et)"
   ],
-  "notes_signature": "EFPeMVayLJgSHaJm+xT5rc2erEegsrQtu++zIAuUHO1Ibg+0U0dG9Emg7rNu0ogynJKbVje6YURsIsl4+3E+6XCpHN3PexOLGvr+Im3mmXb6OqL2pSbcfD2TCaDbKe9YZYrDZzAmlRAMwKU4YzeznscVbtFJFYcb73DKTHGJjtOd4ky1VvxuTncA8A7MnWJN6A4/twwSgnVv4UuuCGm6uUloVZoLBQT62XSKAaRX2fKCudnfwQK4xN2miCsmo0ipOUf96X6E7HZRHALeQUR339Vh4V+C3U9SmMh9ohaxKPx3CzRE+4ZN0/PkT/MEglOtUZ2GXq+9FReG5UQG0An/cylRLl7tksthLEbVledVjSjq4068KAWlxP5tg1YxuW/piZxNaXzwdSDR9V/WWsdFIP/utMh9uYenSrU1uKqFqICmcdGektVd76AXi3J1sx7FYzEIeRZ+CGp8vm0VvhBIMgVxRSKgF153N10onynfvfkAYYy+PiiuJIKvqSMSKVIg"
+  "notes_signature": "dXjuVMZOJ5FJqVa16L1I+rDNy0vTLx8739y8zIjHC76PE8Qj0y8mnzn3KcIfY2pmV98MB1JFMNiWGlLYmU0xVymS4/39m4/IFrUe3MrBmN50rC5aGANdl+uoWXS4x2FMQDsFDmPg2UrzJw/MFQfh/eTXDMacel6t04p/uOA5R8BcxI3AXFB1LcJqCVylNrGhBsOQWD/hGZJaRSEHo41MH7aQ/607zhkLI7NIcfNMbBYxDevL6uUXbSHhMYTISp/qtNe8vcNtwf/Lxed1Q/FlMioAAnqEWOLq1HkvvPB9LcxupxgeBADI4GYzCzmeJ/FRZW9xnbuuk/bZQxd9UCc7AMIgyuLIOF+yTndZ0J94f0a9bJcqPj9toRDI/OnRkOcMeWqCFQj8BGNkteTMeP3P1HlIqxRtsk1NaCoedXqdq5PPBfiUObSpDJL3RA8KIdMxZh/l6EcdqfAQu6pYTvDal9rV4dOEXSztsLlLT+xQr0m7lUDfuwJMcp6kHlt+CWIt"
 }
