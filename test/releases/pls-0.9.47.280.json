@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.280",
+  "file": "test/releases/pls-0.9.47.280.zip",
+  "sha256": "4db340393e6ab5641ea5ac1ed7912bca0badf4f3da5a34c2db4d0c60786a8fff",
+  "signature": "jPFSDlD2hN0XAzN0xlcLPEOyIuQGcPpbmMm6R6bvRmceQn10eohiWZGiPnFH8oC2r/4Nj6IMSQcsY3lzvW/FoqZc//mUt0kfGbbApsi4MsH+gIJSeizbTfNIopFNGEhcKPcXdBqf6MthR6iHsNCYYFBLIUwZp1GYcyh+bnAt4DgjrZU6lVbNb9yLXEHyQCfRzwbipsTc0tmQYaFzpX/8ILVQ9JZQ2VyPSj9t35N5x4tanJjKMcFvhMX2Oe+Vl4xw6UimpLl7yIEVTDd8Fyw3iLEXSJ+r/WSouexmK3FXyBKtDfZLYDcVSuhDyqRe5QiUufOhAwpLBUMbYhfuuv4hPc83Czsf4ioZhweoNdYXLccYV+FjNVCfTxHJ5H9LLHSy/ChIAie72pVFyQRT1I+S9JlbMiV5iRVuTKoNyNbubphctN8A/Rp5hhN9mJSlwD2rC3D13tkNgYsHeiJe4AyPlDyCFQIkmCMxxoJXffHwCHGVCfDAOPnOHg0i0/u9RBGn",
+  "size": 9709380,
+  "released": "2026-12-04T05:21:50Z",
+  "notes": [
+    "#510 Elektron qaimələr: təsdiq gözləyən nişanının düzəlişi; Müəssisə cədvəllərində sütun eni əvvəlki kimi"
+  ],
+  "notes_signature": "oiTUBCYl4o5xs6Poh4gkuP05C/uOsndPKfa6uGxVPgwOnMLQmT3fvnUKtq2c6SUibtjd/OZUiS48M1yLWzH+vcPorzHEn/865zdefJu9u7wqt144dRRiPvTIc/yS3rh2CPNDsO+LA0FifIwwBVHTwntinFkj7nGsFpfuYgRczOLuowkHT0hzNQgyLQ/+TMyDahOrEK3yScNd36mjz2X9ZhhpKcjGqneSBdYO6YmQ6moBX4wcfz014+qETjcnMclbVo0XVJT27NIeQ5fhywFRCzb4w/9oAlFycCVlTwIpxLZ/+ReOh09/zRsbm3UCoYjupQLjwvpYQAJ+BfiadSZMWa3ibHc2K7BYiUcJfiDIKEVkvZdzMMZtRRuz2Lit/bYX94TRrZH+xJW53wE8kSFwYIQjghxpBlcQvTY7bx3eTGhRStsgv/XeRYWu4WzSreZctVm1sa/YeQUnFJQb8Uis9V2BOZ27QMvMVti75JTTc8XIjAoMaGM/Fuzvl2/IIacT"
+}
