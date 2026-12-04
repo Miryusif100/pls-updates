@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.285",
+  "file": "test/releases/pls-0.9.47.285.zip",
+  "sha256": "5ec1473238c50131f6a0c6221910fb66b98016964b9b9eb798157c6775def93b",
+  "signature": "qE+1ECeT3MHfE5xhVkfbasnM/ooFifDHIS5fgYTu8O/irJhWK5PlmgAen5Gor00ovgTK0i4WWQSGP7Sn55T9a8Km0M1Vf2tyyxL7wpqpfVUfO+zIkgnEypyjwixprAq7bGgREx77S6QdNyQBpbyMiINEnmaztKVB4y3lkmeRFhohSPtDrSXjcZK1zfhD1TxrRvghWeMtBe15s0rfN4Jpjp477r+cRgcG7gvUDw6uLL9hlTjICShS07YebL3WS5F74mJZF1IPTRF4dpJpa+rBR4vnAPfb4L/sU3fMJE2tGGh9/w+Cm7LcK3VsN5qaqhGS72XF+4DW/4nKh0Ro0ZlTc+kVh1D6cxEdu9AP/IKq0PpRT+nTU2siTUglC8lTmbrCLyC2FaeN1bPi/Gxn9HBaPQjgplDyF340IPjq2gGMuxhvSkEsOJ7ZDHfYtflEyG+WBMmH2/YCGvROrLSMH3Z/oJiuaDLvjlUjqtBElba3K5m7g5bWY2EZLl+B2epRkJig",
+  "size": 9896089,
+  "released": "2026-12-04T08:09:31Z",
+  "notes": [
+    "#514 AA və VM 177.5 düzəlişləri: dayandırılmış alıcı, ortaq VÖEN pəncərəsi, son qaimələrdən mal seçimi, barkod, Dövr paneli"
+  ],
+  "notes_signature": "EFPeMVayLJgSHaJm+xT5rc2erEegsrQtu++zIAuUHO1Ibg+0U0dG9Emg7rNu0ogynJKbVje6YURsIsl4+3E+6XCpHN3PexOLGvr+Im3mmXb6OqL2pSbcfD2TCaDbKe9YZYrDZzAmlRAMwKU4YzeznscVbtFJFYcb73DKTHGJjtOd4ky1VvxuTncA8A7MnWJN6A4/twwSgnVv4UuuCGm6uUloVZoLBQT62XSKAaRX2fKCudnfwQK4xN2miCsmo0ipOUf96X6E7HZRHALeQUR339Vh4V+C3U9SmMh9ohaxKPx3CzRE+4ZN0/PkT/MEglOtUZ2GXq+9FReG5UQG0An/cylRLl7tksthLEbVledVjSjq4068KAWlxP5tg1YxuW/piZxNaXzwdSDR9V/WWsdFIP/utMh9uYenSrU1uKqFqICmcdGektVd76AXi3J1sx7FYzEIeRZ+CGp8vm0VvhBIMgVxRSKgF153N10onynfvfkAYYy+PiiuJIKvqSMSKVIg"
+}
