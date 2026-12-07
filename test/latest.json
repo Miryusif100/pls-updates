@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.297",
-  "file": "test/releases/pls-0.9.47.297.zip",
-  "sha256": "39db2cf8aa5a467158fb98a6751b9734a8129c47cb3449f3016a0b48f98513c1",
-  "signature": "RGREEie6SC6MM5fYRAcOUN+VmOQEGEoiaXRgELIGPgBn6z2+miTnuwYjeCycEx/jAfOz9yhYzuFnXCIvf9Ck4r/XeoKCo/aWNxqgVRhuAloxJFT090t9cQ/4Dh4dg1bYY4uB/JkYx99viuxGtjqS0GKKRrauwIFNc12Xpd4aJocuc0TEYi3uDheU+DRWpYBapar0sws4YkVTCB3oCkqhCVmOGpsSqH4Zvfm103RcGtfnlZLYWaOUqP4t9v1GJkKUi24bzVHJSKBRzFQBzgHG8RTiQczsHhEep1DyIz+KGvfqKVcIM8VfqSYidYMsyjKsZguaRBn9TwNTrP8CJNaxt7rZodm9CHeIe7XEk1iFCi0v6v6QE8lr9vsQf8KXawyXfvNJ1RoIE0c35rv6KfJphyFPBBb3gkEt9nyFZPk4pUBtL6qZ8pNMbmqfnDVUBUt3hKvm8lHDaLZN1v8Dq+U3b1IhUcOuvC1THDeFZL8zDDoCKO4qib+LolPu4VKEjCtU",
-  "size": 9905455,
-  "released": "2026-12-07T07:07:50Z",
+  "version": "0.9.47.298",
+  "file": "test/releases/pls-0.9.47.298.zip",
+  "sha256": "e5a39a2eab198d704210688ee225ec15311e893c9bc65ed183c916e70f76360f",
+  "signature": "KL1im+0xa+LDYuH0igTOQn4Wig3KxY4girhLKTsB8/CbotCpNlg7N0Ge6SM3I2ls3MnnJynhU7o2nF3VwR/2WUwuKCwUcSSSsLpdMtjR4I/+5uIv3SYpWS/iJ0zOHkwlDQUsmxVSXDqPGY52jviDWPo4U9g6rvuazm4AZxxwebNtkWyC8jc97zKocgLKEhCcMhaQ8naZCOELjztQ4D+03viN10uY2RUGJpsw6JdJVuGYgrQLDhluRwOWNMTuv77RPRUTuysiYTALO9C7HQ9+lGw4O9Eax5R5I58MNvTUQkMCwhmgp7jOPMPzNjYZoVSVZHew7jmgvOr47zIQz/tQzSarKnykuJK/MpAZ5rJ3e03AyILt6aZdp6fbU4zGQrcpEteFTDNxTxVIHjFa8u0wpyvHFki8G24yPhHjnuTSmkiGB89VkHw06Jp3BO+elM5XsxJFl/j8S0m014r4niri4bwh7kKJeByEt+2lA02biCSTgOv7B5cRV7N2zcn2RRqj",
+  "size": 9919545,
+  "released": "2026-12-07T11:32:52Z",
   "notes": [
-    "#527 Radar alətləri: 13 skill, designtaste MCP, REVIEW.md (07.12)"
+    "#528 Kontragent dövriyyəsi, qaytarma paneli və Ətraflı (dörd qrup), Alt sənədlər → «Hazırla» pəncərəsi"
   ],
-  "notes_signature": "E9BFfKVuFe1t5WzGxgqLV3CQghMHuiJs1+Jbea8OjwtSCiKkJsVRdNaSGUz1n8lqVaqrGR04yOJT8uOEhtvKdxC20ubeFMExDm8+2Q9eADGSoJ1XQCCwdoxYj5Te/iRePgns+LX36+ukuD1ppsEexmzibcGRWSZpVjo2wypgRn2S7yXWj8wm87xslsbYu8/Ah/p2tz1e4U+BNqedznAJdl/gjisitQ6YA2V+/cqoqyUB8cB7k2/up+QhqCMRN185wceUaDdQMYsrM9ywFQQ//2lHNj+JIZVAHizyeONRmEDUuq3Qn4xUra13mN1CkcMjMEYzJp1D0/KEVoaYTXh0z2VDalBcQZcjGoevap23tgxcXDmU5eY7mxuh6bX7JGeHifh/WDRD//o+ffPqGgG8dtCupjvSgTsdcNw+MNUtKsBGUfFcQSbmE4UYPxtrIAJnThQDrOrdsNzPC00zYXH+m6edfCc7/TxMtmuy5q34WkpR3qgnXww+AEpcKDacFvnD"
+  "notes_signature": "1QXpYetOCID2sAEmdgdgFp+pbkdfrtR0Lswy+6D36d9umGAqUYtwGeZS3EDlgrUxdB0XNAHasS7jZep6nfsmag+TSAA6Ng6FSz9kwLzsrO6clml8CGoAZR5O5bZpwA/FRpgV3Zvau+t6jwXlVMBG/2zuqeWMZlLLx78gRr1vdkVpxkJVCRqjHxD2O3k0PcGFm28YrinNs/7lQn+buphyr3e/h+MkAps08NYRtV5BXjDxkCLCtoCqob2hz3TBZ0YL2x55jc2yT0yINRKOgNhyw5uEEGXv0K9PfsQ5J/cI3JfxSYcV1AfJ9S0HfLrIjdthH0fx7Peu9G82y4ophKzQ0ay1TC/OhkBMcHjwf22JZt4SpBqy6RUOLEOdI0AWNSpRnXgrstQFzp1Pk3+bRdgpDquuJoDQ6hFgizqVH0AZqL44a9A6H5/lWmVXdisW/A7RKApxAU0epTpZSyJCK1gLnBexUMbm82fM48l22TdXPh36oQfSVFJXFJi+LBtnqnjz"
 }

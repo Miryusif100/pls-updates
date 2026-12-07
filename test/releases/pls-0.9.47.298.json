@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.298",
+  "file": "test/releases/pls-0.9.47.298.zip",
+  "sha256": "e5a39a2eab198d704210688ee225ec15311e893c9bc65ed183c916e70f76360f",
+  "signature": "KL1im+0xa+LDYuH0igTOQn4Wig3KxY4girhLKTsB8/CbotCpNlg7N0Ge6SM3I2ls3MnnJynhU7o2nF3VwR/2WUwuKCwUcSSSsLpdMtjR4I/+5uIv3SYpWS/iJ0zOHkwlDQUsmxVSXDqPGY52jviDWPo4U9g6rvuazm4AZxxwebNtkWyC8jc97zKocgLKEhCcMhaQ8naZCOELjztQ4D+03viN10uY2RUGJpsw6JdJVuGYgrQLDhluRwOWNMTuv77RPRUTuysiYTALO9C7HQ9+lGw4O9Eax5R5I58MNvTUQkMCwhmgp7jOPMPzNjYZoVSVZHew7jmgvOr47zIQz/tQzSarKnykuJK/MpAZ5rJ3e03AyILt6aZdp6fbU4zGQrcpEteFTDNxTxVIHjFa8u0wpyvHFki8G24yPhHjnuTSmkiGB89VkHw06Jp3BO+elM5XsxJFl/j8S0m014r4niri4bwh7kKJeByEt+2lA02biCSTgOv7B5cRV7N2zcn2RRqj",
+  "size": 9919545,
+  "released": "2026-12-07T11:32:52Z",
+  "notes": [
+    "#528 Kontragent dövriyyəsi, qaytarma paneli və Ətraflı (dörd qrup), Alt sənədlər → «Hazırla» pəncərəsi"
+  ],
+  "notes_signature": "1QXpYetOCID2sAEmdgdgFp+pbkdfrtR0Lswy+6D36d9umGAqUYtwGeZS3EDlgrUxdB0XNAHasS7jZep6nfsmag+TSAA6Ng6FSz9kwLzsrO6clml8CGoAZR5O5bZpwA/FRpgV3Zvau+t6jwXlVMBG/2zuqeWMZlLLx78gRr1vdkVpxkJVCRqjHxD2O3k0PcGFm28YrinNs/7lQn+buphyr3e/h+MkAps08NYRtV5BXjDxkCLCtoCqob2hz3TBZ0YL2x55jc2yT0yINRKOgNhyw5uEEGXv0K9PfsQ5J/cI3JfxSYcV1AfJ9S0HfLrIjdthH0fx7Peu9G82y4ophKzQ0ay1TC/OhkBMcHjwf22JZt4SpBqy6RUOLEOdI0AWNSpRnXgrstQFzp1Pk3+bRdgpDquuJoDQ6hFgizqVH0AZqL44a9A6H5/lWmVXdisW/A7RKApxAU0epTpZSyJCK1gLnBexUMbm82fM48l22TdXPh36oQfSVFJXFJi+LBtnqnjz"
+}
