@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.296",
-  "file": "test/releases/pls-0.9.47.296.zip",
-  "sha256": "67e41e8e8b28e2594adc9060137e85ebfb41a9bd8d5ac20ea6ccb8162a1f99ba",
-  "signature": "lT0njUOIuvR7bgg0l/dklOC/gWGCYN/wm/7kIlNlbN7dPR91h5GjehrcuyrJTD7uNEN5nV0Vr4EkwWGwFtIhKBaNVw0J1SL6Ugk04EleJVjrkI/iFaH7DMJDZNWyyb/hT0HIUC00ewPZ1VbYHlzKKdDjiporhSXY6iL2AemWYLY7QWEBnf0Wv9xQWzQ7KR8/hbKAm9V2LN1GC7LUj1OU8C4SYVP5wPlFo/JDQB/ya026hD8RjFDxxzze2dhci2H6OZ+eoOm4EqP47WMHFoEMdySC+EFb281JYeLb3WC7hKkbVmyUwq5spvz37gtX/aiqviJkbj9WeIuOyhmSyfXcV5dxzydHU1tZ4n5SGlpvK2MqxfT2CWMNX+r1TKA8LJM9l6yJMR/hSZSu7uKUxcTeqPQB4VDeJXpStjy41dpgKHjR2DQ5626nBnkvkM4V2CX8rx4iXle/4n8klsoZ+x3NDPoPxsH1gLuHbHGW0eHBa45ysFx7GGpCrTXXoy/PfaLk",
+  "version": "0.9.47.297",
+  "file": "test/releases/pls-0.9.47.297.zip",
+  "sha256": "39db2cf8aa5a467158fb98a6751b9734a8129c47cb3449f3016a0b48f98513c1",
+  "signature": "RGREEie6SC6MM5fYRAcOUN+VmOQEGEoiaXRgELIGPgBn6z2+miTnuwYjeCycEx/jAfOz9yhYzuFnXCIvf9Ck4r/XeoKCo/aWNxqgVRhuAloxJFT090t9cQ/4Dh4dg1bYY4uB/JkYx99viuxGtjqS0GKKRrauwIFNc12Xpd4aJocuc0TEYi3uDheU+DRWpYBapar0sws4YkVTCB3oCkqhCVmOGpsSqH4Zvfm103RcGtfnlZLYWaOUqP4t9v1GJkKUi24bzVHJSKBRzFQBzgHG8RTiQczsHhEep1DyIz+KGvfqKVcIM8VfqSYidYMsyjKsZguaRBn9TwNTrP8CJNaxt7rZodm9CHeIe7XEk1iFCi0v6v6QE8lr9vsQf8KXawyXfvNJ1RoIE0c35rv6KfJphyFPBBb3gkEt9nyFZPk4pUBtL6qZ8pNMbmqfnDVUBUt3hKvm8lHDaLZN1v8Dq+U3b1IhUcOuvC1THDeFZL8zDDoCKO4qib+LolPu4VKEjCtU",
   "size": 9905455,
-  "released": "2026-12-07T05:48:32Z",
+  "released": "2026-12-07T07:07:50Z",
   "notes": [
-    "#526 Düzəliş və təsdiq: qaimə pəncərəsində «Sistemdə xəta» + iş zolağı aşağıda sabit"
+    "#527 Radar alətləri: 13 skill, designtaste MCP, REVIEW.md (07.12)"
   ],
-  "notes_signature": "IM4gjej30tkC4PI6PQXaLkLoUluM9y2rMzw9V+N3DzoNAYp8UFL+DhlDuJho/agIHQ8wAamNCpj4nEee9Iv29NzPGyjfTNo9QPUYt5cAdk1iS5uV5wAli+6iAyKztcB9VbKN6qSQWY2ua+xFGYs/igC+fxHfR2th4074j1wrzL5dAXz3BKZ0F6c4x4raHcK5zTWbgXtpWNWbNhHZKzBSwJwqVLR3gChKx6fKCb4oJ/mdLaKo9hBX+DOd1OD188ueufyXaOrlwXDX7TG7F606KBlUXKm5h/TJ8rytTuIQFVZ5P2YVlcZLwPAa344iGI7vgK5ZkPgGo/N4jIACvfUK2Lg1TKJ3/W3aX1Oo/NoawtTZcyhAhU3BzOMi2wxJ00rWCk1lq+dUn8Nl10p6G9hEo24NVs1M3or8UIHScD9KK7LxkcF1cFxK4focWUFiMMSkgyYLSkfclttOYBFNh9/R6G4n/BzaRb/MsHd3acIhXNdywr2UirSkKCvuHeyO3IDN"
+  "notes_signature": "E9BFfKVuFe1t5WzGxgqLV3CQghMHuiJs1+Jbea8OjwtSCiKkJsVRdNaSGUz1n8lqVaqrGR04yOJT8uOEhtvKdxC20ubeFMExDm8+2Q9eADGSoJ1XQCCwdoxYj5Te/iRePgns+LX36+ukuD1ppsEexmzibcGRWSZpVjo2wypgRn2S7yXWj8wm87xslsbYu8/Ah/p2tz1e4U+BNqedznAJdl/gjisitQ6YA2V+/cqoqyUB8cB7k2/up+QhqCMRN185wceUaDdQMYsrM9ywFQQ//2lHNj+JIZVAHizyeONRmEDUuq3Qn4xUra13mN1CkcMjMEYzJp1D0/KEVoaYTXh0z2VDalBcQZcjGoevap23tgxcXDmU5eY7mxuh6bX7JGeHifh/WDRD//o+ffPqGgG8dtCupjvSgTsdcNw+MNUtKsBGUfFcQSbmE4UYPxtrIAJnThQDrOrdsNzPC00zYXH+m6edfCc7/TxMtmuy5q34WkpR3qgnXww+AEpcKDacFvnD"
 }
