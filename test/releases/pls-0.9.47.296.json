@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.296",
+  "file": "test/releases/pls-0.9.47.296.zip",
+  "sha256": "67e41e8e8b28e2594adc9060137e85ebfb41a9bd8d5ac20ea6ccb8162a1f99ba",
+  "signature": "lT0njUOIuvR7bgg0l/dklOC/gWGCYN/wm/7kIlNlbN7dPR91h5GjehrcuyrJTD7uNEN5nV0Vr4EkwWGwFtIhKBaNVw0J1SL6Ugk04EleJVjrkI/iFaH7DMJDZNWyyb/hT0HIUC00ewPZ1VbYHlzKKdDjiporhSXY6iL2AemWYLY7QWEBnf0Wv9xQWzQ7KR8/hbKAm9V2LN1GC7LUj1OU8C4SYVP5wPlFo/JDQB/ya026hD8RjFDxxzze2dhci2H6OZ+eoOm4EqP47WMHFoEMdySC+EFb281JYeLb3WC7hKkbVmyUwq5spvz37gtX/aiqviJkbj9WeIuOyhmSyfXcV5dxzydHU1tZ4n5SGlpvK2MqxfT2CWMNX+r1TKA8LJM9l6yJMR/hSZSu7uKUxcTeqPQB4VDeJXpStjy41dpgKHjR2DQ5626nBnkvkM4V2CX8rx4iXle/4n8klsoZ+x3NDPoPxsH1gLuHbHGW0eHBa45ysFx7GGpCrTXXoy/PfaLk",
+  "size": 9905455,
+  "released": "2026-12-07T05:48:32Z",
+  "notes": [
+    "#526 Düzəliş və təsdiq: qaimə pəncərəsində «Sistemdə xəta» + iş zolağı aşağıda sabit"
+  ],
+  "notes_signature": "IM4gjej30tkC4PI6PQXaLkLoUluM9y2rMzw9V+N3DzoNAYp8UFL+DhlDuJho/agIHQ8wAamNCpj4nEee9Iv29NzPGyjfTNo9QPUYt5cAdk1iS5uV5wAli+6iAyKztcB9VbKN6qSQWY2ua+xFGYs/igC+fxHfR2th4074j1wrzL5dAXz3BKZ0F6c4x4raHcK5zTWbgXtpWNWbNhHZKzBSwJwqVLR3gChKx6fKCb4oJ/mdLaKo9hBX+DOd1OD188ueufyXaOrlwXDX7TG7F606KBlUXKm5h/TJ8rytTuIQFVZ5P2YVlcZLwPAa344iGI7vgK5ZkPgGo/N4jIACvfUK2Lg1TKJ3/W3aX1Oo/NoawtTZcyhAhU3BzOMi2wxJ00rWCk1lq+dUn8Nl10p6G9hEo24NVs1M3or8UIHScD9KK7LxkcF1cFxK4focWUFiMMSkgyYLSkfclttOYBFNh9/R6G4n/BzaRb/MsHd3acIhXNdywr2UirSkKCvuHeyO3IDN"
+}
