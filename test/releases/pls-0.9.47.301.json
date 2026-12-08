@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.301",
+  "file": "test/releases/pls-0.9.47.301.zip",
+  "sha256": "822c5417670630bc9ee14d3189ed295a414380fb7db1e15fda85d0914ecfa6c7",
+  "signature": "GWPcl0grEi5X0OX4G+Yl7YKW8BQf7ueU7wWGoUIX1cXqlsmq3QEcEDXrHIez490s7GBGRY6qkVzA9+s0E9F2JZH2+22Kc2DSPvM17sfKxclKvBF4vwBlEMyrygCp8hi2Y/yqhaDJOcrcftYYTGBMu1Dbi9CH4O3j80uJ6LWRTlvDYQt+HsXStOzzqk1oHFceVvlqvQuV6hcvFbGxEU0OqKPKiX8EAp3B6OqCDisUDrmpMcaZuqH0Kt5Oi/wmyjmXK1K1qbz0IUF/xgiYAx12Jzn0P4Rme44R6a98UivPMdZwBsGLVt0+1/j4rpri6rZMLP8NFF2V9kkr9s8XhFDVv1XQkw+5bls9mRE/95/2uXRkm8SksjetAXgDr3gOIScDw4Ulrq8RbfZZeWoiJ05om3JmUGV6QPD217QMUnNXqrxlHJSHYnX3NuvBLcfc2DWp+NuF7Zj2Zam1zWP88hYTVjWgkmZO58oPTj3gqRDbeKlXdqGYPqJ9kaOTKMuK/qoT",
+  "size": 9928340,
+  "released": "2026-12-08T19:59:34Z",
+  "notes": [
+    "#531 Əməliyyatlar: Yoxlama addımı MQ üslubunda (ST, Alış aktı, Avans)"
+  ],
+  "notes_signature": "ogMjqUImlnN+dKX7lhUx5gyUWM2T0BIZmqB3xnuyeom9AZeJDAn2fBten2QVuGo/PuC9AL/MUuTIhnntDj7x5tw/QtUd+ERbR5nJ6L5p9N4sIRGErPb5Z2t7tzHhcOSy54vvy7Zm6CMyHaZRem9fEZ6/7Z/eBm1s4VaA1HA2VD8rcMCxXSaU82Dx6wJwrUHi91GNf11fUEN5seepBng0a9Fz3v7UoJUVEDmx/4hiUSvZ9OREb2He3VXVGhvcm6ZSWeCthTfQ1rInJc1ytOanPzvgjnY4eG2qIO6cU24AsBNE+ksnjRr/sB2Hfs6hgx/0djiXn/6rFfCFJYY2FkRsvpUMpKugClWqVXvMWsbzI0MykzjiDUWVLJM0OSN60KITkmHJ3/UbxjcMocysXymWwqmJ21N4h7HLAvZG9FhFB0fTRb2wjRdzLpHi5lyM+Gw0Lzea3jjgti2SNwEexThfjTkruOf9pHG3l6QXeyotFTX+X9QXfBcoU/xF/3g8Sb6e"
+}
