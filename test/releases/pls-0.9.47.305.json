@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.305",
+  "file": "test/releases/pls-0.9.47.305.zip",
+  "sha256": "db876f154e499fd9045febb44bc9d93f4a31b6f380a7c8a183e27a09fba78259",
+  "signature": "fl/BU8G+LEJreiPaA+a+4/2HjgX0t+WqhpPYS9uQYE9xPDBFoqqDoclZm/i3Dv1gIVAnXAnh1I4gLjxhZ/bXl30LUCH1HZdltXi4D+3G4MCNLh42mAbX6/ckSsbUaIDM56KJQrbWC4JW0d6JohwsIexrWWsQKHBhowZs0PhO0WuF4ZcklhMap6tzzvbGdqCwFegMe9QEZDfzQosB9pCvcuSqme3HgSzucX/hp/O0lpvz7UBTonncRplkfwQAn+FS6vUbjT3PyrfJ3fjjouTO+aUE7lBzEiETmE1RAc4RgwQZX2V5Rwo8fSZfHlZYNSgQpA/fNK0baABZPcDeEcdp9KbocBVtCDELNP5sVxNxKJ7OemHbHT0kgPZybkYkkyyX9a0dzpiosjZa9diHt8bsv/kxNI3SLDqzOFbY/NlkNrjHOF+uMB7d57WdSE8cKev3F8UHH23oHEgSzBjxdJW4Ieo1tejNl+DPutndHwuw2YuBNQ1X2Ege7DRRE/AQOksY",
+  "size": 9934352,
+  "released": "2026-12-09T08:04:06Z",
+  "notes": [
+    "#534 Malın kodunun məlumat kartı — kod göstərilən hər yerdə"
+  ],
+  "notes_signature": "0ugqA+9e86DH0wvWWped0cWrNEK10ChrUxKoyh+8hsYc2JSvxf7iFnFSdxEK66YKm0FZFc3EfK4G0GqOglyQCvPpddPQ8wglF2YCKbWFK0wPasAO5qi6gtd92KMkilsdw43y1geh4pNZaWl/tfz224n6ty/K94Wmr25ynye90o9WCrHGfk/YWBsOp+Ui5XjMLH9+mWkLeOHAHvjw83s7o5KkRpbSlk8iHDUu3zUjWL6OEkFiQ+wfPVnBQ7AviM7c54nxdnKw7HwDEKE0mSPvAMssR0MBgszdetl9u+9MgWDd3YuCtcT7ZwuQC0xuRIidlzfqr81JK0JoG/Iytk7k6gjVPvVWW54dMAtfrzkPyggE8ZBKn21Kcf76AehMSvcK6tXufavLGKcbXnzY9WmvqkGCcrpllI6ITS/fi1CNh2k9pMzduxzwCMnk1bNJTTwyB+95kpZb3yz3Kp2mEcbUSD97fvHkWhpsTmdxQqnmMM22X9H1Se9Qx6YidE34STOU"
+}
