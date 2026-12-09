@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.302",
-  "file": "test/releases/pls-0.9.47.302.zip",
-  "sha256": "d28b7e3f7a356f26d14654d0cae4603bf0651867dfe29d1e541ee040b2080692",
-  "signature": "d++OHgzrfrLbw1z+RIbINvoSsaUc2PNJwZ4SeZ0tcfulVZx2R/oHZEUH3fgWa1HyJfgoLaNiEILOyb0C2EGzjRwKn01nBSWVyx8auL1AX3avj8yIzMRbJec+gmz/7VnnDpaL8/RTT5AbsBpvFLq6oHGc6JudjGQ3u/QyengPXvGWGSiuXCCFCB4BgzYHz4Ur7QyvAHfxujOWOI/mg+RFvr3ipf/TQRPljV9SR28ZROGj1KsbtG3Aq6nky+7fkPIZAB02ieXX8DFxvpt4Df2Rrw0UizQd7tkFgd/FkFnnvaaQUxS9eeikhkRaGiheoMbLyi/rlvPEYT2mHEb80Y3PJcbfifdzUMQaVAKLtNYrIUVAGQxoGISpgN9wfc6aapKDMYUtqqmcPLJ6nnPiJ+2tkDT2RafhVJ+Lmh095hqFno4of2hn6aU8fc/Jtnb+dzwL5Fm2T01cimnF+1+yUkRrULb20/MlXMon5mMEzNLTpm/kCY2lokWnLxLLa9GfxfkM",
-  "size": 9928560,
-  "released": "2026-12-09T06:07:16Z",
+  "version": "0.9.47.303",
+  "file": "test/releases/pls-0.9.47.303.zip",
+  "sha256": "242d312f4649291b1a08a7adea8efbf740641260421b5db8da283cac4dc55e8a",
+  "signature": "agJroMAifKyeonnbxF5ala/Af+02O9J7pd/d144kxL329j2MmJA+9IMj77t4Sxf933HukNgx5i/fwqa5QcM4tx1AAPbUyPygbM8ezr+S55PKKK9uMypuNbSe6iXApifyehBz5esxiX8G6ZUXgwiKRRVE52YDJVZAq8s3clu2HsLL176rADJIwaJ7HG4Wj0xltko+ssOmvRB/EPvLgl6pGCW0yPebXNRaTZLmaSFOVpV+7fDNHj2BCUxsSYYc3q4sWvQeEay5RR1FD9L3ng04s4UT8xNHXzGQpMn31icKcHLASCO5mENsK8EJwjf3RuRvd9dV7FD3O1MdmGISav75TGCpbQcbCDlK3E2Q6gRdKgVXMrK4OpUxG9ERfQivhSPA7w6IU9OhWvJRDU4USqihw8TRTlYaeAE2DQjEaKxkrEvU0MDvp928yZPpYUDW6DzOJfRki8KqZ4/6cBqyBnEbrBTqDb8TNVI1Jzql23Ftx4vVHgI2SiOFXQT5grxFN6ek",
+  "size": 9929631,
+  "released": "2026-12-09T06:21:54Z",
   "notes": [
-    "#532 Məlumat › Sənədlər: ADOC yükləmədən sonra düymələr itmir"
+    "#533 PIN 1 / PIN 2 PLS giriş pəncərəsində (myGov ailəsi)"
   ],
-  "notes_signature": "PJ3k48cUQazIiAoh0YzME3cXpqgiY1PsukqGyi0jberMrESlqYByEvDzxdiEqVf5qh2qHjy1EJ7/rGN0dbKqgHwvtBirOegopVjv03Kx/84F4A9Shu2zyZmCdf8EBEdHGtSVX7qD0YvAPzchhj5UbiJkZbMW0s2KONlXLMouzfoLK3CsZvPBiY/p+Az00Qq9LZj8u7N3BOtJSxuMktrrET2pkUZQ7NFpzarC7C9HBW4+PTPWOcr6yNfNVuVi0WteVU9iLJ4k2kLKvX06EAOGMgAkkD6JcjZNzdo1o8cx2bt3mfzbylUcyev/Y6UDifiqhoUQBclrcuhKQVI1mgxQNl2FK+ewAGM2Xif0bRCxJbwyyuIgo/uH/0xO5IhqblQtc/fjWio+yIU9rvnv6S0PCRj3O1USuMwDmg//NZY+3jFVYrUo1+JqVBZTagpTZ9EG90CS4V6B4GPoCGxpO+aBJLr7wzAez7WvA4e6O8CIp2unicCqQPP2TRUTuVU4MGZz"
+  "notes_signature": "zmpoKLhPf54TPRZOG9SQdTuANhmF2/GkuqbO+EYeWN4JNzS7QIX61OT38JEcz9Z2Si+kCrr2dynEE2+grEDzMMhZbhQ5KR0eyylKymKD9PdOlEsDFz9/8UiKbwgOkW98F57VbWKjCbP6tJPquVhl9YwLAMFOZhmI6qEPEgTPBZ5Lp4dxbKmRy9Mg+C+z8w2Mk0fOITHrIVAfQsPzddA8ArqrJgKe8jeTWhuQJr56BdH6s0UGEl63B948B3MwsRStySzy306VvAvR2yHb9DGSjusuOz2fSfaZYOiwd2gAqd1+bSVN1LRRLERZ7gm6yjMa039+VVR0wH4w8Jt4h47zhvB9WGAxOiapN4JZwHtejqOl7T2J6vl3C+ax1wGNV111S8xZ+HTxM0W59I9QTEql9msG6J9ATvKO1C/gLTwjTYeR9V0XLW8Sjf5d1sD6Vm5DB+hLoZsUaYpryqZ2WJd09QNiXBp5zRfDj11GvQmXOso278BZLwJ4aO53NiUi3s7Q"
 }
