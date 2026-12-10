@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.309",
+  "file": "test/releases/pls-0.9.47.309.zip",
+  "sha256": "6beebd8e85652752a140d093f4a47ca6806dfdda30e072e374ae972768a328de",
+  "signature": "VaFi5WUi0sikaHh/P5XtyYdFkTT1xFgJlUpx5gmTAtlZyicNKwdkSrtHCeEq3YMsu+9Es+Dga+hq/hGvn1kyT8z7tp7+jeUIXUeH6w7Bcy0VFfNkb1z/aCwhfR0Z2pZTF/rZCkOdR2rkwKlPAvhnpFa18NcySpkjO7GUutyAVwQEM02Xv1nS7y776vQNpvksMfqZYZn6noE7vu3X6A5o3LxGrdFKZgKvj0etatLKA/EE9Eocp+1RL1cJLgBjoL95t0nrIoJH2xVkllqaQTHGctnHn/J2pSxOzNco5eTgHOW2X6TLvjBHXj6BWbZM9nlfmSNHO0xYDfYsiNZEeHsKpxAqUy6WfEegXa1iOrXx45vDxk0TJKaOEn64FrVjsAx55mZ9rV6eJfO65QGJ7denC8sjsrBOdZqKJYKsfCj/zwdi+Q1W1KmTOm4fIFXOekldeW2JSwuI6AhwITwCIYW/Wbul5q+EIiG6Na/eYG0DwMMmmXZe93C04qf9dJbr0CWo",
+  "size": 9938493,
+  "released": "2026-12-10T12:33:53Z",
+  "notes": [
+    "#539 Məktublar: kameral məktubdan bəyannamə Bəyannamələr modulunda açılır"
+  ],
+  "notes_signature": "xVL+PypK9AsaY1gPIuKowjO/YIPq+7S3RzH7HdAHygyJ0QKydWq8Sh+it+qVUSS+SLYJq8xRplmCNDpmqD4RYOj3z5MKFT2xGU1LG+19BosKGKxe4JpmBGKoQlco1VRSnLTlRKaLE2OHuTpM2LJnUbuYRfRQUU1AFIZ7i8wPnq8Qq/oSjQBLOl2YU8ngS028XEX3TFqsRcgCKACVaKu5TiJH95TmeDQIAmot+GkjfK1OvmeYLMcoQ87yXZ8YHbN+42BbxVlRibPscHIn0v8WYWWil97wStFhk3xIb/D+otTrXyI0wGU5Nonj0nTwza6QmUyq17n7galJjCELK5OebPb0bgPcBaDGzQLM7R7DMImZRYwkVKBkboqM4356YGKx0u0T4khNhwyUhRfsI3tvMZVxLgU96SbfVmJNHAJKl8fuBTcI5xjsSRf9yUrBaosr/4z4QzUiNJCSuYUpv6H3ysNzVzV/re5Ah7fcutXrD0R6l8QUM8iJAhl5RDvkVRVt"
+}
