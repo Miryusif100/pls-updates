@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.310",
+  "file": "test/releases/pls-0.9.47.310.zip",
+  "sha256": "12fdafa33ece48b551d490b4adb6526c651ff1102aa44151f34fc07da858adca",
+  "signature": "hE8pqofL5pK+SEawjyBYYcbX3DxqZc6GQ6AcIz1JVys7KfBazHogvnZv9CNIoDotdQ5jZVgnlGMIC9hHmYfuqmcYETETvU7wKFutLWzOsJQ32gnIRFs5ToT9BjYUMW3VItM3CSmIObCR8yoOFGtePnr8np0U+jBhoZNX8cBhExlAhHRZY5igTESRNjeKxksJPMioLbfODe8p1e7VnUTV2gmEAr+WgFjnFWdp37h84wl/2b+vOr36QRiD3dBi7bJIiqtF8sovjYbt8HDK6PSZgk8b1QFRI79I3rmkbQrXTBJmCfRNHtCZ9fzyLRaUiuDxoaF1ghMHp9wTCc27x84WxUd6Z77B/hU3ovIbqn9zLhs2YzfN879hXbXjTwO9rJbqMDzr4CbSl6YSFA/ycSY1k8UhKEaIDu3XaH2L5uBGqDN6dqXZcW2cp/AzTJvMPMPdU9avImbvKIzoub/sq7jpVYyTZfALkeSnWF3ckkm0zipzKIVSj2lNyc0D3NCOvgTk",
+  "size": 9940599,
+  "released": "2026-12-10T14:09:14Z",
+  "notes": [
+    "#540 E-qaimə əməliyyatları: «Səbəb» xətası, Excel yükləmə/gedişat, «Sıfırla» və «Yeni qaytarma» pəncərələri"
+  ],
+  "notes_signature": "MXEw8hmhehjKzpsxz1fPV2FJkWTJsih7GBs80aYb4AJpzP5eQ8twAGq5uRFmUavDNfegCMU6ebbTqO0wGWPGHTnEjtbDgXNTSTpr56aTzYJV6R5EUTDH1bXt0k3yYO/3ZCEq9CK0jleMIFLMWMVswyLHirQkrq/tIgDZSRE07WUw2RiEpR0eypLzjLUTWvBWFqnxvVLHxtNasPlJytODNZ7edGsQa4hmrKt8usCQDgP9uEUjJ8SuzoHQKKhcQX/b/8Bk61w2htfYUwNX8jjTyEYG0DyruifhHSfyEnu+PhypNoY3INPZRQrdVGd2+ylRWoKikIUvvlLfXRFTepJuYBEb9SaO5naoEaY0beUeYIQ/+63kmZFW4LAScwWZZc9DSY6VyUHKmlObMnXASKius7nX0XEdntF3dKSzHheYp0lRHya7ObWKFyCrUSFFK7a/tt91KME06mDuPM5Jljb7gxaX0pG9VR4z8n5Jqr2ldmFUGQALDTIPzosahxuINMD0"
+}
