@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.313",
+  "file": "test/releases/pls-0.9.47.313.zip",
+  "sha256": "e290396f9d9c73c4eb22faa6b18a10451bffd6bace96425980d527914015edaf",
+  "signature": "N5opfQpSZxjDeevVwzrtgChMxIQYvNn+UkQqxNDKyL7yWTMEEOKZk+/dL6Z3YRvnApznZOm5oS1JrRcJtcghu2pULzdZWADz95oRNC5jXPyzkKjBRqjWrqojfx6hDwAvAMu9xBEWd+H6rwXRPfwv2tx8RnSzu2PuyMjU1U81xOhY1dIoiJQOxj9lB6wC0kIVfnC229aXmzffKIXwMBC9JXyisuWX3lVPfgwcwm9Ff3sB8eL1SSW7To7twR2Kn+tCEZEHJIoAwYaBCE3SYoVL8MpyY1ntekXW14IJiwmRay0uXWpKj45FRGVbe2PYkPc+xklrYW4i22htYdMGdqrYa9zdXtFq/My8VoHwesfX4VNDOpsxi0Zc03XTOBg662bi0+7NJRWOdMzdbvm6AgGVXpFXiEcqBfYtXYES+RXqUWkQVcFO3c1fBMPVaFgOM/vdO9JTREIJyRDeex0xoz6bsTM3j7L92/UBxoYHHJ2OZ5QcvWzCQGpdpZwJmHlGhCmG",
+  "size": 9972257,
+  "released": "2026-12-11T05:20:18Z",
+  "notes": [
+    "#543 «Mal qalığı»: malın kodu üzrə qalıq, malın pəncərəsi, vahid və əmsal (1-ci mərhələ)"
+  ],
+  "notes_signature": "2Kziiecz4EAzz+aREMl/mBfUn6OKvp2GEKhv70BPB95gzf8L+Ri5Pk+2PtZTvAGQ5D1hLQ5ff5Mm7lp6nDJUcUPbhqw4h7R64c47fLruLiCUBghpU/rlaKprgs4+hiKHrZu88HRsCkySsCoEBx52FPxHkGWWwf0mIsVghiMcOr46azD2fwBjilOaQtyRtrXbRRqG1j5iA8Zu141dPwIC1z+SsBuMzgBIT8pa7psaUfbk6qRmxLPQof+03zxXEgh3ZCcVfdSBNjmgsvnEKQbfdyyMa0QAIYq2F9XsKjL9a7LE9xFRSFEJDB2vWwesoM+Z0982p3NmiF3Wm3+lSybqIvHdvXADvXxjK8HGwKNNKdczzCthTvqiARYDKoW2AqzFhN80IxrDmdWoWECZpf7gG2prHxMD0l8ZhhWaywcWuqg9JQidsxwVPUQNTZawyRw3bLuo2j55ajSgIU6WTvv1jsMLYcLNzwUXwq39YiBYjk6r7Vk0gYiS3W+zaDtMvcKK"
+}
