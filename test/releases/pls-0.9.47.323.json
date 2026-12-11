@@ -1,0 +1,17 @@
+{
+  "version": "0.9.47.323",
+  "file": "test/releases/pls-0.9.47.323.zip",
+  "sha256": "f2a38fbaccf4c46fbdac4c5dad866ee351a19ff7572a8d920147817ed61ccb49",
+  "signature": "rduNPH6jCUnJ1DHXvBGKH3kc3Ilog5bexAdnrykORUBMMJoc39uNxeTH2KFDESYkfJ40LkVxKHOAYLKdGZ44XaamnfsHB1ezzP+yuUJ9M6aI8j98p5D6LgYj9wIXY/4O29qOIPuEdFa1FLVRMWfneaync+pZd9/gqQSXRQwAjvQKKuLmuIgIMvmsLnRmK5mlYUhNBWiGP4eCeSElU2xjtWj7Nsp2QwnQtrup6jEt5G9W6QOhnzZa+AvWGttvZLEEegIC5o425G9Ic9Y0jILVVBmqql2NK3wGyBZgExfv6Q0Vb07Q09XecZmAymorp4aP0uJLD5KIqJIziEPuxJQ3wu+jFJozraXjVZyiySrwqmrGe8vYqyRB/PHmgEdWbxxhI19nNPe85Wd7tpGpdiSaSlZBwyrPjoZRJnkIYhwHRSjtNOC6bbVdzOU4M1ijE4EPnlcdbvbOWa1Xwc7TqNahdKLR0CSa0L6Fk4Q3fUz/HryCkZ8rOKh0rSHKQS3SVBWX",
+  "size": 9986314,
+  "released": "2026-12-11T08:55:10Z",
+  "notes": [
+    "#557 Claude/stabil acar",
+    "#563 Bump the minor-patch group in /extension with 2 updates",
+    "#561 Bump actions/setup-node from 7.1.0 to 7.2.0",
+    "#560 Bump anthropics/claude-code-action from 1.0.290 to 1.0.296",
+    "#558 Q-218: ünvan sətri səliqəli və azərbaycanca, pls.html, ayrıca pəncərə",
+    "#566 main is-ə birləşdirilir (PR 557-dən sonra PLS-Burax üçün)"
+  ],
+  "notes_signature": "ERPtBLc1S9hmO8493VrqD1Zs/lQ1Z6MUcrOtu59H8j4fMki6NjOe+H3M0t4138TPx9p2dWf7SVbb4xNpMxviyZz2mkx1+6m/xL0J+M0eADyWFtrrzcPgwMiE/zDgVKPRX30F56sFRi/NrA8rQ34Q8uL9PKLbIiihdqEF/Q8nPa1z7D5weoQKBx+JJQR4xXAlyGWud0/plh95jtMSZHmqI8Ynp/EpKULLOKXFC6uc1mAFeHhLOJVzhmg1G4kOampY5tMR8X+vjRk3PUf3Hkw/67nLCfoQf/6ZZxwoqCrnVb2AVsaHMVQeCqSZX3geAWXE9wsw7GrsT5jen9eyYqJtVQD3389mFcGh29iLLZRQPdE/1kjQjCqszLjDFkR+gRL3pUYoeXIvtY05chJr0ScB01WxhvMkTqoUljsJhzGh2uZxXYym2rfwD3JU8n57VN8rdhvMiMF6E9Y8S34qTqObBOzdN2LaOQLnME8TvR15qusZcM+/1CRyrxYOLdvEvJNe"
+}
