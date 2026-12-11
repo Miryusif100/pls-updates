@@ -1,0 +1,15 @@
+{
+  "version": "0.9.47.320",
+  "file": "test/releases/pls-0.9.47.320.zip",
+  "sha256": "e5428e092d7ae632bd4a6a6fc83c5a7efcd81e990242b6b69e6a646faee08c72",
+  "signature": "bWzirC2FGXhMTGhUhXcl4EtfGC/9hCufYhZ5cludJxZM+8rvBlo1tSmKjAZE59L063Dxbv+s+XXlCxTE1kwI3jPXBcJxaW7q4bWm4JAGJEDLlIV0c3ifuQT+rFNqGhMbS+KNLlyz7FKjsOXsgkYT/kI44KGpWtXa/rI7xpo0honp4mmUKT/k8zXtiluZoDhTc3DT1kWOhjXDN8wbbpCmJTnyCKZ5TXiUnIM9GXXdo+jF62U3IEGLePX2bR8Hlp5CYzTBKlMycANFIxw8EAMQFPRAzKIYzVq9OLEChaTdQLTdzGrsROCMzxZtHRm65o3xI0LuGPMkOPlbM2YO6x4KuHOLLmL2v7mjm1b/6L1DqRzrJ7rF2pA6lycvmOier/6jq1fNUh1ev5SwCMbhj4aMs7q3SDOAZm/840ozDHuuTMch7O/WgSajTxSTgW2K7mxdihtMp2bfNe+qsSG8oJZJxXPdEXhPBDWzrOmXtDXj4rtaedOvM30xvngQbMdQ0qA6",
+  "size": 9980714,
+  "released": "2026-12-11T08:29:14Z",
+  "notes": [
+    "#552 Audit 11.12: S5, S6 və bərpa kodu məktubunun mövzusu",
+    "#553 GitHub dil statistikası: maket və nümunələr sayılmasın",
+    "#554 Ehtiyat nəzarəti: gecikmə həddi 48 saat (#474)",
+    "#556 Q-217: stabil buraxılışın ayrıca imza açarı"
+  ],
+  "notes_signature": "Ssoz8YcTqXM4lIq3yGQfCEej2lQNulgiSQM/mwX12MsZIWJ/KNmK3F2NzezZK+JgOxFzVEawdwiUZK3ZbB9dW/prpO5d9FE7iBwuCbjfgtJM5Opwwr22NJtyHocrPenQ+uB0utnSzS75v7ZV8DGze7qKxy9fmAwuISZ9fUiK2lN5GOhuq6sdvZqCGRs97NuVFuAfCC3DEp6UfBvT0pYLnWCyb8m2WDkKaizLSEldEa72PX76bBQJmQgiYr/x6GI5tZkOH4QMZDRYEyn5OcFLJZBvXsCk2iAdStEOY6yUfR0f8Yz4UPwN7r75cdYUahmmZnNaH+m7i88WuHBS02yg+IlqMIaEg9A8hQK7h60aMXeFC/P1kp+fmXkqc5sKkqdm+NDfG9yqnOqFa9jdLWbFDWnIndf+pHJ7SGOyJs4liQZtdJgZ+8sAygSd1SbQB+dimOUv5H5uDpVV0DaYllQ4Wde7WpQwIwHnyb1LH3qZkAaWBQBzPuEXTsDJFdKbCkrf"
+}

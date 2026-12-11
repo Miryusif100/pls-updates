@@ -1,12 +1,15 @@
 {
-  "version": "0.9.47.319",
-  "file": "test/releases/pls-0.9.47.319.zip",
-  "sha256": "d1cbfbf7ebb462ba1dba01b3cc59dfa21b22f2c62f4870f286828ce1248c2395",
-  "signature": "WUigD+CG04jC+uJOvN+ntr0lQ2OCiuxQx0NW4Gir//QBy8WkwRO9F07yf7uum4Rr0nEta8ZaWgqS8mEk65lMsipOh5ry7AqaDS/8B9zYcqJ8ti16FFdiDX+B3u+TSHw9wvAPMpWqeqF+CzY9ww9CHPiEqMdWBYFyTljs2iIUK1LnnBgxH8w3EJVYE+76Yk3qQRvPK1ZiQrw+EOEZAVVkAGaz5FLkBn8/JIApOme0kp56lyqqcx2HUwRUwiAaGp8bxAxXEbsX1Wlcp49J3MKiipy0EziHlRSZvrjvAGzWLbJYV7mJlxwtr/gI2mBAxP7uXrBaYq80qlCZ52EnpyHSk/QVWWreRF451++sBhaLMG4DhNba+Ho+AJsT5M5QEYdnnl2KZjptYN6wf9hlfXXY9x6hl4f/icBFiQ0hOHg5Q5jANaF5lQBOCGWfyDuXA0bXV25CX178IlGLqZJlVqIbAtSr3tpgNuunNxhVLGxsPbIhtslil+nhf7gx75PhkKrm",
-  "size": 9980344,
-  "released": "2026-12-11T07:40:12Z",
+  "version": "0.9.47.320",
+  "file": "test/releases/pls-0.9.47.320.zip",
+  "sha256": "e5428e092d7ae632bd4a6a6fc83c5a7efcd81e990242b6b69e6a646faee08c72",
+  "signature": "bWzirC2FGXhMTGhUhXcl4EtfGC/9hCufYhZ5cludJxZM+8rvBlo1tSmKjAZE59L063Dxbv+s+XXlCxTE1kwI3jPXBcJxaW7q4bWm4JAGJEDLlIV0c3ifuQT+rFNqGhMbS+KNLlyz7FKjsOXsgkYT/kI44KGpWtXa/rI7xpo0honp4mmUKT/k8zXtiluZoDhTc3DT1kWOhjXDN8wbbpCmJTnyCKZ5TXiUnIM9GXXdo+jF62U3IEGLePX2bR8Hlp5CYzTBKlMycANFIxw8EAMQFPRAzKIYzVq9OLEChaTdQLTdzGrsROCMzxZtHRm65o3xI0LuGPMkOPlbM2YO6x4KuHOLLmL2v7mjm1b/6L1DqRzrJ7rF2pA6lycvmOier/6jq1fNUh1ev5SwCMbhj4aMs7q3SDOAZm/840ozDHuuTMch7O/WgSajTxSTgW2K7mxdihtMp2bfNe+qsSG8oJZJxXPdEXhPBDWzrOmXtDXj4rtaedOvM30xvngQbMdQ0qA6",
+  "size": 9980714,
+  "released": "2026-12-11T08:29:14Z",
   "notes": [
-    "#551 Q-216: şifrə bərpasının əsas yolu e-poçt kodu, müvəqqəti şifrə ehtiyat"
+    "#552 Audit 11.12: S5, S6 və bərpa kodu məktubunun mövzusu",
+    "#553 GitHub dil statistikası: maket və nümunələr sayılmasın",
+    "#554 Ehtiyat nəzarəti: gecikmə həddi 48 saat (#474)",
+    "#556 Q-217: stabil buraxılışın ayrıca imza açarı"
   ],
-  "notes_signature": "kPVqswYx4C/dprFv0JEuUSgZ3XtYWmYX4ZFXIseJYD6yq3XyFb4Su8cij7JsyhWZrXsV/uqhCXajXQ+zHyrqd+ShcjT13t0pf3MCIR2DHq+ype1zG1wbBkt4RF4GB3ZjitI8YZWS1mZq5CQdsqG1GIKm2NZonPLhm1aLdq08swZeJFrekkKPrYULFWnSDg0whGETWJyNeM37uoDqU3raqPxW7w87cLixi+qPLA7Xm+hmTQuKohTvgQuGZMPk4r89IysdH1xvzSUnf5k6agy9eguMBSrtv4iPPda0EDLseS04yOGqtYReP0BGQpdFwPK9/pL9HbTuJVYxl9CMks1SmGNIPmUrrZBLXkb2okea1uPr9+Ld02ZOUQu6KFMVguqL+oc0odd2YnTOtFURU4LvkiGQyDvXr8W19CQT9mJmHdG7SVWk+eV5tZyvDeTUSeTUjDnX6SGHCEukCwWm6PNcEVd/cjzm8QVQ2el2U5SKqQWPbRc9Nf4zkrZfA9qo/T3P"
+  "notes_signature": "Ssoz8YcTqXM4lIq3yGQfCEej2lQNulgiSQM/mwX12MsZIWJ/KNmK3F2NzezZK+JgOxFzVEawdwiUZK3ZbB9dW/prpO5d9FE7iBwuCbjfgtJM5Opwwr22NJtyHocrPenQ+uB0utnSzS75v7ZV8DGze7qKxy9fmAwuISZ9fUiK2lN5GOhuq6sdvZqCGRs97NuVFuAfCC3DEp6UfBvT0pYLnWCyb8m2WDkKaizLSEldEa72PX76bBQJmQgiYr/x6GI5tZkOH4QMZDRYEyn5OcFLJZBvXsCk2iAdStEOY6yUfR0f8Yz4UPwN7r75cdYUahmmZnNaH+m7i88WuHBS02yg+IlqMIaEg9A8hQK7h60aMXeFC/P1kp+fmXkqc5sKkqdm+NDfG9yqnOqFa9jdLWbFDWnIndf+pHJ7SGOyJs4liQZtdJgZ+8sAygSd1SbQB+dimOUv5H5uDpVV0DaYllQ4Wde7WpQwIwHnyb1LH3qZkAaWBQBzPuEXTsDJFdKbCkrf"
 }
