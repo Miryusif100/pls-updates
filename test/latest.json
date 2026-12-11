@@ -1,12 +1,13 @@
 {
-  "version": "0.9.47.316",
-  "file": "test/releases/pls-0.9.47.316.zip",
-  "sha256": "9cd38ea52a8ba2d9e90ce649c157391873ef48df478db536a7bdb77361400962",
-  "signature": "Ezj3B7vQRMDjfmEn0vOek+T6uprc07/Ug5IqXzgtQqDDgFktxn984Jb0ZN2R5POtfKdOMofgMV03iRvq19CR4qQhEsZ0vD+rP/0G8JTERfanBxtVI/ir0nr5uWteTUlTR+emfBl3XOCeG9ZFZeWUsQFNt3dKEUf3pyc1qnvRsMIuf70BS5WjXVM8CB2OCJYTKLRKkl1RUZ8P5W6oIx1cfA9WQj8QMBYSW5IYto8ctm0xwxeC5OcoULBbsQb0T+e8Bs/GMV2awE/fGXqbFAqv3TshOEAykr31qBhx2qpnYMApRiF+Mhw67v6tqQ5Z+rFxAD1rzd0mI7ScNWCH0H1STPvpz4M7k+y5y2QJPPezi2f4dE7IzfAGLEUtFwXz7ccyFSYWBDaZ/U+8wmlezb2wlVqXFkzRLR+3JEJzNN7LG7DksMf7+DJ89nyFuRf3lX9Z94duHKOiP60/JL6/Kw/4RBu3xchzOWPzsMgeMu9Zl7bwv+dw2PwFV6AqquaWBGRD",
-  "size": 9978550,
-  "released": "2026-12-11T07:10:19Z",
+  "version": "0.9.47.317",
+  "file": "test/releases/pls-0.9.47.317.zip",
+  "sha256": "a90f12de5514ccca1552c9f8afc3265f9de872945a20132f0ea40d94eedcfc35",
+  "signature": "wrBRuffUfeQz7zAvzxFRzYoljxG+UQ4TsoLerMmWgq8KG7aj/hw1FxLfrCrUFM13Qypr6r5Isv3niPmm29HWPDUoycv/nvcgyTJ+7EhAQX6j5q11+R03/vHgCZcldTRJnoIAGh1s4+Q2vElqdSWYgAwmQYoS4NAjgEDgduQnFZYDM2wjuVpq4ZhgUe9iKwAcHu1eDAtTMjv10vC+48Cjv/waUJoYM+/1jQQk3BpogL7BB7btlt5B8kkAnvq25EMsDA8IO8RquvM1tcmnt48NN3chogvaPtGhOtKYYpM4SfyK+Ko6cSSdPtIDpmaByqInnBY9xrmefYO1TdQAC6dUBCB/bpmndXvITNx1RnkqQJZUFVUipSnDfVi2PzHJHcHm2/Bdx+6hg4ZWzeXUMq/hs4wDCWOLPz9mNzX3yfY+q74kxMuN9whRmhc/cLIDdy6vYwaidA+nKSAKxjkCndlqogm4eKBDrfSn32ZRpzjp8Yzl9M18XhkZ18QiETU1qjgm",
+  "size": 9978820,
+  "released": "2026-12-11T07:26:17Z",
   "notes": [
-    "#547 Təhlükəsizlik auditi 11.12: server hədləri, sirli CI işləri buludda, asılılıqlar"
+    "#548 Skillər: unslop-ui və icm-architect (X paylaşımı 11.12)",
+    "#549 Q-215: stable buraxılışın ayrıca imzası (audit G1)"
   ],
-  "notes_signature": "y/FiSzVr8esbz8b7JPUPxFLS0PSk1aw7zr2frHxZ3XtdRylZuspNAC4nFryrXXYwtI87KX+b5zwuqP4XFP2E6fNDEm0t6ymLyWoTyAmY54pOHCgUIQCdsmUgstxhvGikQj9cy+hhaV7PUdDba+f8P0v0Oga1OH92TmsP0kQtrGgnUNNgIvLjabNtNuYIoHwGL5PPhwv/w8L7SCdSURu+ThNdQ6yMbxPWZXcvsegMqMjBgxpqpwlefSmtl53gZzZPjiCv+4XrH5KwRkyGGUPvs+s18IGR2f4BaQCSIilqtFcSxOQasAH8udcNCtUSczt9hfg80FPj2ZZDXFWEvJnODI3FT1m1cHDnefca8pxV+Tie/x6kPMfd/3FLhghWGAFNEhVHy+WopQ5U5R33QsuHwmdFEMIKZr8K5Whw2yMiZM8aecCvlvlSHmx60TfikDonHV/EtHtjX3+G3+MeLb+80HosJE6wznkildacWbrOoD9J0PraltIa1undhOjz0mBB"
+  "notes_signature": "B6MYxaTk6TjBUIp8vS+h0m+nO7Mt1ZDsNEyAcVzSaaFeeLXKTq56C8YxcYZH+0r1yOjrytW3iAAm4Qqyc4jGwHtGkD9L0Gjgg1j0DFyO0clP77sF+PRQW+bjM/oY/upM3/k4bkuGDOooc89VhVWA6NO1e6oXzDyesL0FIIh3a+xl83B0lBnBND5oqnuFQ+fskbMK5VxiqNpe2/7Y/xW68e5SIeynFdyPKjjhmWwpVJakhjVjWX5eoNhIMtq88teL+x1Pbfn3j/I4EmrDyu1f9Fu+3jT/EGptM4jxu4ghYftxCQ8Aql/+C8zmostGZQaYkjd+VW+9K4y6sAm4cUb/Y+7ApFoIyAO6/OsLqAxBwgA4d6MiBdfE02dsrkLXTZKbBzFPgeuL5rbx2a+vUThhppYOhE0tAqhAOjkRswTFBcZtpmISlz+675G1UAE6PBu1jFLS3k2mxqSHB+RgT3lcqHy5hHRgwIvw4FuuVflAcARFBE4twQgoeLA3qI/qPiiw"
 }
