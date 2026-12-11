@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.315",
-  "file": "test/releases/pls-0.9.47.315.zip",
-  "sha256": "081cb0c5463b98d06f49572b5488fbba5d6393c0a3ac0a0a06bd4ca96ca813d3",
-  "signature": "kGv3chfzDP4U6y9VvjUiS3PQInFlMH0lzKZgb7AAml9saDWmOcumglS3uXjVcaE4y0R0MPgyszV05inkTrk/IDiLHMzQJygovpbttm+ws/z4WgFPQKqbJBXn6MHSlQg1Fj2XKWBV4/D+IkJpjtIOMwhvdIwBrqdktBdCn0Brk/x8SAKCcnSlEqG3VV/Dq6qXa+OZqwyNs1ZMbw105RYeM5kTALPzqjRXHapnGIMpvlqEpwUHZmthnnRSznJQ+4TuthSDVZ3VWNi+N+tGsLOhhSLOREhG3FqRT+KSIhsd3iL2tKmEx/54GN/VuSQp80dqOg2n4VY3Q4KppPJqvJmdBV/lNupr9kPvIzxfZ8OnJebA5RTfx+bvVzaBQyX/ck5wJeQpNYYSebKcA2gVud7FqhX5Bpp4DOKIK42lyMtu8hcHWKaPj1AjsHAJ7VnMFJ8km9mZbLKQIMHqNXcVVUV3WXhbejvUERFuQucTznA2iDxA7etgYRykPsVM/ukHebsU",
-  "size": 9977954,
-  "released": "2026-12-11T06:59:18Z",
+  "version": "0.9.47.316",
+  "file": "test/releases/pls-0.9.47.316.zip",
+  "sha256": "9cd38ea52a8ba2d9e90ce649c157391873ef48df478db536a7bdb77361400962",
+  "signature": "Ezj3B7vQRMDjfmEn0vOek+T6uprc07/Ug5IqXzgtQqDDgFktxn984Jb0ZN2R5POtfKdOMofgMV03iRvq19CR4qQhEsZ0vD+rP/0G8JTERfanBxtVI/ir0nr5uWteTUlTR+emfBl3XOCeG9ZFZeWUsQFNt3dKEUf3pyc1qnvRsMIuf70BS5WjXVM8CB2OCJYTKLRKkl1RUZ8P5W6oIx1cfA9WQj8QMBYSW5IYto8ctm0xwxeC5OcoULBbsQb0T+e8Bs/GMV2awE/fGXqbFAqv3TshOEAykr31qBhx2qpnYMApRiF+Mhw67v6tqQ5Z+rFxAD1rzd0mI7ScNWCH0H1STPvpz4M7k+y5y2QJPPezi2f4dE7IzfAGLEUtFwXz7ccyFSYWBDaZ/U+8wmlezb2wlVqXFkzRLR+3JEJzNN7LG7DksMf7+DJ89nyFuRf3lX9Z94duHKOiP60/JL6/Kw/4RBu3xchzOWPzsMgeMu9Zl7bwv+dw2PwFV6AqquaWBGRD",
+  "size": 9978550,
+  "released": "2026-12-11T07:10:19Z",
   "notes": [
-    "#546 Təhlükəsizlik: körpüdə 2FA (A1), atomar kod (A3), xlsx DTD (A4), açar rotasiyası (Y5), gündəlik hədd (S2)"
+    "#547 Təhlükəsizlik auditi 11.12: server hədləri, sirli CI işləri buludda, asılılıqlar"
   ],
-  "notes_signature": "AcRx1tN/60sDFOHCAvc7E6tBQllJ5qT26qotDkUU6182I1qN1yosc0LMSZt5CswpoaJghYCyxcVCF6TO+AFuth4D0zQS+QHqdtVeuFF/AWwoAgs4tKz0PTfQph2cSuGMyy2mbEQbHfPoLFQ/+nbvk3hJTb9kcgl43xIQcxz82SvNxTy17Vb/m96nZy+hi8E+EmDZyIwNFV5v+kXlF5WW1+KFn8IkUGzdKFbrLoDbMmiicmJJ6+QLD4TX3kNepJQUv5n/huowKxeUzlqehBumrmG78VDEzeBZrV5UMPyyOE9po/qG4fJQUAkP1GDAirCU8CkQqGgewQNN2HAm00/gCx5c9F9oWgaCMio5DYXUpoJB+V/aaZO5loTkSOI9cnCSm7mP3zYGp3G+Qa39qlUvaOO3O+5HPUefzHx5MGUdFjfWduvQtpHxtXYhEhaDF/elG+8UWeWKS/zscjHSjZN/1ymM3uW9l9S7SLV9WJ2UJTCUKMViqY2Y01K6EfHNc6n5"
+  "notes_signature": "y/FiSzVr8esbz8b7JPUPxFLS0PSk1aw7zr2frHxZ3XtdRylZuspNAC4nFryrXXYwtI87KX+b5zwuqP4XFP2E6fNDEm0t6ymLyWoTyAmY54pOHCgUIQCdsmUgstxhvGikQj9cy+hhaV7PUdDba+f8P0v0Oga1OH92TmsP0kQtrGgnUNNgIvLjabNtNuYIoHwGL5PPhwv/w8L7SCdSURu+ThNdQ6yMbxPWZXcvsegMqMjBgxpqpwlefSmtl53gZzZPjiCv+4XrH5KwRkyGGUPvs+s18IGR2f4BaQCSIilqtFcSxOQasAH8udcNCtUSczt9hfg80FPj2ZZDXFWEvJnODI3FT1m1cHDnefca8pxV+Tie/x6kPMfd/3FLhghWGAFNEhVHy+WopQ5U5R33QsuHwmdFEMIKZr8K5Whw2yMiZM8aecCvlvlSHmx60TfikDonHV/EtHtjX3+G3+MeLb+80HosJE6wznkildacWbrOoD9J0PraltIa1undhOjz0mBB"
 }
