@@ -1,0 +1,13 @@
+{
+  "version": "0.9.47.326",
+  "file": "test/releases/pls-0.9.47.326.zip",
+  "sha256": "7735ea66472a79130f5baa49f173864fe7b24d4fcc9155e3073188c5fbd48a21",
+  "signature": "JHtuRmA+L0F196ZKYsEjDFWI9ZDrH4NjqzMB4lOsnd9qen7MkMg+4zVafGMPXQ/xZ+ESdOfw0VjKRynvQmb/lte1ry4T0QUlp+hDb12duKDVDVALWIXIgJwF5zmdSRxXg6mUS3JRTbgFcqO+KbGQU0f7tTtRdjT7oETXROfEToRs+h5Z1raG6Dd7nleV1041k4UJx1JxrPj5UjwJKocPLXsYc5/Al5liS0mr0laI//OWil8eBPvLW6nA2/HXgClaLRwkFpzTgXEIZj5kCr3PyYLeSG3dZ9dzoJCnAl/mNqc6Ls6XLjPW2B0+Yq+rhTJkf1F0JG6WnXmIQ9Gi1aS8u/VItWMzkyUYLuoe10v1VEZ5NpNwjkqABqPav+yplvh8qmKuuoFe2qS9rpjn8GMnzgYBC8rI4XWcW9yQtgdFyVI475XQfOqsVfwIKkEbHoiNwBq5LemQBtikKtXn8ni1C2URtGxatYMlrLXEWTG4A0nFIhWgzbP+gOEImMNl03jl",
+  "size": 9988130,
+  "released": "2026-12-11T11:17:47Z",
+  "notes": [
+    "#568 E-poçt məktubları yeni «Rəsmi blank» görünüşündə (Q-219)",
+    "#569 İstifadəçinin özü qeydiyyatı: e-poçt kodu + administrator təsdiqi (Q-220)"
+  ],
+  "notes_signature": "G0vaxF8If5HquqUTZj25unAR46i61VAJUKmT4uffq8vcGieaUYBLKpqILKi8favEyKyFe+G/tTMXin8TVKfjGmRVPmWHsCNaPbpHLPnqosA6NZmwkLyGHLX1DZ6hbUIZWkP8HVHhw1DOiqHG+lRinFkM0MEn6/Y4ZFVCGIR7rpqdNtbgOdj8rPdcL1kZRw0BzNK+XDZa6Q/MlX345n4qqgy+BTpcutkk1hPjMeJNhfH/IXwbC+93FIiPJpSg2yPHL/3JPifnwazPtaazpv1DNtopMgKt6lrXnw6O7iGJwq7B3IjZGo+glFSbUS4oyq9B8l0gGxgVKpIbhv7qy9PA5czII5n4kr9+pVdgTkAbL12+JShTLmY70/d1znaF20y+QgpBf3Pv2D3VkaUaSGF3DgqsqiMaXliPNiFkdxbGxdKfqvyQx4+rYBYTn2Hhied485USewXQV+BMl6Q1ycAYkAtwfuMooSKmKWN65CnadmgUA6Ii+JyF0CN4ebSwc4k1"
+}

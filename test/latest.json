@@ -1,12 +1,13 @@
 {
-  "version": "0.9.47.325",
-  "file": "test/releases/pls-0.9.47.325.zip",
-  "sha256": "40c17e8f2368a1a65f140fb198c366c055752881fc920388239a7e8e548db5b0",
-  "signature": "XxNfNrJ0Ruhenyf+ZrHdBpMo6kHtrnNnL5OnkNzc5TmgAKGMmsHwFZQoE85ORS2n5i+I6rOP9MVWASGp0Yt1WYwAvbO/qRMBVe0nuhMMn3bSQrFTQ2KBFDX0Yfu4Pzc5T75NzgXznuiqszi9suOX1cDoSsXuE5ht8QWeZVWn9Q2VT2CS0jr1mIvuJ9yFRrDkgA9E8TUbaUMH6cKF/zP+2m4EgJi220VEA0DxmOnBSYXPGok/OzE5eWweZBnea+bY279NF6Zxfwu9qy+fSs144nUZlEo6HZN7EbXEFSk0Z0Aa3jWg/+EPr0DXTy7SC+CJigpa/IYrKuAf9jHKt/Go82aLYsOm/TAvdE/uUr/My1YkDFpGEllCQBamaNy6ehh+dmwq2ltMFyPvtpzZQyUNicKhxGzZzP8sdub7HnySD5+Ruw2dW6vs2WzdUYCzlbIscmncNTkLDJmxQXbMDpS4+qWR3u0hwB62baoUZ+yBzLaf8QvSexOpcJIt0xJlV5K5",
-  "size": 9986328,
-  "released": "2026-12-11T10:57:07Z",
+  "version": "0.9.47.326",
+  "file": "test/releases/pls-0.9.47.326.zip",
+  "sha256": "7735ea66472a79130f5baa49f173864fe7b24d4fcc9155e3073188c5fbd48a21",
+  "signature": "JHtuRmA+L0F196ZKYsEjDFWI9ZDrH4NjqzMB4lOsnd9qen7MkMg+4zVafGMPXQ/xZ+ESdOfw0VjKRynvQmb/lte1ry4T0QUlp+hDb12duKDVDVALWIXIgJwF5zmdSRxXg6mUS3JRTbgFcqO+KbGQU0f7tTtRdjT7oETXROfEToRs+h5Z1raG6Dd7nleV1041k4UJx1JxrPj5UjwJKocPLXsYc5/Al5liS0mr0laI//OWil8eBPvLW6nA2/HXgClaLRwkFpzTgXEIZj5kCr3PyYLeSG3dZ9dzoJCnAl/mNqc6Ls6XLjPW2B0+Yq+rhTJkf1F0JG6WnXmIQ9Gi1aS8u/VItWMzkyUYLuoe10v1VEZ5NpNwjkqABqPav+yplvh8qmKuuoFe2qS9rpjn8GMnzgYBC8rI4XWcW9yQtgdFyVI475XQfOqsVfwIKkEbHoiNwBq5LemQBtikKtXn8ni1C2URtGxatYMlrLXEWTG4A0nFIhWgzbP+gOEImMNl03jl",
+  "size": 9988130,
+  "released": "2026-12-11T11:17:47Z",
   "notes": [
-    "#567 nizam: yonlendir.ts qaydalar/ qovluğuna (Q-218 davamı)"
+    "#568 E-poçt məktubları yeni «Rəsmi blank» görünüşündə (Q-219)",
+    "#569 İstifadəçinin özü qeydiyyatı: e-poçt kodu + administrator təsdiqi (Q-220)"
   ],
-  "notes_signature": "CNGLuukfCDNNuCXDU1p8WCrrFHigGgLGyeoBw4rKBoV4w04EDBjpQ8O8MT8/EB8nARJE3tbm/NLEwg+ziK6umyeBVVAt8ULd50/2GsveSbPP1wc32wX8pOX9SulGZ0YzBextmQiHwxh+Iqrkrq0LPUaBCtQAT06gUOJHcXXl/viFSvOINnmEryDBWdde3lFLC0awY/FjUIVGYrpY75TZdOFDi6W8P5Q2a9pkLSIX7JjBiNXPhhLcVMVytqExFi2QyR1CSm9ncMvR0TgWKvfgzCcfp6gaqxbTxiGCeiyyVldnybsxrj3cRgo1MUXR+epWOyoG0SwJfmJahZfCZtwBCuma13ix8oT3LbrwfRCaNxrhLjHRAIHH2bdX+vhWBQ20dFA7uBsmtdpF3scyXUz4A5i4O7+fFgeIzVeuVpnbXJDrgoj63g0i5nidt0AQfeTjRftX9zAYK2hHutvG+X+5oEaCjqbRW8F6IyYE4wSinEeO86lixIsmvcWC3S2eWjOz"
+  "notes_signature": "G0vaxF8If5HquqUTZj25unAR46i61VAJUKmT4uffq8vcGieaUYBLKpqILKi8favEyKyFe+G/tTMXin8TVKfjGmRVPmWHsCNaPbpHLPnqosA6NZmwkLyGHLX1DZ6hbUIZWkP8HVHhw1DOiqHG+lRinFkM0MEn6/Y4ZFVCGIR7rpqdNtbgOdj8rPdcL1kZRw0BzNK+XDZa6Q/MlX345n4qqgy+BTpcutkk1hPjMeJNhfH/IXwbC+93FIiPJpSg2yPHL/3JPifnwazPtaazpv1DNtopMgKt6lrXnw6O7iGJwq7B3IjZGo+glFSbUS4oyq9B8l0gGxgVKpIbhv7qy9PA5czII5n4kr9+pVdgTkAbL12+JShTLmY70/d1znaF20y+QgpBf3Pv2D3VkaUaSGF3DgqsqiMaXliPNiFkdxbGxdKfqvyQx4+rYBYTn2Hhied485USewXQV+BMl6Q1ycAYkAtwfuMooSKmKWN65CnadmgUA6Ii+JyF0CN4ebSwc4k1"
 }
