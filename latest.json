@@ -1,10 +1,10 @@
 {
-  "version": "0.9.47.226",
-  "file": "releases/pls-0.9.47.226.zip",
-  "sha256": "5a1775c856f345d5b22e1a8c4dfd98216f407f93b28c75470f125d82e622073b",
-  "signature": "d+vNU4ww6RT8esnmFPY/XNc1/XLf+Htx7ZlvDBqjR+Q2ajMrlXAIBFvJvpwxalp6NLjMquImlfL1MxLdu/o1pSYkEv/Y40wjLGoSWPtg6B6/ok2Q6uS3PheU39w06yudyAzatvzS591KcV4OmdFZqARusQTAfeLQat6dPHsCMILK6nCZsKKlJ74ft7GdS+zSGz4JvP05uy/H2BEXrWL3kF8WQHMO4naAetD3H96pYY1PZqg1szCzFonZDwPc7CL4qfU17Q2LpnXhk40Gsydrkubipemx2MHsYe3Ujp0+DxOs4zne6c0FxKIIL3Kca0qGKSPryAdRmBLsqlAldOlMB2ITY/bt6YaSyoTAvVgWnTZzBcrzL79armO/3FT5vhq/x9J02DgLod7kfCMMHa/NcNipz4f5U8KuYVQsOzgnPq0N474fEQGAL99darOmPZ0l/Nw4mBFz5aLXeuHdOVmUa+V1qcuvU6Gs1ounXIq0igW2eDqCqmBPEnUHkJ31oIE5",
-  "size": 9642973,
-  "released": "2026-11-30T05:44:27Z",
+  "version": "0.9.47.324",
+  "file": "releases/pls-0.9.47.324.zip",
+  "sha256": "1b25845bb1e087f32474843d6cdeb08506135a8e50dbbfd66d4c7792e0e8cc31",
+  "signature": "gPeWDf+FwFQRu2wsNiXGbLplM0FI85OmzqtWyMGkOdhdAKQXPg13CnsjXvg+BhONs/xPPOaLIkuksKISbT9xEqm/JjaixhKGJnNfYzMnQlvbf99fTFERFvWO+kgSuuUD63xZ7LAzP98awSfXHdUIoO2Bi0u8OxX9jXbBt0FMlB0gsWjtcqVCH1VT0B3BSGmZUCElkyQMZ1XUd3owhFl3f/4r5lN4GfXn612855MO2umrkHy8rvEPACbNA+FvNutKbx9K44s4vFiQJNFl6NCQ3C3v0FDGFMbmVkBIvJYlsfy9TMQKxw8J7hVf0TlVumr/k2fC4u6wJvDt76fQ1+Ofkd6hKMFE80MS14JhxIjp6xQzXPSN3WIRQsa+p3Id3lTIt8+kpnKFy4bdWstyk1yUFA0YCQOpoe0gV6+4EagWhgHyTD3SjCALFXoLXuscDPLi16r0TgDqhBll2vOr+/fgUSSNtN6I80K8D92uIfiWoN//rZp0AKVbfUt3MkKVUs6r",
+  "size": 9986314,
+  "released": "2026-12-11T09:01:59Z",
   "notes": [
     "Sənəd rəngləri: palitrada eyni rəngdə üç seçim (Xardal, Kəhrəba, Narıncı) fərqli tonlara ayrıldı, «Narıncı» → «Qızılı»",
     "«Təsdiq gözləyir» statusunun mətni daha oxunaqlıdır",
@@ -531,13 +531,16 @@
     "«Yeniləmə» düyməsi (başlıqda və Tənzimləmələrdə): basanda yeni versiya dərhal tətbiq olunur, alınmasa səbəbi yazılır",
     "Elektron qaimələr: müəssisə və ya sessiya dəyişəndən sonra «Göndərilənlər» əvəzinə gələn qaimələrin görünməsi düzəldi; menyudakı keçid həmişə işləyir"
   ],
+  "stable_signature": "WM+7721MKxQGuSgPNQhllBUA5fSxw1xrMYAprN7c+BxNp1kcZPTeTsyrAbrjlQJtqbT9zP2fqYM6zzFpVbwGgWrtwwpYFGafsfMLE+lXT7ZngbLIDLYJC5zJ8qpyMj0fzRNijaQ1tu9U2rARySuVIawzaccbmMcDZOz1yccZZm5SK4FnQVoeDNO4XiRT+HmewKSRFTGkmoB3T9sys+epOsWr+TO907QOSi6pyio2KJeUkKhxHHXzC3cUy6+1CVrI/vnUPkvuYgHxxk5WAtyiG79vFy6g6eL5sMkogFmro0PBsJRO65Lk2uHYkeMCq8mg/714S9Og5dJ7GG5V6OH8SID6VBs4Un+7eQwJKa33et/yGpLEr2LGarBTRAlP0rRWasy67DTdT2ykZbZOL5JNXy9Y2X+AFmT33OOv9Q2yseJDR24moXa+QxfDvypY3tP+f14gRIpSnmClKgx7T+HLU8bba6cfCbyy/cBneAhEsTUaZfVZ2STolznnyqCJgg/v",
+  "stable_key_signature": "aRpZ3yVjIGR0GmxtjcANYhcr1ZRGPFGT9CEsffRqt2ErhFqlK0Gck3w9onJ8ULVPkjNPp5WT48XpCBQ1/usMq5N09pnE1NUAI1tVO1EnQAUjl3+IBq/h1ruTKhUqnrfuAZ2sdi1wMGs7AuXQQNCT4h5TeKna1eD/9AAFN3RsufspOpFl6pIS+d3QeZ7U+thH9nzJDI53/WPxfTawL2bjV+Rl2Z775F3B1+TYt06pYpM3nRoHt9wWVMEicZMeAJcInftY+Sb0nrkz9g/5B31b4EIFM+1qtxBaTVJL3r5Wy5r8bPMWdoVuSql2ohkwbL9gfwnaVd7LuvwIk4QwvKnIK4ZYdsDQEYjiRvyFIWHCnemX5O0EeVvz+sYzE8qTNxJgbnPJP0IEy5UmpSNptAC1xaHu60vaA5WZT4yE1Y6SlO+jvYvKnFayJcMIsplmtkDyOE5Te/2/cl9tNvO1lViPMCvUJE7JxPimx+U85ClevYpFJdvVMB4dtQzqlRbw5y0y",
+  "notes_signature": "sEqS0AjCkZFQGD0bl3s13YNvRRMeUVIuZptAnbMX+LEXdaxlB6S7za8OTDV4S6grx0mTBIYHJNlOtH/K0fx3K/g6lP+rGCr4XrT24LaeBcHXdTCtzsak+TzIAVNwh3AtE1Dm0uRfEiRWoCpmN0JYEZkDUNSexPhB0/0tOGuxJgk+45Dsk7iGP2M2oLqkg+Btrm9WAfeQq0nIL4QYCRPyk7+3oTohJE98pxcpFMh9b7kkMK+qTqQo5BcjHCrNk+kVahag01bhniREKcytWrVQt++2jx1RhAJiS9tFMHCIzqRobeeGEVzq8lpTliW4LxMr64IMgiWOHburzqp53KgZnXazHdJjvweepoqC4/eLbUfWqP+DkED94hSIhGpDA5afhYpsUireflEKA6DxHuWoPcangtIEU0bJYzigSxPPuTwskVhgBo9VfQkpQpmyEzb0Yy+QkAzUfKAKN2oGM6o1Sn6b/Xx0w8G2k5Tbz+6t4hnOhklh/EMYSdAwZz6Hb6EG",
   "installer": {
     "file": "installer/PLS.zip",
-    "sha256": "09df86823dae1fe6175fa7ffa4e9715818bb5ff1d93dc243ee0041855d09de08",
-    "size": 9677905
+    "sha256": "cdd1e2aa7e4bfa80b6efe3d63c93a27d98bb8f78cc991cbae1df950f8d526f5c",
+    "size": 10023009
   },
   "rollout": {
-    "start": "2026-11-30T05:44:27Z",
+    "start": "2026-12-11T09:01:59Z",
     "hours": [
       24,
       48
