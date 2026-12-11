@@ -1,13 +1,12 @@
 {
-  "version": "0.9.47.317",
-  "file": "test/releases/pls-0.9.47.317.zip",
-  "sha256": "a90f12de5514ccca1552c9f8afc3265f9de872945a20132f0ea40d94eedcfc35",
-  "signature": "wrBRuffUfeQz7zAvzxFRzYoljxG+UQ4TsoLerMmWgq8KG7aj/hw1FxLfrCrUFM13Qypr6r5Isv3niPmm29HWPDUoycv/nvcgyTJ+7EhAQX6j5q11+R03/vHgCZcldTRJnoIAGh1s4+Q2vElqdSWYgAwmQYoS4NAjgEDgduQnFZYDM2wjuVpq4ZhgUe9iKwAcHu1eDAtTMjv10vC+48Cjv/waUJoYM+/1jQQk3BpogL7BB7btlt5B8kkAnvq25EMsDA8IO8RquvM1tcmnt48NN3chogvaPtGhOtKYYpM4SfyK+Ko6cSSdPtIDpmaByqInnBY9xrmefYO1TdQAC6dUBCB/bpmndXvITNx1RnkqQJZUFVUipSnDfVi2PzHJHcHm2/Bdx+6hg4ZWzeXUMq/hs4wDCWOLPz9mNzX3yfY+q74kxMuN9whRmhc/cLIDdy6vYwaidA+nKSAKxjkCndlqogm4eKBDrfSn32ZRpzjp8Yzl9M18XhkZ18QiETU1qjgm",
-  "size": 9978820,
-  "released": "2026-12-11T07:26:17Z",
+  "version": "0.9.47.318",
+  "file": "test/releases/pls-0.9.47.318.zip",
+  "sha256": "5f4e9b7e99f8e9670e1a9f15708418a5e8504b9d07e2f7bb711002dd1474280c",
+  "signature": "z17YGhB4cFy3+iucHCCylJB7GlLnh2h9oc04bm7Uk2MSsVhPze5kq5lZwOaI9uVG4L3U1aT8oK3xT4LxnwehHGtgN78jQwH7YJXIFLVwwtT3Y7karmGvAwfYe49DhVjvJhbEyiZnrk5MdWvxeh3pIrs6x8GEM4mMReCt84lhp9pTFOYxqLzT4JYzPdJDKf0IMYyapVKO79SO+tfgOm/g9zStT6rkONat4GeMcb4FxF0ChSQM5N7zmc8TIbg/Sjsol2tBM8rf2PvXo2w/bzddjWujAqZQsazjBIamAcyPhlBfTZcPAF8VE3K1nThJNBAbGTsgqvEwb4YTsPKkgKavXq+xgAbrne1Mh8a3Wt9NOkcqGFnj4ORMBV0nOZkZOOd+MWj1KGog8iVwH8sd1/31lVH2JgEtEEmd4+baoLO3EoSrJsnbfOJ/gPIDPCPm9Fvsa/BhSfSKFswlCeRG8YXi21BDDhZIV4DZKIQv0B98OcJ6xjLQEf23NdnDiwyEcOpr",
+  "size": 9979731,
+  "released": "2026-12-11T07:34:35Z",
   "notes": [
-    "#548 Skillər: unslop-ui və icm-architect (X paylaşımı 11.12)",
-    "#549 Q-215: stable buraxılışın ayrıca imzası (audit G1)"
+    "#550 Yükləmə ekranı: alt hissədə gedişat zolağı və mərhələlər (maket A)"
   ],
-  "notes_signature": "B6MYxaTk6TjBUIp8vS+h0m+nO7Mt1ZDsNEyAcVzSaaFeeLXKTq56C8YxcYZH+0r1yOjrytW3iAAm4Qqyc4jGwHtGkD9L0Gjgg1j0DFyO0clP77sF+PRQW+bjM/oY/upM3/k4bkuGDOooc89VhVWA6NO1e6oXzDyesL0FIIh3a+xl83B0lBnBND5oqnuFQ+fskbMK5VxiqNpe2/7Y/xW68e5SIeynFdyPKjjhmWwpVJakhjVjWX5eoNhIMtq88teL+x1Pbfn3j/I4EmrDyu1f9Fu+3jT/EGptM4jxu4ghYftxCQ8Aql/+C8zmostGZQaYkjd+VW+9K4y6sAm4cUb/Y+7ApFoIyAO6/OsLqAxBwgA4d6MiBdfE02dsrkLXTZKbBzFPgeuL5rbx2a+vUThhppYOhE0tAqhAOjkRswTFBcZtpmISlz+675G1UAE6PBu1jFLS3k2mxqSHB+RgT3lcqHy5hHRgwIvw4FuuVflAcARFBE4twQgoeLA3qI/qPiiw"
+  "notes_signature": "Ndyu5mjptZh3wW8fgMmgshkLGx+3FOxdRCgvK+gvyQi2asJa5rWMZV4FUwWyxkVe88tyTXqd6VrMZFv8RWJjXeHA89PQ+sYvV3HL4VVrhPC+riD7tnx841ZAkgIqEKAoOVZ/t9Lr7fiD7eGTI5y1UX/99+1Kvix2x24khE5vZPSVxazhAMFX+zJ0BTSrUfPwYfNC1Sw047lXJLhBiDKz6lS0XKWm6b/ETJ7sjzWD+Z3zs6eXRie537qqxvtkLPCnztLsm0nvE34OktK0eaq6i+0W5ExaG5hQMdZncYBGG8bN0+AHQ6qnebzZZpVFpwslk94agpiy+lC8GNHQFzlC+Ej/uxY7nSmkCk1RAlaBUgC07soTPT2e82EobheZ1QnBg7dzlYneSm7jQ9AgkZ6H8DGnK41/5NthaPOBqSslqR6SvpT46yhvgoPuyvRbQT9zhTaOluiXU4J7O/fw4oNL8Ai0AX2Ov2vhvAq1fJyR0kBxr0BVVCEe/vYTRZAeFyr4"
 }

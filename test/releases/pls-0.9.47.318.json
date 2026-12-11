@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.318",
+  "file": "test/releases/pls-0.9.47.318.zip",
+  "sha256": "5f4e9b7e99f8e9670e1a9f15708418a5e8504b9d07e2f7bb711002dd1474280c",
+  "signature": "z17YGhB4cFy3+iucHCCylJB7GlLnh2h9oc04bm7Uk2MSsVhPze5kq5lZwOaI9uVG4L3U1aT8oK3xT4LxnwehHGtgN78jQwH7YJXIFLVwwtT3Y7karmGvAwfYe49DhVjvJhbEyiZnrk5MdWvxeh3pIrs6x8GEM4mMReCt84lhp9pTFOYxqLzT4JYzPdJDKf0IMYyapVKO79SO+tfgOm/g9zStT6rkONat4GeMcb4FxF0ChSQM5N7zmc8TIbg/Sjsol2tBM8rf2PvXo2w/bzddjWujAqZQsazjBIamAcyPhlBfTZcPAF8VE3K1nThJNBAbGTsgqvEwb4YTsPKkgKavXq+xgAbrne1Mh8a3Wt9NOkcqGFnj4ORMBV0nOZkZOOd+MWj1KGog8iVwH8sd1/31lVH2JgEtEEmd4+baoLO3EoSrJsnbfOJ/gPIDPCPm9Fvsa/BhSfSKFswlCeRG8YXi21BDDhZIV4DZKIQv0B98OcJ6xjLQEf23NdnDiwyEcOpr",
+  "size": 9979731,
+  "released": "2026-12-11T07:34:35Z",
+  "notes": [
+    "#550 Yükləmə ekranı: alt hissədə gedişat zolağı və mərhələlər (maket A)"
+  ],
+  "notes_signature": "Ndyu5mjptZh3wW8fgMmgshkLGx+3FOxdRCgvK+gvyQi2asJa5rWMZV4FUwWyxkVe88tyTXqd6VrMZFv8RWJjXeHA89PQ+sYvV3HL4VVrhPC+riD7tnx841ZAkgIqEKAoOVZ/t9Lr7fiD7eGTI5y1UX/99+1Kvix2x24khE5vZPSVxazhAMFX+zJ0BTSrUfPwYfNC1Sw047lXJLhBiDKz6lS0XKWm6b/ETJ7sjzWD+Z3zs6eXRie537qqxvtkLPCnztLsm0nvE34OktK0eaq6i+0W5ExaG5hQMdZncYBGG8bN0+AHQ6qnebzZZpVFpwslk94agpiy+lC8GNHQFzlC+Ej/uxY7nSmkCk1RAlaBUgC07soTPT2e82EobheZ1QnBg7dzlYneSm7jQ9AgkZ6H8DGnK41/5NthaPOBqSslqR6SvpT46yhvgoPuyvRbQT9zhTaOluiXU4J7O/fw4oNL8Ai0AX2Ov2vhvAq1fJyR0kBxr0BVVCEe/vYTRZAeFyr4"
+}
