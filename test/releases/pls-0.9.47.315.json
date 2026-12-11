@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.315",
+  "file": "test/releases/pls-0.9.47.315.zip",
+  "sha256": "081cb0c5463b98d06f49572b5488fbba5d6393c0a3ac0a0a06bd4ca96ca813d3",
+  "signature": "kGv3chfzDP4U6y9VvjUiS3PQInFlMH0lzKZgb7AAml9saDWmOcumglS3uXjVcaE4y0R0MPgyszV05inkTrk/IDiLHMzQJygovpbttm+ws/z4WgFPQKqbJBXn6MHSlQg1Fj2XKWBV4/D+IkJpjtIOMwhvdIwBrqdktBdCn0Brk/x8SAKCcnSlEqG3VV/Dq6qXa+OZqwyNs1ZMbw105RYeM5kTALPzqjRXHapnGIMpvlqEpwUHZmthnnRSznJQ+4TuthSDVZ3VWNi+N+tGsLOhhSLOREhG3FqRT+KSIhsd3iL2tKmEx/54GN/VuSQp80dqOg2n4VY3Q4KppPJqvJmdBV/lNupr9kPvIzxfZ8OnJebA5RTfx+bvVzaBQyX/ck5wJeQpNYYSebKcA2gVud7FqhX5Bpp4DOKIK42lyMtu8hcHWKaPj1AjsHAJ7VnMFJ8km9mZbLKQIMHqNXcVVUV3WXhbejvUERFuQucTznA2iDxA7etgYRykPsVM/ukHebsU",
+  "size": 9977954,
+  "released": "2026-12-11T06:59:18Z",
+  "notes": [
+    "#546 Təhlükəsizlik: körpüdə 2FA (A1), atomar kod (A3), xlsx DTD (A4), açar rotasiyası (Y5), gündəlik hədd (S2)"
+  ],
+  "notes_signature": "AcRx1tN/60sDFOHCAvc7E6tBQllJ5qT26qotDkUU6182I1qN1yosc0LMSZt5CswpoaJghYCyxcVCF6TO+AFuth4D0zQS+QHqdtVeuFF/AWwoAgs4tKz0PTfQph2cSuGMyy2mbEQbHfPoLFQ/+nbvk3hJTb9kcgl43xIQcxz82SvNxTy17Vb/m96nZy+hi8E+EmDZyIwNFV5v+kXlF5WW1+KFn8IkUGzdKFbrLoDbMmiicmJJ6+QLD4TX3kNepJQUv5n/huowKxeUzlqehBumrmG78VDEzeBZrV5UMPyyOE9po/qG4fJQUAkP1GDAirCU8CkQqGgewQNN2HAm00/gCx5c9F9oWgaCMio5DYXUpoJB+V/aaZO5loTkSOI9cnCSm7mP3zYGp3G+Qa39qlUvaOO3O+5HPUefzHx5MGUdFjfWduvQtpHxtXYhEhaDF/elG+8UWeWKS/zscjHSjZN/1ymM3uW9l9S7SLV9WJ2UJTCUKMViqY2Y01K6EfHNc6n5"
+}
