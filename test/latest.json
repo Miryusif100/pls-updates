@@ -1,12 +1,13 @@
 {
-  "version": "0.9.47.313",
-  "file": "test/releases/pls-0.9.47.313.zip",
-  "sha256": "e290396f9d9c73c4eb22faa6b18a10451bffd6bace96425980d527914015edaf",
-  "signature": "N5opfQpSZxjDeevVwzrtgChMxIQYvNn+UkQqxNDKyL7yWTMEEOKZk+/dL6Z3YRvnApznZOm5oS1JrRcJtcghu2pULzdZWADz95oRNC5jXPyzkKjBRqjWrqojfx6hDwAvAMu9xBEWd+H6rwXRPfwv2tx8RnSzu2PuyMjU1U81xOhY1dIoiJQOxj9lB6wC0kIVfnC229aXmzffKIXwMBC9JXyisuWX3lVPfgwcwm9Ff3sB8eL1SSW7To7twR2Kn+tCEZEHJIoAwYaBCE3SYoVL8MpyY1ntekXW14IJiwmRay0uXWpKj45FRGVbe2PYkPc+xklrYW4i22htYdMGdqrYa9zdXtFq/My8VoHwesfX4VNDOpsxi0Zc03XTOBg662bi0+7NJRWOdMzdbvm6AgGVXpFXiEcqBfYtXYES+RXqUWkQVcFO3c1fBMPVaFgOM/vdO9JTREIJyRDeex0xoz6bsTM3j7L92/UBxoYHHJ2OZ5QcvWzCQGpdpZwJmHlGhCmG",
-  "size": 9972257,
-  "released": "2026-12-11T05:20:18Z",
+  "version": "0.9.47.314",
+  "file": "test/releases/pls-0.9.47.314.zip",
+  "sha256": "91b1cdafa9dbbb18de7a8345f493c7c889bf3c9592ad9406b6119d8fe4e467c3",
+  "signature": "ZiZcyDEzq0YUiZrQmEK2qzJWdbpe2om7JYDmxQ4jfuMvG2oy/cxZRYaR2AHYpJEp1hOUnWhLBQW5K2itmCP0g3+xdqVGrhNKt8AhcGovaLZssEX+d7y0pzXxjmG4ASq6SFdE6IepEhDS7Ti1YwRkc1+J1jBzvV0zQC8Tj1AdAaJVGS4WtNoCrcMjM7HHRP7cAyJjsjPdmeb2IeeYUl2r9olVcA6LktsJXVy7jD2R8QoyzlWQM+PFNLPy0Kdboi2uV2BBwepelm07EgS88rtqJH5t6SZKf1yTVsPTPihkOYN3KOfqxM3Yyp9v6dNYeHaIBi51FCjYNQfzDnB//l4kwXa/pbTvFPcg/5O7kfPIlVvD4My606Xq2jmgeSILsByY/dxuQ8jdM54+yp6GRGPoia/knOS/y11fFglbqtWKaaP6iTAwujl5WlIatcE30iPhFj3E3lxK0f9aZIk4nzAdToiFZO69aveVV8yZIZhV6S6yYQmx8vD53tl4YyJG7ZeL",
+  "size": 9977287,
+  "released": "2026-12-11T05:50:39Z",
   "notes": [
-    "#543 «Mal qalığı»: malın kodu üzrə qalıq, malın pəncərəsi, vahid və əmsal (1-ci mərhələ)"
+    "#544 Obsidian rəsmi skilləri əlavə olundu",
+    "#545 Elektron qaimələr: seçim zolağı və «Əməliyyatlar» menyusu (2-ci mərhələ)"
   ],
-  "notes_signature": "2Kziiecz4EAzz+aREMl/mBfUn6OKvp2GEKhv70BPB95gzf8L+Ri5Pk+2PtZTvAGQ5D1hLQ5ff5Mm7lp6nDJUcUPbhqw4h7R64c47fLruLiCUBghpU/rlaKprgs4+hiKHrZu88HRsCkySsCoEBx52FPxHkGWWwf0mIsVghiMcOr46azD2fwBjilOaQtyRtrXbRRqG1j5iA8Zu141dPwIC1z+SsBuMzgBIT8pa7psaUfbk6qRmxLPQof+03zxXEgh3ZCcVfdSBNjmgsvnEKQbfdyyMa0QAIYq2F9XsKjL9a7LE9xFRSFEJDB2vWwesoM+Z0982p3NmiF3Wm3+lSybqIvHdvXADvXxjK8HGwKNNKdczzCthTvqiARYDKoW2AqzFhN80IxrDmdWoWECZpf7gG2prHxMD0l8ZhhWaywcWuqg9JQidsxwVPUQNTZawyRw3bLuo2j55ajSgIU6WTvv1jsMLYcLNzwUXwq39YiBYjk6r7Vk0gYiS3W+zaDtMvcKK"
+  "notes_signature": "wTaCnLoxoCqneLvJhkWHToqD8nJjjU93ipwAIoV8QYyXqt8qUW8PzAG19jMc49W2t2G5hS1eAcczSkY7Z2jNqbNlCiYWcbP6rLxUyEwc2hn7X/OGBa00diwbMY6VV8kWMeGeghhx5ih52ec3RdQXZesMQLh1HZNjBCfo8O4/452XPyIudxeqnWf19w8VklQ4mZg5Es7NBy+EK3YvMLVDnF3ffovuO7+pJf0JC783VMCzrSbqL1KpIaEU+nbI7vk1cyBbtuu6X8eyb98oGJpjHIyUvgeWPjf7rk9Lzhnpa2NU9tc16KT3qZ83SPmPQg/pCRtpfLyRrmrRp+KkdDaAlsRAnJyxz91sU2hYg0r8Mj7yUP9G6ZtMzQyqjYRXUi1EfxggJWb96pI96tTQCxMhksfrrBYwjatzfsYYfKyliTglQ+CC5r5qeY3zgpi42vvbKlwMrqsMxVAAT7WLunGxpN/wPt7D3CHUrrUiGRybz1QOZmwluIutntw+v+Lo//8l"
 }
