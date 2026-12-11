@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.319",
+  "file": "test/releases/pls-0.9.47.319.zip",
+  "sha256": "d1cbfbf7ebb462ba1dba01b3cc59dfa21b22f2c62f4870f286828ce1248c2395",
+  "signature": "WUigD+CG04jC+uJOvN+ntr0lQ2OCiuxQx0NW4Gir//QBy8WkwRO9F07yf7uum4Rr0nEta8ZaWgqS8mEk65lMsipOh5ry7AqaDS/8B9zYcqJ8ti16FFdiDX+B3u+TSHw9wvAPMpWqeqF+CzY9ww9CHPiEqMdWBYFyTljs2iIUK1LnnBgxH8w3EJVYE+76Yk3qQRvPK1ZiQrw+EOEZAVVkAGaz5FLkBn8/JIApOme0kp56lyqqcx2HUwRUwiAaGp8bxAxXEbsX1Wlcp49J3MKiipy0EziHlRSZvrjvAGzWLbJYV7mJlxwtr/gI2mBAxP7uXrBaYq80qlCZ52EnpyHSk/QVWWreRF451++sBhaLMG4DhNba+Ho+AJsT5M5QEYdnnl2KZjptYN6wf9hlfXXY9x6hl4f/icBFiQ0hOHg5Q5jANaF5lQBOCGWfyDuXA0bXV25CX178IlGLqZJlVqIbAtSr3tpgNuunNxhVLGxsPbIhtslil+nhf7gx75PhkKrm",
+  "size": 9980344,
+  "released": "2026-12-11T07:40:12Z",
+  "notes": [
+    "#551 Q-216: şifrə bərpasının əsas yolu e-poçt kodu, müvəqqəti şifrə ehtiyat"
+  ],
+  "notes_signature": "kPVqswYx4C/dprFv0JEuUSgZ3XtYWmYX4ZFXIseJYD6yq3XyFb4Su8cij7JsyhWZrXsV/uqhCXajXQ+zHyrqd+ShcjT13t0pf3MCIR2DHq+ype1zG1wbBkt4RF4GB3ZjitI8YZWS1mZq5CQdsqG1GIKm2NZonPLhm1aLdq08swZeJFrekkKPrYULFWnSDg0whGETWJyNeM37uoDqU3raqPxW7w87cLixi+qPLA7Xm+hmTQuKohTvgQuGZMPk4r89IysdH1xvzSUnf5k6agy9eguMBSrtv4iPPda0EDLseS04yOGqtYReP0BGQpdFwPK9/pL9HbTuJVYxl9CMks1SmGNIPmUrrZBLXkb2okea1uPr9+Ld02ZOUQu6KFMVguqL+oc0odd2YnTOtFURU4LvkiGQyDvXr8W19CQT9mJmHdG7SVWk+eV5tZyvDeTUSeTUjDnX6SGHCEukCwWm6PNcEVd/cjzm8QVQ2el2U5SKqQWPbRc9Nf4zkrZfA9qo/T3P"
+}
