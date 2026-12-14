@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.328",
-  "file": "test/releases/pls-0.9.47.328.zip",
-  "sha256": "7c9d0e96169a18fb2364a50cc86bc8dd03016d4b9ae881f8cb8db3ab3cb0e887",
-  "signature": "l2ItwjYXPMRp+FEhMFXBQXL1scec0rez6bnJ5HAvIHPfWx+0eJDip1VwmiOGCZhTJ8RTIfNNqrWgg4y5WIPMVrjkbdic1Enl2B9n0KbyKKSt2vO0BjVLauS1WQaNtmmyAcQi3+DyqOyO1UhRkl6KzsbJzh1GW/AVJBosxQd/YweECcDj8fvSKWSetuJWXciPTuoyzi/TdTFG1YOmZtxpEceM7QP2UovAq2Pjuz2ESleIY7y1GEoDPsVvkq2kaiyPTrxMMVWs/1YAYJsWIu7dKo/0SHf3KtGn+2IZwTmrZRqafL+Auzi0bGnn4kPImNrIMJQDq3fGjk7KhKPREZ38Kp3T82lzSDfAj37vWI1r1yTZ8OklFV7gea+sXWVA11iiNoiRJG8xFHMAv8bysoQ4U3zg0Jz4muq+8GaYw2ScKjRxqva+K8NrGIo50uaJmFFCvBgI1vSX/ndlFe8jq0q7F4XWdAeCeJGFn4sgR+8nte/zySSBvpmkYNL70HHyI2u1",
-  "size": 9989622,
-  "released": "2026-12-14T06:22:56Z",
+  "version": "0.9.47.329",
+  "file": "test/releases/pls-0.9.47.329.zip",
+  "sha256": "a9e16123f889ab38e61b863faea4b2bf9b2ce9d5e0fd6a6a576a2153316ae54c",
+  "signature": "j25+qA16DJ0z4SbhjXiYCS068qFNfGGKIIw6snScgkPSIFhKrVnywo3+vWLf9WweLoRbsm31KGzy7VZWGF8+IQnKrofHtvHeF3PEbRLwABkHbvr0A7vwoYnyRsrFc+9s7DW5MLJr6eFqNh+vuQN3s6D75JK5TC5xj6MwS9cdVETBfDUnYMvdAo9m1l6eG+Sz3ABE4w7yvCVVvN+LuqCIQQ65Ageo1Rb6RHEooFP0gDSk0TsaVb8eFAVJDHOHSO1CsRDeW83344xBHQtLdzbQRhZo9YYFXE8rhgQ6BSh+KnvkU42wV/GxVJUYccj1Act4Bl9hXvqIkMMfjIG61RuKf805YjljrDKbb3ANzDA22DXvlbpIX9agONxwwcm4aOpXOAT0Gt6ClZziKgSfLjiur/CQJRszgsWSpjVIObsyfKTWUacwzF/Sj7bZ7QUnryTrbNky4CJYBPrdMaT1Lw3dQsDosMJ2iNgmZWmz3uPWUd90xq9N9RpHdY6oim92dL9K",
+  "size": 9989654,
+  "released": "2026-12-14T07:12:21Z",
   "notes": [
-    "#573 ASAN PIN kartı: PIN 1/PIN 2 bütün portallarda"
+    "#574 Giriş e-poçtu həmişə yadda qalır"
   ],
-  "notes_signature": "gu/p9JhBuSelxdiHO3HCvPmGm9V8fP7HZ3ukdsYlPx0owOWp/Dva3XJK008fGR97KeOt7vPYmPihRXoFgcx+DinUhqW/25Qg0dcp6GHlDNcBM34Ho3Wc3pNApmQgRDi/fcO8Kk8y7zcwWJYF3rN2n3i0oyRf3oREOsBoJchEScKQSIn6SYX5e+eeNUuPzkZQMZruuIdeBdMUnzSkkR1EMKX2+jI9QPI8/BY4MlhifpEs03FQ2m9YSeVi51EZhsSi2lYcc5IRd+z3Ph1Q6XUV13uJbxYP2KWxnXrkJHRMUeR8CpSwQvlSfyJwL0ZPt5XB9VxFcZlKuysNuTPsXFGQA8Y3AhIc1vFPOMW5qtso0byu6Y+fQnwzUpseTVZ4hMa6Js2jh7c7jEJojxuyu3AeRGQHGwB8tkuuswFAJNhfqorOcIxhwTjdPn72pkMYV+M6yYJ0ouD0mGzwPv1t0iIP3f85kmHftDm7csNBERBHUFso8A89wEhHAzOTMMVi9R6X"
+  "notes_signature": "S4ceugY5i/JdTKRtMRaJF8WjBVkF7dDNMMlRyfXsOwXLRh2Y8T/1sacd9dojZH9s/aYvmsn7BKCdllwQBmN7N3OuelA2X+Z5YSCsDmP+Gt52PCq0yeCyngB7lIL2dLpH1faALxFb9mWzwPFbX+cm59wCsVp0D0sbiiWNQ+I6JYAhrSrtAojgsrrGceM1zaRY78FcXsfobYhv5Svq9Bue9L6/nJKQi937/szTQmUNfrSvb4mH7JRCeKOAmAju9KYS8tQwMGhbBRQHyHgGeKh0HlSYtwqCk2hmjzyPJTM969yUNlK3LsyWLphNY0yYScU3nYhVSpihR6U6aSMK8LIrqT4Q4O29P9O8CHEsbAiXYyONd1joxcwERKoh49dv88xDMlK+hHqQcsdhhAOcgfsnaTrc1c1ilsB2aqvGX5S5GzjpOW+N3vQ6KU9m5Zlsd0EtykmDZgAKPzb2USt8dECNDW7GEoc8XuT+1PI5T51sjbgiLONTxOfhIulLwatAiACG"
 }
