@@ -1,0 +1,14 @@
+{
+  "version": "0.9.47.327",
+  "file": "test/releases/pls-0.9.47.327.zip",
+  "sha256": "d292131e116810a1db4360702fe1f89f610f96afb28e80a825ef894121c2cd16",
+  "signature": "eJy5GNpMXbOmzCVBxeww+/1io3huv6dqgm3u600moZqZ3yodGiY07gPQHfEU2A81ftF6hh92Eddbh/l34HUWeOl2SMt+JR0nXTT5ThTWklXhdxuq/hfOcKVGoSy3HoEqvi+A/IsVS0oPGHojk8APO+NeuZGlQiVaE+90M7RRsQ+DZNBfT1gMSxS8Scwv3kUqveqkzHQ1LxaEICGZV2Lq9/yN4z7BMDZxBzqnEZZ9ysOtxyDYTTbDIjca+7eSxRaWviNhlJwJZTSDrZQNWiUypP+xx4fD5A9yALdlHQudbRD6L3JXv9RigeSxHa+qpw1Zr7at7AGyNjdkJACjf6Lk9CixWDfyvlSkoRU7rQaOn/B/mk+tkjT+dGlXOvSg8QMKikRGmlBFomE/R1z4HTzcMNxOnzKmzUMbbkwi2SKOGbqyVohSi7at4mw/8m31u1wu5R2Wn2bC+vbX3rFdDrxiIxw+eQmlCnwS1FQqi2uOBmkLjCPN5NTMzjUBO+WFNoy9",
+  "size": 9989494,
+  "released": "2026-12-14T05:30:29Z",
+  "notes": [
+    "#570 UI/UX audit skilləri: frontend-design-audit, ui-ux-laws",
+    "#571 Skill: pls-dizayn-audit (öz dizayn audit skillimiz)",
+    "#572 e-taxes: PLS portalda müəssisəni özbaşına dəyişmir"
+  ],
+  "notes_signature": "r9ds9vrXa13P2xn0rI4pAGHNLSLPq/ZIQtOXMcuYiF++4nDH971voYMD063bzE1AsnHJDivGXrRvV6+JhnMqOGW2S56hArwGnA6ZNrXHVqEjSVp0o4ROTCzNb5GxnIMDq2hkDH+EGtnxypf7A5nhF689YRMuND81/fx0OFDUU3cupB3zlYNSKEsaKO5Eyj2LcFWXFnWM0oNQQSPFtzF6adi8LkEtWL0/1Fu2Cb6Md+AqFwNaUUOcvmfg+WRy0Z3WnUumOFTpB9ccrf5w14TaWasMTlkQS0vXtG59LswnmcBhldoNm0S7NIzqhNoqvVTv0WvzV0eFU8LKKUsxegg8A3Yat7uPn3n1uOeQvDSnwU/rGjPWyq2QMEDUffKSIlTTID0hMYVJI3Q5MXi+kBWgx8SNGj6yGMTyp2fuVrZbCnGLVUNIHC/+gxHmRWWb22IH3b3TPSW+jUoqIXchXdmvtI4SR7lapE5r2+RQjXgqpxGIYYqxjfZkb33UySzEDZ5B"
+}
