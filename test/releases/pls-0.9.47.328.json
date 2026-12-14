@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.328",
+  "file": "test/releases/pls-0.9.47.328.zip",
+  "sha256": "7c9d0e96169a18fb2364a50cc86bc8dd03016d4b9ae881f8cb8db3ab3cb0e887",
+  "signature": "l2ItwjYXPMRp+FEhMFXBQXL1scec0rez6bnJ5HAvIHPfWx+0eJDip1VwmiOGCZhTJ8RTIfNNqrWgg4y5WIPMVrjkbdic1Enl2B9n0KbyKKSt2vO0BjVLauS1WQaNtmmyAcQi3+DyqOyO1UhRkl6KzsbJzh1GW/AVJBosxQd/YweECcDj8fvSKWSetuJWXciPTuoyzi/TdTFG1YOmZtxpEceM7QP2UovAq2Pjuz2ESleIY7y1GEoDPsVvkq2kaiyPTrxMMVWs/1YAYJsWIu7dKo/0SHf3KtGn+2IZwTmrZRqafL+Auzi0bGnn4kPImNrIMJQDq3fGjk7KhKPREZ38Kp3T82lzSDfAj37vWI1r1yTZ8OklFV7gea+sXWVA11iiNoiRJG8xFHMAv8bysoQ4U3zg0Jz4muq+8GaYw2ScKjRxqva+K8NrGIo50uaJmFFCvBgI1vSX/ndlFe8jq0q7F4XWdAeCeJGFn4sgR+8nte/zySSBvpmkYNL70HHyI2u1",
+  "size": 9989622,
+  "released": "2026-12-14T06:22:56Z",
+  "notes": [
+    "#573 ASAN PIN kartı: PIN 1/PIN 2 bütün portallarda"
+  ],
+  "notes_signature": "gu/p9JhBuSelxdiHO3HCvPmGm9V8fP7HZ3ukdsYlPx0owOWp/Dva3XJK008fGR97KeOt7vPYmPihRXoFgcx+DinUhqW/25Qg0dcp6GHlDNcBM34Ho3Wc3pNApmQgRDi/fcO8Kk8y7zcwWJYF3rN2n3i0oyRf3oREOsBoJchEScKQSIn6SYX5e+eeNUuPzkZQMZruuIdeBdMUnzSkkR1EMKX2+jI9QPI8/BY4MlhifpEs03FQ2m9YSeVi51EZhsSi2lYcc5IRd+z3Ph1Q6XUV13uJbxYP2KWxnXrkJHRMUeR8CpSwQvlSfyJwL0ZPt5XB9VxFcZlKuysNuTPsXFGQA8Y3AhIc1vFPOMW5qtso0byu6Y+fQnwzUpseTVZ4hMa6Js2jh7c7jEJojxuyu3AeRGQHGwB8tkuuswFAJNhfqorOcIxhwTjdPn72pkMYV+M6yYJ0ouD0mGzwPv1t0iIP3f85kmHftDm7csNBERBHUFso8A89wEhHAzOTMMVi9R6X"
+}
