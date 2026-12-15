@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.334",
-  "file": "test/releases/pls-0.9.47.334.zip",
-  "sha256": "8f159a891392b1babbe9c60e3e5fcdee90a3d6c9c75dfe4a276f3c4a010e6162",
-  "signature": "XlsaA9i1pLnBGU1BaHS84HiNYQbDZG/Ay57L8PDv+sEiqgcpuK0HJET4PH6oiqUsoFJf+iO3iCBtWAGmfSt0D2Y8ziQucnQgsRunV38EZS7uu11arVgr5XpyQWWXZjFMeykr0vnvyQ6zKNJefnH2/mGDU4fRJAFEzjX+s0RTFUdXNNEtB9Z+iUrbbLFgyX3ijMcjWuwDP3+BKqMnpUsb79nIkaeByfzeoz6JJAGYMF4h3WlbKebW5wPO2Lj5Tp6qSjWh0MIhnG33hUwbAJVUoQmqcb2L5Phd/dGm0jjdXHBTrJbBKG7j4lPC2iL5xVIAaXT1iVgMl1wP4PJPGgLCdsUDytfaRJMMNjTvzqJElWYII34I3/jg4ZRjf/cmpBdAU+yhHILmf273lIvevG82idOW8LsJcXlxr5Gi0Dr6oVDYN3WIxxRXlozNXeu6UP8anDpAagO5TmkfCqHjpsxTr4J0nOlAAkySNdSz4QGkzIqYZh+hMRcqq4dSyrgpc7T3",
-  "size": 9994196,
-  "released": "2026-12-15T08:13:30Z",
+  "version": "0.9.47.335",
+  "file": "test/releases/pls-0.9.47.335.zip",
+  "sha256": "049a4b7cdd3de5d4018ee8efa77809d1b494d8c35c5c937a1bf8a154cc63aa20",
+  "signature": "hr624bTynFZ2ORmq9CaNF476bAhrOlR9Hk+NxwMT2DZTHwdO7PcPDkF9if3hrCIynyJWRiwnyB8cWAUflrFo7U9pxoFayQzCjezb6A13+rpL07F7ThePwKQwdScZ1GaTUP+Or+PVxzmRl+gyRvganFsuf43C9TUwGgZuyt9tgvovhm8OyBuQYZ3/WeI4167g2MPfQdbPdb3IKZPhSJ6GlOXc1XhSvZhv9GoC/BLfsxKWSns3zpNaDdLLkgImIz4UJqkrHJQT+I1VFtvY/Tze1u8yu6PnQLaMhimcyMIyC1I6IrVQpPqaX5AxdG1KLexMQAxYSmQofOTaJq7yc/jZLHwK9fcjr2Osyv+AcGRLFn8gfDKAZfuqTLyhDx5E269obZ3bHJ+ds3vYGYv0G/11gtc+IAZM3OpDZLf7vJANx7PaU0BVtcjhoDVmwS6+wQTvNvrDMFGW7GW295EC1eUwHpNa8hKI0wUzr6MZ6SWtzkZB3UnNeWYH+7MvzvNxGVmQ",
+  "size": 9994430,
+  "released": "2026-12-15T08:34:42Z",
   "notes": [
-    "#580 Komponent auditi 1–2: ölçü cədvəli və düymə hündürlüyü 28/32/40"
+    "#581 Komponent auditi 3: status nişanı iki ölçüdə (24 / 20)"
   ],
-  "notes_signature": "ftbnavh2ZJrG58OruJ61ovMlkj+vwMuBHEIBJYHelBDv6q/xyCvzsG+iKIqc2rt/vn4llc1bMAVVXR63hotbitW7pFs08zYjFZDYwM8knliGxCrxfgAFmL6b8WcQVl7+yq0WZ7IGLS9cVS9rK8sLo/9iISfIb/BfSopS7EeX26kiNPgFtx5fRXzyL7zkjtTILAce5kCRJ9qVwRiUFQNm9vRmP8ubN3bMPfYePWteUPbR4Do8yj01c+Ug/miq2MA3P8RTOgX8ykGHPi85w3S7yjHMUniq/A9P7NppKD4QFAjGTiuM58Q4E7u5RT2e3WOVcpXpAYBgizNifBkY0j8qvEQlm2UNPvGO4kPD57vhOCxfN2A0Mv6Ubzyl0JbXjy8xPucZzIuP3kSuAjUniItrGFws5FdwaY4i4xOWKh+UZkJkszPE9uosAtgTX5OjfEOHFWgwR/gpTNJXxlyLuy64JMsdWa0VBv/BmQ8OxYmVcmzrzGMBw1TyB7E/xXH7WfI/"
+  "notes_signature": "qigmrHKlXAleaSpwQ3+zIRUjG0JaB7ahNz34XyjopUjAN7Tj7xruVcdeCP8sMsUyeSZMPmFAM1EJ4BE73LIRQ523ipASQxjw4VYaD8wgaEuNxCXnv9db6M68hHA+vTbqU5RDpkZB+ubacuw8R9a6asJb3tLV/m/5BvGTFeE/1fJqiU3kllDYv0HIMoOtdPcPLV87QtpAtZaPK91NfVmJQgrLgFMQKZ7/lJ1YjqibrVKxoE+3zbxWroOCKVBwRFeH4lW5lG7MXytAaU3sXE6jbGMhHg1aPPpXufT32oElJtADGIY0eEGtDvY0jzrr4Y5dV0V3mUj1zeNQ7shxPYnDYJtPfNiEVjP9jCyMcXxNqF91DK/4TyBFomAkcfS3qA6dwsQxKkQzWLHG1CZydKz9qRwLb9EDjzLHExKc8555ixCdLcYRoDa7m40mT+Xg9TmqdKAfmklnfV9/armz6J6hUHHFsEC4s3Ky4Ch8NpcnjRiDkbjSla5S2TOFLpFPZzEs"
 }
