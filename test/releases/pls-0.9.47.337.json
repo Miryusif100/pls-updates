@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.337",
+  "file": "test/releases/pls-0.9.47.337.zip",
+  "sha256": "eab009a39687b5d87adf37b21f16da73e36b60bae2d8e07f29fccd60fce528bc",
+  "signature": "NgOUrCZKL6TAc9iEEUNmcScj40eIsMvPn3PJWIb3Q3QlffevabqfEH7BGx+UXyuWiGKtUylcz8PtTPFVaHddW9MOdXoVoRkZTZyJ3UrbLauIbpxOEHxgZBj1Ap5NsTfJqbyc2t/vvo0LHeDE+hkMxkZGg9O3NTFKYgwaZWE/JD4cf+AMFtWCneHZ7uGSPUmWVyVQ3aVG605xftxf0ljLSnNyDs1NLVz7JJDe7yrjkEAFNDh6PTBPruN6jgY3zwF1NR1wtcG07sVZnmehwHH6+01J3ZT1h/9Tn6N3Svnwb9g4kAKM3yJklYXSBBbpVQKceTynRTfXeR6teHJIIDejtvYUW1PP2BT630v332ebBeCKJKayjl+4N9H10y1O9w9XkWOK6eoj3ghSGv6GJK/8i2iy4U4PVLVDAw75sdPiw/pYRFfQsQc+AkCli+uc2R5PPCKvrLOIKu9thvb7aHJHfWJ6TDS57rgv4lU5K38fPeGOo43sGh+DB3mEtX0yBlkV",
+  "size": 9995343,
+  "released": "2026-12-15T13:06:43Z",
+  "notes": [
+    "#583 ƏDV əvəzləşmə: gələn qaimələr əvvəl yüklənmiş il üçün də özü alınır"
+  ],
+  "notes_signature": "BOUTHc/p1OFDIgfYqaqdXKh6u/gf59TIPqeSLlQ+Q+5xZRgoLRBUi1KwG9C3yIRqyZMnt7uGnq9ov7bJrZN1cDxtYzoM98pBjhpMAzhSTit1vZN6acik6kLxwDZ7UrV4RzncaBhxJqERhJDgOHJuICPvjfYAlN6PBp2AfydOs4yWWDJUob51dChB3gX7uQIaxedkrzFhRgip9kD9qBzx0IWP1Oravi0OmAOU4ltilIczQ/JGWl0cxOcYtkS9BfbaXOgrGeMj2JTtNi2v545NWjuLoO2OqIXrLMY9u1csxYU9a3yf9+soNrOTU3khFObak2Pha1aCMh9Q24qFK0KqidzZ8TybTGdrmU8Wcq6XmjbGOsgJ6u6hKWqqWA5PdYdkeWE9j+WVUvBfpeVDfb+09QKOf3oQ9PfqN/Uvm3gIvfKesjaf6wG6nSghG3b29CMc5f5VCBzdnUXQM9HDRPuUT/O+oi/6yFAmfrHaY0h49Ppd4LXtkvY/wMQ97Lr6ITQI"
+}
