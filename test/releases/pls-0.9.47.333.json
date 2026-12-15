@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.333",
+  "file": "test/releases/pls-0.9.47.333.zip",
+  "sha256": "27c8f8f23651b57a36f6a4193dde8c741bcf0fc1673819ae45478445e2c5de25",
+  "signature": "0cEC3VGtR8s4h1kBqSQ77QC0sLVORmxKBWf+9TZEoGCM2BVVc+cZMqvPoGHL/UHMNBpc5UennAZh6QLD9Jr5NzugKbcvbmJdy/sI5ty5h0ZspqOhrbHPeuI6ujnTkzy3GXSHqmegQnmKl3tUc8Cry/FbiAB1pHaTY2bbAPe89c+IHk+JEyQIVM1c8DVRaQhid5K+x+kuUhPW2HgDPFm6iIfmqXmwAX52DbxqUiZcCFPwDUT9sH8nKzegTS4oK+TXegGHZ1IugnHqYHQIZYa8eoCxBzfxRMqCa4XAphW+taqCvpMlww+QfmsOvfsajbBJnKRCEdX5BlMPTv5DtBV9TLHtxayOcNuCpiy80G5V33jhUNxhjqUkPwH6LM/DS3xtXFDcrAgZUmQ7z04QtSkqSQzJPLUktsxrGStaSWrSBhA50mhg5Lk5k2vknLmDeUvZ0bTi45J90FzmoLZo7a6X6ediBIGX5ZYck0AKpWRvi2SIT8+lEpcc5P0yl39oacx1",
+  "size": 9993789,
+  "released": "2026-12-15T08:03:34Z",
+  "notes": [
+    "#579 Kontragent «Borc və pozuntular»: portal 404 aktiv ödəyici — neytral izah"
+  ],
+  "notes_signature": "JpGqySVB/LtF2+hs8rv5L7f0aC9TWDh2pU8MWyLKNGedYjejolMfGEuO7YARvW9p32Y0V+qnawSot8dcE0gNSir+ccmEYU1P+G7+VMtxbyTj32a3knWrZtcU8lkGIpKAGpKSgDq7xvnjvtfxCA9ew1ubYnAqiiwhhojSXTh3mo+2wBSqze1BmtgGJxP8fftnYgLvNq98VR++CAcbYSftNSCrLCRSr+hEhtlxVKvj6y4mRh06ixAYRcH4yvG3oO6emI7u2X6y0UMCHCQvM1XdNwyqbfc0rWFDu9R4Oyp74Lcxa4T/GLwFV0Xc4O9FcY34eIjnuOrWG+60i0Gx/f3sqlnDOpFL2Sacsu78+E3gwb3MQrZ89X5fE2O4fwWn+y00RlIv0S85+yKB2OBK0B17uRSSXC9g4Oi4BtsSRQkwnnAETRXqnWuReCMDi7oyoTPyoOyOBEQPt1xBAaPf9j5Y9w2EkuiIO+jzpMMgoQS8SzYH/QP10cYsesBrHn9kcask"
+}
