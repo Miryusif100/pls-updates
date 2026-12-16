@@ -1,12 +1,14 @@
 {
-  "version": "0.9.47.338",
-  "file": "test/releases/pls-0.9.47.338.zip",
-  "sha256": "0dc4b98c0556a6df69226aa22e7d4293725328184551bfbfeb55b6fd04c5ba16",
-  "signature": "rdLShXMmVGajGhGxwpN883X5ZBzeypfNMf+VD2ddKqvfQ26u+qLi2bOaM5h1E5+Lfkmed81bEUKKzroYXuxDQRL/iKhq/EEAch4dpuyHotNyi7d0qKod1AxfHp/ZgHU8QBhff7sNsmJUzuIwZsTx1cXtaU4z0ARCiU8a/7MypTQfnv55xMBpI2jnMrzyaW6v0p8uyAEnyEmbevOjNn5jg5QSuLkjibkX+x1dE5N+7IvH0r35hvf48x0RNnz8xn4NQ5M0vdIzbG/c91XhQ9v25ZNDlRTHVHwOPSQ2lNpRPFttmILl3UcmSzB35g3OYfCit3r2DfzkLQXdPpHLdbtU/ENx9hIRo4buA9l7yWzqyTWYt1NxynbF+VvATSsNJbagpLO2NufOYXRnzedj3tzL7FW0ODhnXTy4ei32ZrK3My4z2GJ75TdWHQcTO/djnFpAN4ni0XZJ9GJbi/811qt4JCQ3Z0v+r4dL1EC4Nf1Hj8fXYFysi0PyjHXwCwmaRK3p",
-  "size": 9995541,
-  "released": "2026-12-15T13:13:06Z",
+  "version": "0.9.47.339",
+  "file": "test/releases/pls-0.9.47.339.zip",
+  "sha256": "66f442d109ab061f20fee6e67a4671b39120628bc5f14ffc0ce1d89856666de6",
+  "signature": "uiqzyNPMomqpIoAYsPhooh73ytXmXkNlqODxLmKUEtASbhlqGjUqtnx0zsNHFdMFMQelgi2T4gKQVzhUyqlgl56VBoHJ6d7kAqNxtSCD6iy9lGy18p2qR5BMSbrbJidUZUs1xKvez5jO3YuOF6UGe8HeBVuXHmww5kak8+ffO7e9nxMjFGIdPKCMlyFa/H5svsP5vprTXu6hgolDTHa6CL+ZICtkPltXNdNKqZVT+HlsGVAICOyuumV5MpnQvQCCo7h8zBQ58Q4BCjcgev54mIeKK0TJs9fBkzZ7CzrM4zzah3DMKaM5NWjsL05aS4ZBPId+ZTG4dwjs2/030FtsutolXQyIJ32KD7alHA6zzwO33IPbh0Qus7ifEsvqlimmhj1RKumGwYwu9HFaYlDWhZzKEGLoB2JS72EcZHgSbv/7mYHCceH2bMLWIg7Cp127lz+KSHU6KBrtsg8YWrO2810PSkgxb2vFBHZNYsFR/8ksLr9VYSbLxTx3A+8Iq/JH",
+  "size": 9995497,
+  "released": "2026-12-16T12:16:15Z",
   "notes": [
-    "#584 ƏDV əvəzləşmə: gələn qaimələr fullReturn \"0\" səbəbindən atılırdı"
+    "#585 alət: ReUI MCP (reui) qoşulması",
+    "#586 UI kitabxanaları: 5 MCP + Figma mənbələri (16.12)",
+    "#587 e-taxes sessiya zolağı yalnız Vergi bölmələrində"
   ],
-  "notes_signature": "H3Y6/adkR/owduSeRHkYysgNGns/sL86ovZKkH8J7uaYOCfumpXNTr241UyJez44BODcnlm5qBoJEa53jxUUb8s+BGeYCFVSyBRYMsH+C3S+HLkIpQ5CD8jvOYIhPR68++e1eEWpdMnuIzXOfTPO4YrPdAY7Ts5uAyoVRRXEPukoylio+NUbrOaxbS2ctLUSWmKostEJchYXVNhqtSN9bsVKlVk0hR8puV7TegTu4osembVz+sE6VxgVUvFw5NTB+NboIB2m1mvzc2o6Qv7R1J9zAxhOHnf7mg4qP5K0+fSypB/bSNpe/QJuYX9u2xt4iKSWGMGOSykYg52etXQ1AhR66+zWsdoWrR8/wAxweF/2vd/tU6gWSQEcLYzNDVPmvlUvL5Hp4laFOWN1dfyN+9kpOXyrn6tpL76ciPZccC3+3JQvV25pAxR89iLwDlPFoFq7X/jAFwAk9JGzizhlHNYlvUyXBFSDxSpHmLnMc2gWMEqzK+ktoMbQx/1fWVx8"
+  "notes_signature": "PGZ/KpY9aG1Mn9Yq8k0bYz7O1N08qLmzoU9x6Hhkr4P0rAvUcSJIVGfprdezQK6w/8mauEWSYwG9l3kfKAKe6eAE9XKgBbcTLYXoOK3GuQKjkN6g/zv7ofue2Wrso2EfY9HgymHQQqTSjk160B6o/L4mmlkCc1dPfNTUXTJm2qwUbBjHJvCmOj2BmWFrLNWd3v24XwLrVq5jHQOQaIBq3tOz4BPIIM6u4yXIVmjI5DstHUwcDi1GxH31cYF8yxGef8HplIyUM+8K5eUnF20K+CI9wQSCmJYdLhQY8ca+PtxmVNq0Duyy86sWDAgAJzhidUN9tTAsV4O3SgOuGKWBX4T2H976vpc6FmbrIgHz2awj6Emoe4PkTgHjlIq8iBRcCkLM6TGAjgqVxrBBD6w2K8JCLodwfyTO2rKVc0zBmqzHg4WTQydCP0uyX3XapKzKsO+vYbyA0LsUswAcgbtVLxsxdG205sUG05pPNIw4cQql32Nk+IcMuly2WLl6oajL"
 }

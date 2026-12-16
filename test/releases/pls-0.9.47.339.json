@@ -1,0 +1,14 @@
+{
+  "version": "0.9.47.339",
+  "file": "test/releases/pls-0.9.47.339.zip",
+  "sha256": "66f442d109ab061f20fee6e67a4671b39120628bc5f14ffc0ce1d89856666de6",
+  "signature": "uiqzyNPMomqpIoAYsPhooh73ytXmXkNlqODxLmKUEtASbhlqGjUqtnx0zsNHFdMFMQelgi2T4gKQVzhUyqlgl56VBoHJ6d7kAqNxtSCD6iy9lGy18p2qR5BMSbrbJidUZUs1xKvez5jO3YuOF6UGe8HeBVuXHmww5kak8+ffO7e9nxMjFGIdPKCMlyFa/H5svsP5vprTXu6hgolDTHa6CL+ZICtkPltXNdNKqZVT+HlsGVAICOyuumV5MpnQvQCCo7h8zBQ58Q4BCjcgev54mIeKK0TJs9fBkzZ7CzrM4zzah3DMKaM5NWjsL05aS4ZBPId+ZTG4dwjs2/030FtsutolXQyIJ32KD7alHA6zzwO33IPbh0Qus7ifEsvqlimmhj1RKumGwYwu9HFaYlDWhZzKEGLoB2JS72EcZHgSbv/7mYHCceH2bMLWIg7Cp127lz+KSHU6KBrtsg8YWrO2810PSkgxb2vFBHZNYsFR/8ksLr9VYSbLxTx3A+8Iq/JH",
+  "size": 9995497,
+  "released": "2026-12-16T12:16:15Z",
+  "notes": [
+    "#585 alət: ReUI MCP (reui) qoşulması",
+    "#586 UI kitabxanaları: 5 MCP + Figma mənbələri (16.12)",
+    "#587 e-taxes sessiya zolağı yalnız Vergi bölmələrində"
+  ],
+  "notes_signature": "PGZ/KpY9aG1Mn9Yq8k0bYz7O1N08qLmzoU9x6Hhkr4P0rAvUcSJIVGfprdezQK6w/8mauEWSYwG9l3kfKAKe6eAE9XKgBbcTLYXoOK3GuQKjkN6g/zv7ofue2Wrso2EfY9HgymHQQqTSjk160B6o/L4mmlkCc1dPfNTUXTJm2qwUbBjHJvCmOj2BmWFrLNWd3v24XwLrVq5jHQOQaIBq3tOz4BPIIM6u4yXIVmjI5DstHUwcDi1GxH31cYF8yxGef8HplIyUM+8K5eUnF20K+CI9wQSCmJYdLhQY8ca+PtxmVNq0Duyy86sWDAgAJzhidUN9tTAsV4O3SgOuGKWBX4T2H976vpc6FmbrIgHz2awj6Emoe4PkTgHjlIq8iBRcCkLM6TGAjgqVxrBBD6w2K8JCLodwfyTO2rKVc0zBmqzHg4WTQydCP0uyX3XapKzKsO+vYbyA0LsUswAcgbtVLxsxdG205sUG05pPNIw4cQql32Nk+IcMuly2WLl6oajL"
+}
