@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.351",
+  "file": "test/releases/pls-0.9.47.351.zip",
+  "sha256": "ff823f107fdc61ff647e59e03aa69e21e45a3e34df710bd38e4a12b516c3b380",
+  "signature": "0FxK3xRUo9s72PwX2RQsJTRDkAjPF9cn+dS6x1e2Yj9Kk1xQXXIk7P0vuBypZqlKgzoY5WQGk4HJ1d0B4OOTGHgOvaELpJEg7cEtTI50CqLhvXRZzoQyX7xHnA44eh5oyXtON78zGZjM3deLsHP/wAjRR7Sa4uaPaaACLD/ZnkoafZuoSY2mYlwgXujZp/ZQvYb3hCN5KmZUHO4pGvWWw/izD21ceQmy+SkiZEZta7R9mbYAKqdpLMrWXnPR/U1q97lLfAk5z1BZR7X6fQ4tLXNdcz5c5Y+rYw15qkOIlnHZPQo8ltexkJyz6Ha+2XwJ9zhBz9DodjMar7PnNyZUCdSOo0LlrHbNje05qiVddkdxHJrFQRdZ6iZkrI0mrHskIFaASwXHxlNnKxPg+Ylxp41ZZs+8CANrAXsagHIbeWxcP16g9QGHC+wPOqwXYZzTqunb4QkMR+gavdyjCuH/mYXWhyXBlEdFQ8a8c01xlTZlDhp+DdDihWEgnrX680nN",
+  "size": 10006836,
+  "released": "2026-12-17T14:08:02Z",
+  "notes": [
+    "#601 ASAN: PLS ikonu modalın önünə çıxmır, PIN kartı ASAN pəncərəsinin yanında"
+  ],
+  "notes_signature": "Nmdm8ZP4dWwk3P70fCE1cOvaQ4W2rCopGIcCvBCzJGPJZ54Z8tnh1HwdmsqnMLBcziz6ptWCXWuGTurGt8ACMF3ebOc1GUf6wZmGM9RvhzQoErAJq4qrSIse1z4nCv+gLxCy3Lp7X4xxtUWi1MNii11pshvuIrvpaxwHb/vDQCR7ce+MtUbCH8PuzqOP+awF5ChBC8EpeDqeiNvu2ltn6KvnRfDa8Woi3P/BoQiINPvlM3lBRyw2RiRsBg0lHLohumlBxWZfy1FNmotJFQVprDq8FfSNUBfbdJAzJ6vrMzgQ3lfe4Bf8+sqCElM6nGt9smaPMA2Svu8aN6YBnvoSOgjEsZI5aw202lKtNcZAH/y5YPkkhjE+XWCNcHjKFGHVD/Wuc7ZBw/mlppCb5mm+7xubdHA/D5HhGjit9TXobIeEEuJZ4xe2kiBuv7N0jP/Z8g9OZgBhxDcV26XoCDkjMloMq4C6jb4p70zgY8+ZbuJyv24qJUFaW8U76kz/A6mr"
+}
