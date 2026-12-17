@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.340",
+  "file": "test/releases/pls-0.9.47.340.zip",
+  "sha256": "ddb587e5f9e86a1c3f3f90e389b50fd3d38188c42aa0ce39c43c06506f32720c",
+  "signature": "hS+JO6M4+AS6+gdjlaFtuzWi70R0BTHjVSeCfHcJX3cZDhP+tkwrTXOM3NxDMP592yS7cqHv8PGWW3yDDNxcQlb3KtVO8tQ7Rk5Oajdbro0vwWphkHpuZZBx8iskE/qKDMYnKVbtYigj6jaxMbUhqeVVzXUOCTYHdfAzo5R55TiHq7DI1qaH2nY6Oow4q1h8MfM2xOLz3zROj24J3YeZXG8UgYKaJ58gGaxQmBVpq3wYoN8Sb+RROqmq1/eIj6YgGqsrzEucmkTjNoKJvbCgcEXromZbT15encDGClHHdk5c4rEfsVDZnnUyOZ4hypIgIEb/r9gQO5jT9bSgC/6HwJtbDeIyPIE9tgcK0elt1iAwxyBlhhC53yZeIZw0Jq9yaYFfQfMvVs5p+OIepKjJDKoVON3qUbwHhr4Ca+M5+oFuwxCm73M4h17dnOXJ/ahKeYyVzZyX84o5p+0AaFX0YVm1wxdl0vqXlEHQETI4mtmeDuCjyg+DkDsQrD0WdkWu",
+  "size": 9998239,
+  "released": "2026-12-17T05:21:51Z",
+  "notes": [
+    "#588 Mal qalığı: mənbə seçimi, növbəli giriş, Gömrük rəngi"
+  ],
+  "notes_signature": "YYvBMoelGjBcCMWNkeovZz4w4mU5s6ORUsqfjjJCS/xjdE/N+gpDrUN7m0Q0bklAkdRRy7lCEycT3cPX00GL4D9iArAsmmsmsins216SYX/2wDFztqibIM7+FCJYrHJ0IaLsToulFlHEJ66TeM6Pr8zZ6ACLdsNivR0L8l+9hv2XL8X7YqFqn916ghmyY42km2lIzVbBsARTgk/FIzwBQp+HbCzOF5tDvrO0J3dXqa1WTdWT2E4rw9+dzZuX31YgZqaVjnGLk31TsNS1OZpeAS36KiA38MeGq17YAq+morFiZBG54oELOMWdg7MMN9bs5A3JAr4vOe/evNtUNjOr/bEJsI2keX1oaqH6s05AYOHMO3T3mcEsACloHXmF/fyaH6qBguO1FLKuRho9XV21TNKEO6fy1ed0xSEx6KElNSAFvp9nbcLz6Q1RMghVEKmbibN+3EG3bk8CW3YNhDzTizxF38APbHfvWJvEel0tOoptsPAD6T0ptNqvsv6m87zo"
+}
