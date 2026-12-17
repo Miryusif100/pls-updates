@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.364",
+  "file": "test/releases/pls-0.9.47.364.zip",
+  "sha256": "30e8caad0fb8e8f2b88bdcbf490b168b6f59042439c12339a0426fb3ecc75070",
+  "signature": "E1BBF1YAceGwbbb/3u/Rysvzf2RIeRR53CuPBsL7bmui1AZJhck7i8vZLf+ViYIbpaqHxlpbhqs4aaiN8FAmjqG7eQAjfUGk6jPw4OLSItgfS2AqCz+1kSljKdtjCo3g25W85FG8PGj76ORMLEC1Y6Lgxab4wHqBTJe5WcEXecjcxovUXwaS9wP/MtKQszzh2UaMUl4cWMwi9nCBlAinWkMuz+sHf62GbLJL+qOfbwjoYfsCZ844f4/H5gp8k0RW8ttJKcHynOhEZjnEkLLh6murPQDDzXK5+Z5IYWvWaNHMhieDMBIN4FxUlBACXC85P0FWyPvYj6fJ+I1El62Daa3JXRjwdccCup4f7RnhbiWelas8oqwKIMkj9FjXLzc2jaiWZoIz7tbGUW3SkMwjdHRrTSPi9okpXgW+OiEnQ2t20Czwv3sXY/uJLhojJ5LTBFKgIRlzC1VYQKv3HI0MGMlJWDz9UdMg+zVe2egQm+Ju8Ao8lpcK+0jvBwEohbtD",
+  "size": 10005061,
+  "released": "2026-12-17T19:13:28Z",
+  "notes": [
+    "#616 Sol panel: tək bölməli modul, «Əsas icmal», Ctrl K vurğusu, panel eni"
+  ],
+  "notes_signature": "YoPRXUSsyZChOG98cchtAqAAw70QbCA/MGKogwc4alaNnGTABxiZ+VjhlFVUFI2fci1OR6Ib1UaY0q/MQ7je+jzItN3hoEQ0XGleHChgO7kBVZaICN0ViHGSrBFqvt6ACQRJlx3qaaY3RVOmSiT8T7XQwnh05oMqjLHuMUHNbObppGMFC+nAe08zu0FfvDuMWSnpzJ3pLUwf6ysbmFQpq5OIa4HAAyw5pHMyLMJqspUUxzzBUNMkYimg8ErwY8npNVhqGHPR61g+96jCOudcQ4OqLBCTHqNORRdbm7Rx5CcMVBJzrD5a8SqM8SS6qoltETxxPCJxBLQuVG3Wwc3DNTo1bHTNV12NZfqcIZcjIO7C/49J53W3y33QpUBILbSFtdmMkpw+EvNzqK7Ok6zncIn8Soh0UivmeJOaOY6Mep6N4YXAkbkrxeS4viynArz0Qep8IZpdz/8hTQxO5ZmruR1nFasM9ejjE7iJvuR3fJi77WL4axnWXcH7hxOJbNJT"
+}
