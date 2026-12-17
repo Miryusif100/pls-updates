@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.344",
+  "file": "test/releases/pls-0.9.47.344.zip",
+  "sha256": "92e5e0a56c8f1123a42a774a06c8d3e8f0d84d08e210adf6469239d0927e43e7",
+  "signature": "Fph4uAHvmz+iCxZGt3n8SwG0+wC89L7io9Mx4gnFITV6avXkQRkBDXlnmH2VA7uDC3CJt5VtoeDqYwihHJWBr3d8a4GRS0tw8xPmr+XpknNe2omOt936nxn4+aUY6LHwI3Yu7LoEH2iG3aKEoIkD13WmeSRLeWFhPULqPFAZHnDABgQ8bJ4oh+GlRL6JOyhhemWYBZORvtq7V6+D48/LKthsP5lGd17nVDKbsfkiM4VysPnyIXtMp+w2D6cGsZjmQhip3AwdoY/3ZC4x7C4V7SpDWGobmXZWlsQQE7Tipu7RVW6mhciihZ2f0Rabfp/rtNyL4JEot9Sn0/hOIVTDA/rjN3GttwNXvWyAuB/2vxsdgTlfX4ngvBU5R02YFDLgrB0EGf121T6HBeu9Evn49UfG9nkKPndU9saG9peAr/uO8cPRCwBE4ZStYebJwZgqJXViNoSBHrPKSIIkcz0n5hVRC3oPgrrwrKV7URGisGPgpLaQyXbjPJhKVRUjzXdc",
+  "size": 10001566,
+  "released": "2026-12-17T08:36:49Z",
+  "notes": [
+    "#593 Sol panel: modulun bölmələri yerində açılır"
+  ],
+  "notes_signature": "u81ZKCGqCl7FxWrSjGqCexBUhEEtW6g7/HP9KE4Phdlcp1p7J83zRUs9QAN+/dwVNUjZYkgnqMBs1LjNFRadFs13uiPyIqBKnmhTv4gSC4/Ytx+3KBnQ83fYw7dxTydhULNerhP4iRaMLpN6+llVoO1UKruve+8LcLDJXrFN21F/elEZIYLqPCsXiiEnwM6zY6q/T790cMwYjGrC+8XA0M1g7I421bjH9/uXR2lFMY+7xKNqks6DiLPy3vDSt6Jd8FK3QWVGobEwPjLryodJ6r2vBNAtS+jEopahW477SEGuoA5BhaTwkY6UAfb07UExBkDtZtEbB1o3lkP4L/6S8Kbx6IZbbI2Ek1/R7cAy1GwiUXly6rIDo182yufz/se3RzTcyHc79JPdYPiYV7Qs490Ewq48Bc+sSdRPIWAbQLz785fYRu2MtqaMAC6luz7cfYY+nicLimURXA/+guXvor4tzM886cje+RjVBFFDncK5cs7/vu/ZOPvVqwFbaALv"
+}

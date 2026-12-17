@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.343",
-  "file": "test/releases/pls-0.9.47.343.zip",
-  "sha256": "f6e29220a1b3afe572fdcbc95ac78817d0deaa296d3968338f16387419fbfc78",
-  "signature": "wrgn7v3yhq0yLGd6+jFZ/6nU3lRvQBGkrTvOvcLglkFCLRlgiiGsMtGB62SApl6T8Rg46I9CxJKU6FrgaP2OCf57akHdvKlpmY3pmjEW3T6xxIytnvq6faGykcnF9WHkC3eDni/BpO7hUKM36txSe7YxBtkrQgL5VfNKytGag+KYA4cnc09Ekxmyr5c8Smt5U+md27ziEfRuVtj6ZeMrZecQtp5s042QvoQyqxGRskLRbI/b9AQEpYs5JK76I86lejtmBAE+UgVYXzIMmFvG20i2YutdCERdkrB1coXQZ1HjlWRE4dgcRFt9RprBCKtl3Bx2rqSPsukung6e6QUT/4t+7Dl4Lo5lzzvIxEwoq51mMYriifsXhCVZfHDf9focaGvoJuzrLr3JFFPi7OylrgJivswwJJhu57Hm58pD0zKhwhISUFVBJ+jFml00J/TFXyoBO17V6PBHf52UMR/4loK3N6X9Nib3pPHJv/0zLFfcpXEIv7AG6IFzq+wJq0Wr",
-  "size": 9997414,
-  "released": "2026-12-17T07:11:59Z",
+  "version": "0.9.47.344",
+  "file": "test/releases/pls-0.9.47.344.zip",
+  "sha256": "92e5e0a56c8f1123a42a774a06c8d3e8f0d84d08e210adf6469239d0927e43e7",
+  "signature": "Fph4uAHvmz+iCxZGt3n8SwG0+wC89L7io9Mx4gnFITV6avXkQRkBDXlnmH2VA7uDC3CJt5VtoeDqYwihHJWBr3d8a4GRS0tw8xPmr+XpknNe2omOt936nxn4+aUY6LHwI3Yu7LoEH2iG3aKEoIkD13WmeSRLeWFhPULqPFAZHnDABgQ8bJ4oh+GlRL6JOyhhemWYBZORvtq7V6+D48/LKthsP5lGd17nVDKbsfkiM4VysPnyIXtMp+w2D6cGsZjmQhip3AwdoY/3ZC4x7C4V7SpDWGobmXZWlsQQE7Tipu7RVW6mhciihZ2f0Rabfp/rtNyL4JEot9Sn0/hOIVTDA/rjN3GttwNXvWyAuB/2vxsdgTlfX4ngvBU5R02YFDLgrB0EGf121T6HBeu9Evn49UfG9nkKPndU9saG9peAr/uO8cPRCwBE4ZStYebJwZgqJXViNoSBHrPKSIIkcz0n5hVRC3oPgrrwrKV7URGisGPgpLaQyXbjPJhKVRUjzXdc",
+  "size": 10001566,
+  "released": "2026-12-17T08:36:49Z",
   "notes": [
-    "#592 Vahid modul rəngi: bütün bölmələr modulun öz rəngində (B «Orta»)"
+    "#593 Sol panel: modulun bölmələri yerində açılır"
   ],
-  "notes_signature": "AS1VBou5MRp+OWqI6pe4lkqg+W9uoDmKAXt0sWx/ey2gshGbgtwavR7mUNw2TR2Q3Ti+05QRSZxXKJ5JYUexxANwq0xR9K92iEFwGk6u4qu1wUsI3ejda2XuSwNIWPO+x43Ylan8tAo52dJqfEnjR0lJEXQYg4WpraApWh9KCndZXP/4KsKPFKNG8qmg4F5MSmuw0K6E++0MbGMDFC2wrHgA8yCBGv7TcN+f2/+MFxGHFDb21nJiNRuaTEADG9d87juJ+1o56mYIAZ9ZtlHIhC69qhp71nq8dffQfWcd2V9tV5j4GOv0XOvK4wGB4JnKX/3p60uePETzjlmVLI3K2J0Ung1jMqFhaLvIvZdSULtXVJBjbk/WEwc9il+uGVB275jonQuCEQ6eJUXO8uBKGGdmMsqdpPvK+fLIv6ZfKoMLUzIVlov4jCZovNuHj64qQtMQMuPp+JHP8V70KPbgubeuNmhROP35FGNVeiyeOF+p9M726jmgdkoROm1awX4w"
+  "notes_signature": "u81ZKCGqCl7FxWrSjGqCexBUhEEtW6g7/HP9KE4Phdlcp1p7J83zRUs9QAN+/dwVNUjZYkgnqMBs1LjNFRadFs13uiPyIqBKnmhTv4gSC4/Ytx+3KBnQ83fYw7dxTydhULNerhP4iRaMLpN6+llVoO1UKruve+8LcLDJXrFN21F/elEZIYLqPCsXiiEnwM6zY6q/T790cMwYjGrC+8XA0M1g7I421bjH9/uXR2lFMY+7xKNqks6DiLPy3vDSt6Jd8FK3QWVGobEwPjLryodJ6r2vBNAtS+jEopahW477SEGuoA5BhaTwkY6UAfb07UExBkDtZtEbB1o3lkP4L/6S8Kbx6IZbbI2Ek1/R7cAy1GwiUXly6rIDo182yufz/se3RzTcyHc79JPdYPiYV7Qs490Ewq48Bc+sSdRPIWAbQLz785fYRu2MtqaMAC6luz7cfYY+nicLimURXA/+guXvor4tzM886cje+RjVBFFDncK5cs7/vu/ZOPvVqwFbaALv"
 }
