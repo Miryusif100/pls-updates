@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.351",
-  "file": "test/releases/pls-0.9.47.351.zip",
-  "sha256": "ff823f107fdc61ff647e59e03aa69e21e45a3e34df710bd38e4a12b516c3b380",
-  "signature": "0FxK3xRUo9s72PwX2RQsJTRDkAjPF9cn+dS6x1e2Yj9Kk1xQXXIk7P0vuBypZqlKgzoY5WQGk4HJ1d0B4OOTGHgOvaELpJEg7cEtTI50CqLhvXRZzoQyX7xHnA44eh5oyXtON78zGZjM3deLsHP/wAjRR7Sa4uaPaaACLD/ZnkoafZuoSY2mYlwgXujZp/ZQvYb3hCN5KmZUHO4pGvWWw/izD21ceQmy+SkiZEZta7R9mbYAKqdpLMrWXnPR/U1q97lLfAk5z1BZR7X6fQ4tLXNdcz5c5Y+rYw15qkOIlnHZPQo8ltexkJyz6Ha+2XwJ9zhBz9DodjMar7PnNyZUCdSOo0LlrHbNje05qiVddkdxHJrFQRdZ6iZkrI0mrHskIFaASwXHxlNnKxPg+Ylxp41ZZs+8CANrAXsagHIbeWxcP16g9QGHC+wPOqwXYZzTqunb4QkMR+gavdyjCuH/mYXWhyXBlEdFQ8a8c01xlTZlDhp+DdDihWEgnrX680nN",
-  "size": 10006836,
-  "released": "2026-12-17T14:08:02Z",
+  "version": "0.9.47.352",
+  "file": "test/releases/pls-0.9.47.352.zip",
+  "sha256": "b5ffb3e80a0ca351ce558ae55648d3f3a3672a94cd4e4830a62ec7f84dd061f7",
+  "signature": "Hx3fcBvnMVbarBCfVx+ZG8M/AF7ArwGUxib9K4JvFYtwl0Z7h9xVVNbZxYMJwhEgloz7LKDME9ElYkxdNFSvTGtgH7q9j2BqupFySPgiSvb/Bg+IPjQdj/z9SKEqnjnc0rAxieOeUvE482Bb/BLLUAQOCqA7kK3UOyqjzHnv1lXW4mVuDxT135DLuzcqKZ9i1ZvCNHNOx10hNnRQy5AJQd2uwlKMsWX/rDkbjxMaouoWhA6Ru2FE6cyK3a78HRIPnA6vosXrCNBoE3vpFlv/xdCwBHrsxidvB0LWBmhjtq0AjNe2jHWZONTwKEAZic02srW8XSdJWMbOOqI2qYugfxjj2nvGZ/72ieSqyqc106NG9AtVm+XS5jNCJAMSh6MbMyi/yAqmKHMch2Q0N1jhAEYE7Sxa+tX8Is4uj4I3fOEtqaiCxZrK0EklQAhmrKCVhJPtxgN2Df9yXGvnoFCxNmZdebou4API0HrczQl4CY0ckC+/zbh0gnBxQSQPjb5u",
+  "size": 10006874,
+  "released": "2026-12-17T14:09:48Z",
   "notes": [
-    "#601 ASAN: PLS ikonu modalın önünə çıxmır, PIN kartı ASAN pəncərəsinin yanında"
+    "#602 Vergi alətlər zolağı: «Ətraflı», filter sırası, Excel/PDF eyniləşdirildi (F9–F15)"
   ],
-  "notes_signature": "Nmdm8ZP4dWwk3P70fCE1cOvaQ4W2rCopGIcCvBCzJGPJZ54Z8tnh1HwdmsqnMLBcziz6ptWCXWuGTurGt8ACMF3ebOc1GUf6wZmGM9RvhzQoErAJq4qrSIse1z4nCv+gLxCy3Lp7X4xxtUWi1MNii11pshvuIrvpaxwHb/vDQCR7ce+MtUbCH8PuzqOP+awF5ChBC8EpeDqeiNvu2ltn6KvnRfDa8Woi3P/BoQiINPvlM3lBRyw2RiRsBg0lHLohumlBxWZfy1FNmotJFQVprDq8FfSNUBfbdJAzJ6vrMzgQ3lfe4Bf8+sqCElM6nGt9smaPMA2Svu8aN6YBnvoSOgjEsZI5aw202lKtNcZAH/y5YPkkhjE+XWCNcHjKFGHVD/Wuc7ZBw/mlppCb5mm+7xubdHA/D5HhGjit9TXobIeEEuJZ4xe2kiBuv7N0jP/Z8g9OZgBhxDcV26XoCDkjMloMq4C6jb4p70zgY8+ZbuJyv24qJUFaW8U76kz/A6mr"
+  "notes_signature": "AyMDq9Hf7HTn2EGxIXVIgidnleFI/uZ3SvzjxiBwCmDQYH2zMxHuOyNReNV1GARg09j/H55t4nYqltOrpgCwKQKh5ApUA84vQmSFBSf4U0th6Y2BlbwVhajo5o5cCLY7pcJtkCXuvSbrlgxKIn8eDofY05qAjQpAIJ+KczPyP5oMFUDwAFw5LL2UwRXMilrd5nujW7vVpLVjHYhEzcHpdBbZL34EoIY0vfZrkkozGbuiUDlIsFOJv2bdZOpYzYuNdLDdm//PHSNpXX8PN+qCtnxWgWya2VEb0F19MicXKTmb3VGqh4TKqvHeGXmykqWo3USzrZnc19qaop+S7C8nnWIBjxzbIpfQcQuf5fnV44R46VtftZe1q6eJjUWHoVTwkdSNSwNY5xed7xnM/7evT3YdbyDGf9u2eTerg+3CmPmrvY8qKD7rUcNEGXaLbKJWWN6pAuHUJqAu1R3MBnWGUdI55ggGUnFaqQk5lESmzVqO6qcvbj3vv4MvirAXo824"
 }
