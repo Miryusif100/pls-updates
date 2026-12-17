@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.348",
+  "file": "test/releases/pls-0.9.47.348.zip",
+  "sha256": "d90b5ecdf384008c6827003549a9fc8e17eb94ce4661a856c295de64a9f95301",
+  "signature": "BEJmid1O9CxjWgbj/Znt4Y94VY1DMbneEZIihTf6bhkMbcCn0zThcDQYOqzBJvi3n2AdDwAn9eWhzoXZdg1Jmd1j1KLeQYt8iJljHzwYX3Xs3dv3blGKsn2fCHbzv4eZwDrRm5Befou3Hb3qlnDV/1RGOk1jTAxF/k5TkoTfwSxdtU6b+Ojb3Oz7WYKBMpIq7oFL+Gn4zuTSqkvxHPJdDyD6BErYKCVtP9kh04MXws2bS8sa9ElRgL27wJitl5QO31eHloaPOTl75nrao+r35rQTzJweqCCR/cWCpMUEOWC9IQ26I7pMGfX5Ry2eID/QUBkci0ZgNioeU/Lx+CVsS8013RvvCJZqHF3pCQgizhC6Ag/eSie9lpVJVVZRbPWA4rmdlIuRGaYTiMMp85hGAxJvh6ELek7locfHfmJN9X2txIx4JdcLXxJ8CMxDu1fi69Z16GBDRGbBcpBye9vt2CTTww6R9aBLzK1O+KM+41+kw+gzuqfcNTe2OQGT/OTs",
+  "size": 9997555,
+  "released": "2026-12-17T13:54:08Z",
+  "notes": [
+    "#597 Vergi: köhnə bölmə rənglərinin qalıqları modul rənginə keçirildi"
+  ],
+  "notes_signature": "NCd64UvGDf/cwn1K5CO/jVLLaLTfnqVcg4POWRD4iXth1nQK3MIQmkpKJWp8XASKjs0g24bLFLA98PqRPaPFndTBeiPhclqgxpGpfjq0X3YWOZhRoRbeaE7gurZsRyzgF8N/5OlhBAFMkxLnKmfUCstu9HbuBJDGSMzU0XnDTQTGl10YlXDsZOPwYPtRruI5GceLV0/ah68gni9sHJwINHzsunOkwF9TWCi5Z2jMCABikRmI4tOBF4NBymmJ1P5oXPlRzDmso8VjLFNAPJsYDwaXAizJmEm6Ki+pnYGV6Yp3p+yM8lWVIYmIyzgkIvYWDv1A7XT63yZFVpHHjkMxykriFm4wzkc+lHHKqM5ZKrPyckTWrKIEumhDeeFj57nEwA0nUiWu4+Shtw7mM7o1bHW75hdQucuAz1tsUr1xogVwO5TG8W00UNpfuREOCYRF42zssVp+eTcT6l6iGXrJdZqryq3OKPWLH28CfjtyiJRADGG4sf6zBg/M02rcb14t"
+}
