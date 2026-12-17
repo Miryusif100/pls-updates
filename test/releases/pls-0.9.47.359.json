@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.359",
+  "file": "test/releases/pls-0.9.47.359.zip",
+  "sha256": "2995641941fe668ca6c83c5e8152f0f24cd2ef5b7a0dab83dfffce86f5666a03",
+  "signature": "UpnRzJ9LziMdayb0tL0klExbS9FcOu9LdvTa2ZPDCBxGafbr3MJuIwFTJUIrHg1HE3TCczQrap7g3FkjpJBbrd4d03tHXp0vB1IX/DYyMWiGlZydEqXp2x/2Y5qRFJqV/jdDwCyUYQeTeXPvZsVp0El6KSrFPRwEufsnt/RFz3LvgVtZCg4ImyOFa3PuzhOoCrg5C1zGgeos7LTgKfgYHcCP7jt+bpOa0epd4RqkeAYGQTOVWLOiJxITCDDaL5zGIIAQym9l6XGx1HHfngOzq1Auq7bp2SA20WZ816gi580nwqd32ya2nIVVXnnsMz+bmlpv7P1y/BoSs72/J6wxBh1iOpdvCwlRTSu9EM9ZFCIHWwkqWVbSgN6hgJ0NfDZb/fTHmEmdOMx3HCrwFV7uk17K95Drj3LtaqiXPgzXJdcR1mM2HzROneJE5hVYJ1MzuL6AuudhJLxKJ2OoZLFs1JoZJsn1ASCiwxcVOmLfer1AbMWZJUZyBQp+xsjFvxE5",
+  "size": 10005590,
+  "released": "2026-12-17T14:52:55Z",
+  "notes": [
+    "#611 Sol panel: yalnız ağac açılır, boş sürüşmə və » düyməsi"
+  ],
+  "notes_signature": "V0DtmPPKA51wkXhxDMxoD8/mND3mu6naRVcRrbisjA4BYpsWHhGiu4Aiqr8eTu1hUzcBRAqs0C9EOQ6pvSs+2KW2RP3LhgVu/LETnnbzDo2vRlvddbwlxYGcOiiUS/BNu0rrQto++8d3WZjGjw8dMXQxfFb5oNHgb1lsAzTKMQp84QM+VHk1HQEe/OLvVtPhMXIXMpvnEQ1ZB18SEK8qqZTTwy9n6hk7SRIBQZhES6iC4+lDLKNdjmqGFnIeSMyuatcFJDaqBuVIz+is9oXZKEoPaIRMLDGGAGXcgzd5Va9E7VYxSqDkhr/7GN4MBWSdRI1fqBOmg6/4NjlH3XN6hrVK52pTJpWB6hzeC8ANouJlxlvT7BCVRddY0livb/ot/H0N5ix1gvgQuUjIoGvGXbL/PrO7kTbha/et9QXuAIPpRRnme9yF2t4aaAfxqlD8LPxFY4tPycFa9tdhq8bRiZcUXW4FvqelYRf3kwnZUUHy1/HMSu7Hpsg7R4cMqJL8"
+}
