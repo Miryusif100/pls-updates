@@ -1,0 +1,13 @@
+{
+  "version": "0.9.47.356",
+  "file": "test/releases/pls-0.9.47.356.zip",
+  "sha256": "592d3e50a7cdfc91c67e8e2156a2d19a70ef52fdff69c00e2188998e251ac747",
+  "signature": "Dv9rEFFcPURi7jzlDh8xMEoXz9HKwf9zZVtLEnwq4xZEkj25sICKkJ+YUCB6PcKRWFo3qMZ3IMVlNUSseUWUP4h+66/eCe+v3Uia9zmyUooUCSjr2AeN9LElSfWUF83q0i9qj4jDF3QEYMk72JNfPuOnxSP9DN879L8hFoDVOkhByN2pteBdz6Eu48XUjWCVIKnf2GEjrDO6yOkvV1nqRErEesiA0CQZHMSoH2iWWIjeN2OKhSaUsV809NZt7MFvL3rGJ3bb5eXvZJBppBAhMv8i43aCO+lxnrzIY2fhi3MmUE3k3G5kG9sNA6+ITMnU5eVZlKmb3rqFP7uXBU1aHjuSQdDAm3PErNNqaEqclw1l6gC87WQmO9X6Ji3HzTF9ggmrmFHj0Sg+3/ip48Wo95f3kvryJ25feCnSowkVnIPhGkO/PbzH+2bYCBX9KmN+PpuWNJTTGWe7J2XBwSgWdR4FiSIOVNG4ovgcaP0qBZntuAd/GJGXpC/YhPb47zzp",
+  "size": 9998979,
+  "released": "2026-12-17T14:31:23Z",
+  "notes": [
+    "#606 Sol panel (yığcam): başqa modula basanda İcmal açılır",
+    "#607 ASAN: ASXM portalı, AsanDoc, e-Məhkəmə; BTB çıxarıldı"
+  ],
+  "notes_signature": "HgBpDmlq40E3g+GlIy5RnbJwjMR2d2yRGN0USKfP8vH0jUpwqbmfq6y1XidPqHM6koKw5pYK+2tCmVWBMwZIPagRyxvbQnbdDU36h9bjf7IR9t5WiK5V5lyKyc7R5eXJh8QwbwS2YGpSTa1gd1bX7icIrIaMzBgHan9hGzOIpzd71HtJ/q8eng9glGBKIXZgzex39U5qXbGW7VR2vAtbB+X3EOoqF9zcIWevqVtDrTpnbLiRynW5W5VJ9ZHhi1LIEuwZ1RHxPWJsXS5Vf61YCGbIFxKw1s6CzIVeJhTNZSA07ctvCJmP7o+DSmMi2zzQ/tJD9yHu4QPeP9lxRmbXfOu+NmdxE8uQmFJDn034Pdxi4uIqhvuhN3cDsSWDkoo7BF62rUJR4hafDXBFZP5JFHXOJ9LQJJ3xA8PU5da5/XBXsyr84PpbieneUGUF62yu72KqLKsdd+aE/zL4LgM+TnZQYUnjPYiSaVPFUVwEQpvL5xAcpoaZcihxyF9F5jci"
+}
