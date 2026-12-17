@@ -1,0 +1,13 @@
+{
+  "version": "0.9.47.349",
+  "file": "test/releases/pls-0.9.47.349.zip",
+  "sha256": "869e5f0cb82629fbc187dad1337514b8514c9965efc1c90a5e197f429a3560ac",
+  "signature": "KwemSalc/uz7JvWePDo4Tp8RHTP2UQOFYRvPvjf5kfPSz3259+eXq+WeUknC9qADlEKQuEpyDwAXtiYsLcksOzQHJUg6enAMPafu+Ng4o/MJcfVRn3neOyjW98el55kIVrbGtfQbAjegOY6jgawDpHgp8fEjyBJ2ucUiD4wLgr+7PFVDTLZz6ZG82dnSI4U9hwYmUrUpdmFhtXgu8qxcCj/p0rgBwQvMBH67cdd4B4jTXnQlgpHQ9dO9gVczULyK6/prIKK1lMRlx6XWbXZb5+RmciIe6spOHOEwu/dNCQzL/YatMHKwtyGKsZ3dIIs/b7H+PUvvM+nna7X+Nv8R619caZgVCZhMgGCWhOsOjr2tZkc+AsleWrRxBEC8iZCKXR4iZZca7neOAdVgEtN0cvIWomrxsVzZbXuiYrKirQ/NoEBqJXZw49wZuBl6eS6H0e7fv2tq4BgBWpV1U+hKIxiU6w6J0fReI/wqaEMg59hizNWDJzYXVBg6Z5tmZlGB",
+  "size": 9998662,
+  "released": "2026-12-17T14:00:46Z",
+  "notes": [
+    "#598 Sol panel: açılma, yığılma və seçimdə ilişmə aradan qaldırıldı",
+    "#599 Vergi başlıq zolağı: «Portaldan yüklə», «Son yeniləmə», «Portalda aç» eyniləşdirildi"
+  ],
+  "notes_signature": "WbQ5g9Jsr0mhmiwQ1xolPfN4yJJNIHNaEe0ebR+C8B/ZHeqSzH6XoUl/XeLRnX7gycvIRF+C1qZAn1X4kDDEKtQ0YNu0TzL4b5QTF44JvfX44HFEyMXSfZXnsmDdQTvfTDor9mc1l7zMuQEDyWHZVdIwpX/PwuLiGpUvGzDyONtkIx/liNV1A5wWw7OYe1IIUWRic8agM62EmHNvSs7OoIyvhzJBVSz8DbdIfVRbHrO5ljRfXaCn04ATLp2S9dh5Xa01cORG66vNnqWI5ruaAwyoDMlyeGDzPfto7RphfT/DRk/0247NruKda7o8adGG2WxeMPLbek1uZXMq5KsX6Xo1LN44WeX9sl8e+Ly9bw6JNHrMI2DY1DzyrmVZnUjZ0PFS4ck1qFdpgikj3opvcxDJVFKOFeAQ3CajBeK1QgpK4W/H4tGo5fAk0GhZLnkRGqjhYpxwjrcXptdJDVuf1/rgq9FqA2Xlg0n+5UzPNGOiV84dbaE05aXbMpUsEaa6"
+}
