@@ -1,0 +1,13 @@
+{
+  "version": "0.9.47.358",
+  "file": "test/releases/pls-0.9.47.358.zip",
+  "sha256": "cc27b4fad6f3eb73178ba3cb6aa0186557c481952215ee4e1a71613101d3e81b",
+  "signature": "e3yGD4M5wan1oZw2al+4zLfZKu0641UyFNgn6wivesEOArZBeFf4R887NR/VCVHCE1J88HfigboFLq4npZAKtjKlMHvKFzDwp7Lr1GKsi33JwBrq6WE8qJ3vqIEYoB0rhkLzz+pQSzBr/2bvMUN5eB/77XMc8kSLnvrI2w5UTxS6qQAGgxPVHG2bQLrYhIRHLta9/wlBWoVTQYByRd7eIgw21YioEMY4sWvvUvFDmOc9XMqc4LVAFEs44Qv7x8zFnDYyCilrsjFp1e9/2WPKi67xcoMeme1P0CYDa9PG5KJJjzIG85xfCNvomcWTeudWIXRYfns6r/bxb+g7vq2jkrWjAGFNo9rtjjUSIPXLpb3jQsnKtW/bahSA2Buzy0vBvV7uenuuKsVsOf+mbGzVqiIVj1dTix6iOqYsUaSvPWxHCgbFS+hjQzPsCtD63FnwaU8MMQ+YFFTjjpYDSKKDkFaRrfvn9bOtqBEoJqbXQHGBIsfT5usge4EnSdDlqz39",
+  "size": 10005771,
+  "released": "2026-12-17T14:40:35Z",
+  "notes": [
+    "#608 Sürətli qaimə: «Şablonlardan» üsulu (Q-222, 3-cü mərhələ, 1-ci hissə)",
+    "#610 ASAN: uğurda sağ-yuxarıdakı bildiriş götürüldü"
+  ],
+  "notes_signature": "QpYif7XStyY9njyKoT0ToKAgEVOLDaD4nUBiIwzBsiGfevRrEsaW+/3ncaXB4b1Pv6uAUbZZ373owq+5F5TX2Ts6awd+KPYKrHRw6QJzIyecjoZ7/Y19LSQH2K3QTTR3/nbB8dwqKILsAridn8S8JzOy+6US7uS6Tw0ilyqWNC5rKNzC6GgDcL3QVV1NbpFgFM3M3MXio+zw3XnY6QTRefHhxvGh3XyMRb6gPFKl1riEup/F6BLrR6InsMaFNv2fpq1G7SIictAS9lb0p7/Zhnt+ZIi2+E9kXx73xH5IQI1e62JMHU4dXj1kNKEHCEZHBSzksN7VTRLZtsgLUnR1ZL3h+s7Jbs1PBCGOcfGNQeW6YUv4E7Qs5XonanNfUtEYwuvsAInjiObTVUn+yn07sQJGBCKgIROaOaQt6sAc6nCc1AAbL4qThIdv4kEOXgXrR0woRBCC/LF54khKnMzcXNdHis+P+7I6ok7sCoJqeKQnYnudR3QQ6AtTwUA/2Qk1"
+}
