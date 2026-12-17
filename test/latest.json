@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.360",
-  "file": "test/releases/pls-0.9.47.360.zip",
-  "sha256": "1991b259e2dc99e45eed3a46c990957e51505b32e8d99d460c185e6b983ad5d4",
-  "signature": "OoKWTR5tJWkprv22fKv7FJgiRH8evYWFKaxtbU76E/aEZm2Cyqr/PWrFfN2aivl2lDP0zbE+8jxehXgv9o2RFXQ/uFecE5r0VAaQnrk1XQe/3/I0qdcG8C8jn3gLLtdEDGOopAY3RttQFW7C6qVSkKyGWiKfxg7o6H/TT93GtwwXmp7yYEL9uBewW6DX4Ltf1oepUuCMifAEvEEPh78mSjvHbVrSvtw0YuXI4f4Gc2xPJJ/y0IkZi0POJFRVm0y+PyBDVsW6mvWQuude1tqG7/WgboCKGAD+D+4L6TIRTrLL3mi9nCQQ05Vs5ORcx3YglK+WH9Cxaq8/BbZVyKNp0aZts2AzaiGbUczrvecVhE4davxTEPCpJmlBweS9JHR4l7ZpmMnRxvaSglzwLkcSqtJdRisWgz0ZwC2X6uVF/23lb/tgVnk5OWnuQVLTXnkbjPMOOq7LLeVm5Bqqtgjfr8Zq1JA2tAPHoyuyvEMQlRoAZNmXjlWpukJsTB0XWn5p",
-  "size": 10005717,
-  "released": "2026-12-17T14:57:49Z",
+  "version": "0.9.47.361",
+  "file": "test/releases/pls-0.9.47.361.zip",
+  "sha256": "fc7d3590ce28287ff94cd3a86201e765677ee5d486ff1bc7d93d3e17a68ac0b2",
+  "signature": "Xkin8+pKeSoAqyGSRjmiB0ciTHlfSu/yJhFlCzZNCNi2uv7T1Ymqg8E69tyNAZU8Z+h7tWMJDCTd8PLSU/J4ffKOO7mUBO4wRE4MQOIQJcqgFGiNCAzXAGMufkUKL/q13Zo93raDC+UNjMetKyA2287Cb5NHDgvrkZ7P5fzz0fgylD1LM6BAyVwKANUzur6o1ybzP/dsv4LcJ36OfAtumuIraz5AR2CP0t3KVOA3Qwf7R+RGPZkuMbbcsYbRwsN4X9eN6r4Bahfms1UX4d356iYQrTHHVnlL+rLXGgbfKK+icmPUl24PqG3g/ftzVi9AHAjgeWVFoaqU6+hoId8+DbHirASE69AeSWJntkihpD05npJ2b1GgOzZnpQyUH9OHT/xStRUvkXQs3gbOKVmypBo8TzczNvqGGZ79bPgq8vcR0ikMZckV3qT6AAGiAGog+u5aMN9u5krVbnGvU/4KqTcQMm/YiUw6jvP/Br2zh+3uLlh1X0mUFRouwQEKgeY3",
+  "size": 10004854,
+  "released": "2026-12-17T15:09:19Z",
   "notes": [
-    "#612 Sol panel: ağac xətləri üst-üstə düşmür"
+    "#613 İR modulu yeni bənövşəyidə (#7A52BD): bütün bölmələr modul rəngində"
   ],
-  "notes_signature": "pAOtfn1QXI8JsgvtAWUNBaAMJjxW7y4Jvy2qreJgU7LZzPHgGwaxkxKXr/ncgx/to2Qua6Tq2Uo6FbDejcW4NaM00SkpWHoNQT3aD7WA62rybxTSdXFPPduK7A4WtaqfeuEKRK20JaAEr2zJNTgCAqLY9OUgty4OKPEmWyij1jgdmq4WTemdt+tTyT/CQUiIz0KMZ0I6jHkTy3YZhfsMRH5KEBdJR3Uzchp1Kz5brD3DcPLhiL9PwUtoKT0t5jUR4XPxspNeYwWIKU+iUCgeZMmjekXzp5hGJXOIrejJC84ZonLTL+D1Y3VP2ZFT8WdjqmhhSj19tEzMQG8Ggl6YrJsJai3HT8GnGrQq7sYpMeZwaLZgDIW7nXlcvn/oizVnuruvaripou+DPiO/LdwBeKsy5sFuiYh6tYyZFfwWHNOMUVCzB1hEEqylGvZesDDPOztVoFKbM90ts3JBrF84CEQvnxdG+Zwxs4DBE0g3GZB4cU5EXUAo0Z2DLtyJYuuO"
+  "notes_signature": "KBchu635AQmoygZit8eIk7a1NtZ1NmzvbzC/zYqdfXXLn43Faxp35MofgWKl5kUBTm9cRknHkKTUDJgXCy6VYfkLWOvjgLgEvzXX2g0opSE3I23NLqJlC3DASylAvfFI7gvB1JCnfyxD+UQitKXqWaibPW9wVxxjdfzV/GYfml03f97c+bHJs9o/Bnf/g0KG8eWPjzP8xiS3Vk8MHeVbMiLc0FWzbcS2OJobny6E08vc/la7O0cbZB5J8MIXDULIBiCspF8OmzPHmuhrrqsYNe7YO/6njPwUqZBZ3cHw6+tqbx72IwI3duwj5ms4kMi9wCp7FJ1QbB9iAlQwQqSMbjGWLubIC78yZmUOgjFSeYjggdRFlSi/Km9mz6Jd+9Zl9X8w8G7hE3fe5nKvSojMt+sJJEhMsNI4rX5oeAHMzn+yzFBU0MJRBzRRbeDceZdcma/LqFWtqSi9yPLXbde0jYhSscQ7455mwgLFQ1Wj9tu88NlETopOSJ+nD75CMZXF"
 }
