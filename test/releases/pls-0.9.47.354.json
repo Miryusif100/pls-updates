@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.354",
+  "file": "test/releases/pls-0.9.47.354.zip",
+  "sha256": "35bb8e656e5af22974254e816c5c198d1bb0f06f1730617a03c0aaea469382f9",
+  "signature": "XU7Tm0vmk2xqJd1CCC7GuLcxfLmUXGZG8F/F6vadVCb7a+0uBSoZ2XXVgpB9iFUBpSYcmxu64ONY87NOTYDbRMFEmBfjsEJGuhj4ZUQYvCnwWpuuSFK+Y5sEiDOO3kQ7ekHX9Sdj43XtG3UREwEQteOz5CZiF5+aDCdC4dAEPCX2UBYRWGYs2beS+u3xzwAaBbqzfYc9QiuQw4KoKJmBpby1Y0Tu6y/1zr6XlMyKjp07EeGewNei3IYPQK8VFDfGrqNX6M4UYL8kKDv5aoCcdo5vfONJPCWdxxRIiz+xRghc6mh08EUgGYTzxym7UyJWFcS5Mw61kNggE1w3MixNIu5Hrt4bxnEUPZ2nWOySZNkrSMrsstbdOKd4adlQIVlf4L6NXW7N7an7VZtYI6cYUHIvzFO2AEbjH5NDHTKRjQDwGrxJsSv1gAoCX1D5nAGSiA5ANlT6TKTVwULCp6lfgFnhel5UptWmsGGv61EgxX09o1S7ca3UoJmq2fRXbFcx",
+  "size": 10007119,
+  "released": "2026-12-17T14:20:11Z",
+  "notes": [
+    "#604 Vergi başlığı: «Sıfırla» bir formada (F5)"
+  ],
+  "notes_signature": "Saq89Ehz5iU+9anFxAKBCXXDyNhGYWcIRuHWFRey9fejXSbynqUnVv2HwsS13hQ76j15iuvBGyHsiMKE/g0FuCbgPIWQ1oZn1rGrkI7seLbvyhusSpUz/X/L+u6RPPPDogiZasqEY394nmESkgnl//JD8HPsqpL3SbvEERu/a1HVcNZBqc1Hqt0BYhhnAZcjBjdVezVgHQ3DHYC5uDTHHsUiHgiDaja5/AWGN3q2BSKKYAugb0/qeeGvNQUWLT26vFkklai3gexPVmlHbWnX3caHKjkZ97Z+BmhYMdeCNcPA3lgozC8OgJ6mV85v8TzK18cgWppSuNu7DKz+vThopwzumsZLOZ32kgNM1AVGNubKy4tSA8mxSfdY+OIyOqwMd81lrPcQgUP+oK0vCsDtrJKKLR2qazQsouIjD8IevgiF5DazOm+PLEqN1YwFEKLMIiJm4KbTcwu+rP2lUXGzf6yqhBecdZp8e3HGfN5HNTRJTUkvaUk4yqMMg+KohCUG"
+}
