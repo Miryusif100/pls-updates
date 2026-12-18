@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.378",
+  "file": "test/releases/pls-0.9.47.378.zip",
+  "sha256": "218bba3cbdeec682d7a26f7af43d6b3006cee984f76ea9fdd434814c5d6a345e",
+  "signature": "S7ck+LgpbWB6f7QvWxYPUTwtlOO/Br/dMqjve9sKRqrSj7FPjIJn5e3bGrC1dZ7dqKgl6q9+phF6H4+dlxoto2yo5AsNEZoQi4E8UXZZ2iYOtL8Th1igfDEcIuo74k9m3g+eKxAQjZiaU//tAhhks8xfR5snGdO9aYCd5FpHw51kHa6YAbbRsMEze5Rw5GQoHOjrGIeCG8yWoUQ2zi8Bio6BHLZBWNevDODUSDepiq42fxkcekZQk3tmuipZbQ5uH2mgUYrKDDMTPsKUBE4Fx5FCZbK/OoKRY4BBj94M1GisLvKtQG2ET/Nx8IOgi2yxxKfisIZF4tqGIRROAtmnN0ufllUiT5z0hJ/myuczbJwKhnTgYho2MXZ6uuxE3sf0x4UkkVlwCOzV/D8+mx/8PPYMQzNfSbJSHUZ2vbotQcBj66IJdSlW65nLX/yS+63/eb4R7bQXSkXDLaBmEa5UzzxHC26PNY3LYuUYpzCxyGVcVj9DcvP8ByPny2UX3Kob",
+  "size": 10027653,
+  "released": "2026-12-18T13:55:28Z",
+  "notes": [
+    "#630 Yeni il: qar dənələri fərqli ölçüdə, yığın səliqəli və bütöv, PLS ikonunda qar yox"
+  ],
+  "notes_signature": "Aty3P6jUajhuPLlZf7VxcLNGTqIhOdy/CQaVD0SVen53O/o6mUdqLCpLxiVvV3oBELxR9zST9UgH0rOeyPZ2qM54AjW4OawY8SKXf3TO1nIb94V4H57a5VHoMmZGifJsNDQ0TgzN//U8ZhyABbfd4ZTZOJ/aN8oqb9NQf3YrWHT7DzM/UfPZwcPTyWH3SoxPlfYVH/qcT8HHFPyClR1dtYtyF5l6VHJ5ztYNUeUzNYn/LlcXPT7/O88ADZhgXubc5cxb3D3MaLCSHZXO7obUgiTbUbIHAsvHGZLxNaFOyzp44f7BuUDEZNOjXhZwNhPCifSlXxn4ZxCm8MGB/3SO77HKT1y1z9C6EyuUMprZThR8LiM70i2FeONfiJi8gm7qK0xBjgZc0tN8cOAFPd/yvFJyerJMKCLmBPPMEU4VnWtvUGkf8gW4W7H2kneKLXfeuV/33zMSAMOWtkE4WUjOReWAylTfeePU9FbGLn+m+bxy1Mduj1dRXpa1Oc2p3OvK"
+}
