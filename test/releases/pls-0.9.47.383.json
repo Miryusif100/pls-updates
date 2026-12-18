@@ -1,0 +1,13 @@
+{
+  "version": "0.9.47.383",
+  "file": "test/releases/pls-0.9.47.383.zip",
+  "sha256": "c2fbcd54c5f41953c94e4533cef6eee294fd9b9f8d83394411c992bcd0732a20",
+  "signature": "zCPI+Uv2Evb1UnVUhkbYDjfKa4lOaLHD9qCwThzoU9839oinaF6Dz1GsBPiHqipDop/jUcmipx5kY65OyeaAjDHq3A7k30GSFwLFRPUYRM3fxMuw61+6GHarDL42QYpuM+6oOJ8RABfJ40SGBeLOLlXQDtmFbPz9GexHM64nJl9yrpfu+/j8G5GziYJz3T1X1etZWK2GlM2D0WPAZDCeyiMgVjEZUcFxmSe1LccCvtzNpQXG7lRUD8jZpM2SbSKjwNkKCW0cDnUqQvrZvR4o4gKsrwSMPxBq9GUUuM/r+wBq7EppDrzf53WfZY0sWIwBZko8Gn0SbSdKEkj909nqmR6IpEZzFURkPMQkr5UkIpQ59+fvNTd6Ep2+nUlGVpqTln1l4L0Ew9l6EiEjUAKnKqXNBOWuieMKZIy4g0h8PcZPomryAaJ+z7lmzaIrL5aWO0Z6MKuQezGr6nb3oWoiNwrnkmp7ryDA0TfbmCos94y5cY2zV0dOPu6WD42//cwa",
+  "size": 10076475,
+  "released": "2026-12-18T14:42:57Z",
+  "notes": [
+    "#635 Bildirişlər PR1: xəta mətni qaydası (Q-223), lüğət, Q-165 «Daxil ol»",
+    "#636 Sol panel: modulların qutusunun kənarları dairəvi"
+  ],
+  "notes_signature": "JGhpNF/7f5CYJqCbOhGqHgOWfbXSRBVm4n66glWePwFLoz944b8V5jXHGrV1/GmLdFUOkFX6mN5btiozEfQUGLzsFoJPFRIPb/4kHePqZYjD/c5VfWo7ULf09Cpb2sp8tNgNaZ631m8334SA6pk/2Ax0g6cssXbRzWWW0PhSs5pPufI3KbXzuCxMVxXXRAGXmokP7b/vbGSbWFOGGTWHXRJM3DjujIXTWA0xn6L/gDKjqiW4JYq5TxybGyUlMI5hqAi0jMq9DnzyidJNQLGRK4MvYhOBE/PcEmcbpraVwpOV7dUT751Sc67U3MQveQEcdfCG/ol6KaVXuSmoaLsxmjE19yavgpstHaW4ANLmm46275sWCdSDnn+IRSLIaE2d4W0iRO6+qiuAH5eR1Re/wJYJTvomz4aNuIVcZ9B+Q5AuVGo3tWdiVVZ29GUERwrCg2EZxPhzXVDzziDvlgDCN9VincWiiDyi9TPYeHOHLRMfiUQyeU+BaYajwgSfOnie"
+}
