@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.381",
+  "file": "test/releases/pls-0.9.47.381.zip",
+  "sha256": "3dea7fc3392a4f7acfbbb69e3c999b5d5b62d31cf461246c9896a3e564cfff7c",
+  "signature": "ECojCK2rm2JsKsP67qqkRtyFlgk0aNrIz1CjfM8VQf29WadUYfrAffsQQy8Mwb3BgAYodT/+dHj4O3qNFJa4fdS822zI2roIxBn75XTs3jOXZ136NXnB8xgyPRaDBX2hbR53fJm842VOZuAk+qynfdzUlTu2o4KwUC0lVNmiKQD9bowJ+dkCZ5+aAMYK9oeR13aqkvxg2j6nWAkToYqFdtwyGfibFs4XE5X2CMMM/0CtKPPnmTk2teWCjazlDuaYz9U7dvKW7E5LBkoQrS/QsHJlS04VlbXoEFJa+MRK/hdQWYuGN9lmusnqsv03n9FyBTf90B/ib1mcdisDApdsvuvXJVPPwaJruWK3Fpgcg/0OoNf0BA43NMytdzH7bClSFiwur/yW9YRkSyJbGiQuHdKRQkduK5vBvJYCh5ZcjPTKrSbSu+wRtHwcjnqTUaeXSAFHYpJDPsfQCi5k8e1tQa0rug/gAM9xa+YA+MMd/ZjaJ8cxL/Df40hG0fTH5zQS",
+  "size": 10073501,
+  "released": "2026-12-18T14:29:04Z",
+  "notes": [
+    "#633 Sol panel: Tənzimləmələr və Administrator birbaşa açılır, Statistika Gömrüyün altında"
+  ],
+  "notes_signature": "pdBcGtZ3H7w/HK0OwFaEvbCj8fhRclPrbbdGobOAua1BP2ZpnKkUZQc3EZldoVVDM+u+hmMjKceVWG3GMJvAFgYhN9DcYs49Z7hwaBtc31blZIuv+l6g19YvS1EsYcqJOLi1GEIRoL/w/apcnLhn3Dsv5fP/jZfNj6Hs+f8V7/K0J0C/mNJ5YfAWYx0mr4BB0Lmz1bQcG5fgFf/YzYdQ5PRlZoHM8RGsUNkL5/Dm+I37rxy+2OdvesCqzjixWi0G5Er+6MjyP+RVFevfbc6CJI9OMamBct4w2PE5L7EYTgOKBsF1WInuDD9RdCX+h2rKmaMNHs6cICGQ82eiLMWn1XRjrS0lhHTjdDi5+ZBMoaqLrcgVtxvIAD0OKpo3CVgcqZZ/PtLTIlkbeAK1ei2QsAYhp8MokLOMzKQro9gRgIQTU7fEp6qflUBjum5kK2lCuID90L8fpMnew5fmWWU/YKtNg2gjzycKaDb4IK+HIxKOvHnPVF7PbYhPFjkjrVLS"
+}
