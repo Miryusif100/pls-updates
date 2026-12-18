@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.372",
+  "file": "test/releases/pls-0.9.47.372.zip",
+  "sha256": "bbb0762a47b1bc455dd1299fea344ec50bf600853480d07395cfd3273f2e0654",
+  "signature": "CEbrqGrNS0CyQsXLgtL1gG6dZVHapIGFL26+5XUzebBRqw6KZUFoV0BdgMkLZoW+orGbc1mbDS+Sqlqcyq7ZY3dsfByHNg1UnQEsDE0p6SHrEuvXw46wUz11pZEjKwQ6yc7AURWB1r1iEgaMF1HFIheoY7H+aPCMPLpaT4bzWSk5OzE48H3wwNe+XAQAlRrn5wLlyeRlRzA4HRmVB+9XeduqrhXFIA+rLTOE4w/FaHwnyTjjEkJcHnMs7IRva5zITXOwoYmk9nbyIKKzshy868gj2b7Jyw9nhKL/oRe798NHAoXve7aNhPkgrf6YvkBbM8qHDcTOJzNejCjWmFFfzMqY7keXE/HTcKOWySMe4fzZ+VfFSaJzYaIYB6l2PasLVdNqlQfZ4ArczuVlCiiZCW+BsFp+bsrLHrOaOvUSnQQAwyAWVCyku3HFwEpsBX3Sy/aKIljqe0lH0mf6C8AUhotIHtZHHTEt47Ae1lf1CF2fnSQPw69dn2h7RmtklUJd",
+  "size": 10013284,
+  "released": "2026-12-18T11:39:12Z",
+  "notes": [
+    "#624 Başlığın müəssisə seçicisi açıq modula uyğun — yeni dizayn"
+  ],
+  "notes_signature": "x2bAIfTSK9hFq0ZRl/sgYRxIF09naA2NNhjcajO1LRhAR9gxdh7d2TBxZOqEktPoWeNeQHSwhnPSEYK5O9KK5iJ02axkppNUnSR++ySZ0N1WKmWhdCjrFC0BmKAvmMmhGww6KCWMHfKbRPDj1mElC1H6oyMNlE7i91TfNC0Vt7oT6VsKIbUJPzYSbB66UVWQEVo1NPLtXyLRVeCrUZxs0SDCVIA5GgLkZ8mBdHYRVjHLboDXH60UCjQCOPaWmfeHBmijZFZIr+maZtOh/AE1MWmUxDkknwfOa4s0RvJ3t93+duPcSMw4rmE0qzDaAHBWJSyoJMGcFpc6QA/D/sFTvyTjv5ipZczAI5N5RiQw6rnK9gS2hqAuoTteFXM/vZFZnZn9AwRSyZ+ZK0ndmw/XsMSX+1QQHO8l+Wphp6ez+CZDj95cpYUJ2ifX6nbuCtXKSAqNW/RRcsG4KnZp7Ag9F3VJOcnpZYfIW1enOrVvERGrWGXmpxuMa95aGHEF/zsq"
+}
