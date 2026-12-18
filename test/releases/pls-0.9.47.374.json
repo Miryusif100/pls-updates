@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.374",
+  "file": "test/releases/pls-0.9.47.374.zip",
+  "sha256": "1e6419a6ac45eea52420a5fbd70135b2c1351d2c7d01b7888557d1b1eb421922",
+  "signature": "onhjuiXQJswaW//DwwGsAXtEIGKthg2oPQOE89IDj17I/qYxhfg6N3BXvcDqMeeGlHKw5E5GHvJP4n7flfuPPrTAxcmXUfgUyL96pl6vt6qHx0vkj25lZmf63urko78CiCm52JCa/eT8MAyhz5Hwi1rM5Mau0jDxwJAkxSc/wZTJF4vIqAFVIx+b6B1WSU3g4ILtWSNBYEs/HZYAVhOTvc+Z9ledCGVBK1uBmgfK3kHVTVxhNlrfXnN3KDD+mmVVtr1V3J3UO2B0fLviB7tVV0q2dwGBAXRZqf05UaG6Vb9HnL8MXDzjrD/p7TEfIbN/bgFJPAirwR20T3nR5dU6FF1MqCeAaUHXVb1iEGaY/Fpq2e/IVgBrolkPBvnl8nw17Qz0RqaXD7OkVdROdBgpi/RkfvvYej9cTzfS6tELLM8eDt9BriP38XNZR6+pBJokoZBs8JP+eHVwOAo9rL3EuXdcTL9w1eLtCQpStvmG41TJbZf/N0IVQQvC8tW+SeeP",
+  "size": 10026935,
+  "released": "2026-12-18T13:21:44Z",
+  "notes": [
+    "#626 Yeni il bəzəkləri: girlənd, yolka, qar, profil və Administrator açarı"
+  ],
+  "notes_signature": "qmBAKJPtGTwXomnKFFd2ITwH5Oj7nt8xZvZHwCQtT8jssM6NT/ruPOWHF//1bej+Ri6MoSSoku8Rb/pnBTqLWaTWpJHFnGIQyeQjt+5AxSix3mV+Vov6YQCNnt1h1Xypbp0qZXdkhNw5Q/gb8D5mTc7OY+n+JwACrXK0pb/uRUr+cjJDgvjJY4WqoLmW0D40bHPwI/ppWuRSfCcvP/Nxu5K4wvYXsNC5P+i0iLKOHJqzdsWax9/bitPRmaxxYxvxeVLMHzBLcLU0Sn9NNcR3xojYdOMHm79Di3r4GjOmBBMlci8EK1VjOy+RJgh2wHmSMI36MgomsMXmaITbFQcn87Ls424XHyYnMWXeDnYzsA9sdXd67gY6tPiKXvEn3x3G+oNeRYXFA4T95ExUa9sMpn7e03pwbPnniNOsi5rOenChba3SOke5R7zppyNIAcs4F4h6PeK+qwXJ8dH1lrWGuA/xfj1sy8VLpYasMAzCkQdsaiONJnslOUxRlFz9hCSg"
+}
