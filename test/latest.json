@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.372",
-  "file": "test/releases/pls-0.9.47.372.zip",
-  "sha256": "bbb0762a47b1bc455dd1299fea344ec50bf600853480d07395cfd3273f2e0654",
-  "signature": "CEbrqGrNS0CyQsXLgtL1gG6dZVHapIGFL26+5XUzebBRqw6KZUFoV0BdgMkLZoW+orGbc1mbDS+Sqlqcyq7ZY3dsfByHNg1UnQEsDE0p6SHrEuvXw46wUz11pZEjKwQ6yc7AURWB1r1iEgaMF1HFIheoY7H+aPCMPLpaT4bzWSk5OzE48H3wwNe+XAQAlRrn5wLlyeRlRzA4HRmVB+9XeduqrhXFIA+rLTOE4w/FaHwnyTjjEkJcHnMs7IRva5zITXOwoYmk9nbyIKKzshy868gj2b7Jyw9nhKL/oRe798NHAoXve7aNhPkgrf6YvkBbM8qHDcTOJzNejCjWmFFfzMqY7keXE/HTcKOWySMe4fzZ+VfFSaJzYaIYB6l2PasLVdNqlQfZ4ArczuVlCiiZCW+BsFp+bsrLHrOaOvUSnQQAwyAWVCyku3HFwEpsBX3Sy/aKIljqe0lH0mf6C8AUhotIHtZHHTEt47Ae1lf1CF2fnSQPw69dn2h7RmtklUJd",
+  "version": "0.9.47.373",
+  "file": "test/releases/pls-0.9.47.373.zip",
+  "sha256": "eecea3316a8f14302916ec77c04107280a735a76b05ec0497d47488830d75cd5",
+  "signature": "CMHWJd1YJYCNa4pAGkm8eZOXQoIVt3m0yhUOYT1UCi2Izc/OeYzkbXMuq+acvJE0X/3Q+dZWY72xqvUr1IOYKBkFhAE22G4wUCm2WuwjKGKUwOEWQhfpuZTB68Qp8FT1wInbc8s0+Sb+b9MPtY9+GnX1DWhmPWSIaZ/1kDJOW99mA/Qoe16DzHFXOwgB5QfU6gjKP1yU1Q8YZJ8iAXcHdYka7qbf3N4tvKZ62fRxdgpqO2slGjIHL77SbBvo1m1Bt6mofQYrprFd+VyV76gAT+x82NpYmGwTzsI8405d+sVluQLLK+lTfHjaFMHAYxZN3zMJCx3s3Tn8bTLFihBZnOIER2/YqPobEqMQVO/g+NHdsyP+nc2Cas20dgjCGR35T1aj45F3CCJ1OqbyHVvnrFyzKMP4Aj+T+w1YTbbkH1MrhuKtYZeaPqCn5RPn12vuZQQDySvpddOkgl20doufdwgqXS0yaKjk4rZ5+OJTStBCnN0jgoe2dWSWGabBmtrf",
   "size": 10013284,
-  "released": "2026-12-18T11:39:12Z",
+  "released": "2026-12-18T12:55:35Z",
   "notes": [
-    "#624 Başlığın müəssisə seçicisi açıq modula uyğun — yeni dizayn"
+    "#625 Buraxılış: «Hamıya birdən» düyməsi (mərhələsiz stabil)"
   ],
-  "notes_signature": "x2bAIfTSK9hFq0ZRl/sgYRxIF09naA2NNhjcajO1LRhAR9gxdh7d2TBxZOqEktPoWeNeQHSwhnPSEYK5O9KK5iJ02axkppNUnSR++ySZ0N1WKmWhdCjrFC0BmKAvmMmhGww6KCWMHfKbRPDj1mElC1H6oyMNlE7i91TfNC0Vt7oT6VsKIbUJPzYSbB66UVWQEVo1NPLtXyLRVeCrUZxs0SDCVIA5GgLkZ8mBdHYRVjHLboDXH60UCjQCOPaWmfeHBmijZFZIr+maZtOh/AE1MWmUxDkknwfOa4s0RvJ3t93+duPcSMw4rmE0qzDaAHBWJSyoJMGcFpc6QA/D/sFTvyTjv5ipZczAI5N5RiQw6rnK9gS2hqAuoTteFXM/vZFZnZn9AwRSyZ+ZK0ndmw/XsMSX+1QQHO8l+Wphp6ez+CZDj95cpYUJ2ifX6nbuCtXKSAqNW/RRcsG4KnZp7Ag9F3VJOcnpZYfIW1enOrVvERGrWGXmpxuMa95aGHEF/zsq"
+  "notes_signature": "WMB+VxttZHC4jF30ZpWl7jjKR8Sjgc0L9EnrtNfef4PU9SgiojsTeyct6asLg+t6nGVfoqBlF9G94tBFmqGXpyg92DegjIDlCCabVVc8jNgycyZnyWiMVeOJE8I7lqTUC5/inUnyIIshnQ8livy3Z75vTB7u0pUDu8/LqpcJV1fsZ3IeBy2C8RYg6LX29cGKsAFPqzhv46wnt1Q64B51qzQzFRpOj4+j30HudAcI3Y98eluQuMA5WJfSeI1esYUrH5x8XLLiiT4uXLLwD3CZFxQLVmmVaFSmsgZCe/hB1vlg0xuQVXFNPHh1w9cLIdADg+AqbhwRtwosd/ejHW+ECExdX0DKOTQxvYUmd1SMSGmbCY5n7ZJa7uTB2ukhK0ptCWxEyB/lkNNn4QChQ2P+B8hhepe2rRYEv9aK5i4lNvHAwj4Nr9QDSJQFgBwvA5JkRmUIgjqlqFZUy9JCXJBFWLegubndMK9K8CAGv7+NdQYNIywJITtSXF2Og7LvVNZ8"
 }
