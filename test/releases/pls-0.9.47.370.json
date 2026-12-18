@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.370",
+  "file": "test/releases/pls-0.9.47.370.zip",
+  "sha256": "837b70f5a83fd19d3b473774a23850c572ef5716efd53030adeca16c102d2129",
+  "signature": "qoQNek0y8vG0kID2O17RqCJy3V2142ytuLUl1upJQlQ7d06xqjTVxKUwBTy2z/zgrSPYzpTQyS1IOHgQ2ErID6MRDHCleceTJQSg8Ig/ryMyjy5fa9jNU/6l1ZviC8HIh8oy3DZ7IDwK/LBX/EuW6otscVzwhsDRou782llRcmDFYME3tw6xiNiOMHXkx3FGLHyJmfj4dsHZ7tekLUH4psT6pjj6wm5oAZt0NnCzUwOWD0GnWkzWTBGy4s2RZ7PjFV94PobhEE+wDpSGM/rd9825zNjosdxKL/tKoIfYJ7LHh9T+LV2eEQbMXOq6RNjg/XAdTBepq4dI/i7Ejl813CUIxslefepFVos3fCQQoy2vjW0DgonQBpm33XPP5+t7qENNe3w/TTpiWv03T7pXgYelzciBaPHaT1iP0gLihFVU1sF+kuOhhRxP4hQIcwz2Qq2qUQxLVDUfKaLAM1FwKImcZJ5XR+du7yE4M13vWvHcreRdeWF/vMs2/E23bFlp",
+  "size": 10013771,
+  "released": "2026-12-18T06:12:48Z",
+  "notes": [
+    "#622 İstifadəçi xatırlatmaları silindi: zəng tabı, «Sonra xatırlat», lisenziya xatırlatması"
+  ],
+  "notes_signature": "do9699NVv9Y8XAwSZ9N5NoGPhUCt39XIooIMT9A91pEK4VK/R2xRiOkP1eAbkWPtQGapmDU05lzz+jMSnxcwxOlmtI+xdLGjOfedacPcxqKoZY7bnCKwAHm5rEA8c8ZDQaI/tA1cOAHrRlS5IJr2SfpBHW3dHTMDqviHnxZHgV5l6Mp7WejuZUgEb5vtIeDSYdtf47uyGTiZ3tSbMIL8ydB34Hz3wSQnrgaA7UL9+DTQeo7Fj55XcNdU/QNCwYFFXqdpY/l56hrn0uaIXyOSQX1XdT9mAXMQ2QaxYCiU58U3i5aIka82pKEnMFmFhyeKDjtP8fIM+C690G+dRMGnsyD3srBNi1eI3IIzOizLeyZYPtjzMYbs4s6WIe9crDisjmPiX+//OvuxK0ewWt/EAPs0SHmD+N6y06vGS0MzEm0Xtp9J4lEiJWwo3jeYKOg0kOMLkl+Tl8A8FxLKfm1AKfh7jXL6hZFviAAk2KN26P+4LqSJu+geynN0AWTV2o7A"
+}
