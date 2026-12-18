@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.365",
-  "file": "test/releases/pls-0.9.47.365.zip",
-  "sha256": "847fe5726c449ec2ac06a1996f8d954faf5df8b38502bf1b3b6d055affd6fad4",
-  "signature": "0Y8dUVBvQhgcvOM5T+zUpr/IhzLPEnGI1oxm4Dw0V3EeLYPtGKkgjSEPfD8wtNdvKVENipDuiIzbLKURUDq+S6kqoCTUVZ+J+Uq5EBsN4/XWQHkTQK/EFdNOO9MhWP/MJFXQD5Vnow0jatgHC2FcCpIULLeAzPBekmrhbuJ3o1ao3/6pkLF+aP66yHbMBfx+eJ1WgVFpA9JPaM37rMvepStd63/dbg1PPhmwBGJNJKc2qKSMDJVgvIO8oXt9SzKTnnBmjoVIyU4JLYfidFTnNJDlZbiANKgNS4ldqH97gFkw8gsGamm40jPjGM84CyOVQLHzRS1G+wNBT4149Eb15a6YyyqjWwJkkqWlx3wddjEoZhWJT4VT8NuZyR/ShydGbDbKjGRGSJQPNaK6iFdMfMy4mxc5kAqe9hv6bn36wPn6ItfF6j7Vk8tLPWMCaRnG+LtEIu+4/yXWfsEpzmugpOK8HHJqwzi+8VoFqbKmDnIKMkdOfYvasfAwXv/ZAPyk",
-  "size": 10005266,
-  "released": "2026-12-17T20:27:46Z",
+  "version": "0.9.47.366",
+  "file": "test/releases/pls-0.9.47.366.zip",
+  "sha256": "95dc4db5251b800667e0cb1adc845391def03e2af6ab289a26776d1888d0b874",
+  "signature": "ojrUX3SAMh84s7nb8xAXvXy/tr+k3dRabJ01M6azu6ivn7ZHWf2A2e4iGhWhCbe8mPwfzBo575jaKVBgn/LKdpclwAfohE1ZGqwzDL8hGskuyXslzDc3gA4Dx3h8skyWB72WS66zDKjNZizy2cbpebhhBT/Iw/5lr38Jfu6IReEIseYicot0IYAWAKptW48p0/SmU4djqVQWaH6kAPBKTYmAHbztYplfG1mPByG8/UBYRvbkQv/2r1Ngk6jT4kPlvsaBD50qC7tbMUQGckKd/9u02ZdHXkvaI19TpbQxM8b4+/iHG6BCuhOmoLYlH1NaLYIHc4VJnSz6f332DULI3DyQUSuxXezFQg4D3qZTC+QiIsDnroDtDCLBMw41qlJ1S+kxCngCfXdiSR5D0/9BnvAidrzujJO2GgiGCZIaXbYCV8e7mkL+ttyKYvKLbk658RtBZXHgmsCuFJmktnRdl11ehW7YfRCKNDCG8qoTkAwZJPWeFc/IP8BAvhYeOYwq",
+  "size": 10006653,
+  "released": "2026-12-18T05:13:39Z",
   "notes": [
-    "#617 Sol panel: seçilmiş modul dairəvi (açıq və yığcam panel)"
+    "#618 Ctrl K axtarış: yeni görünüş (maket v5), müəssisəyə keçid yox, uyğunsuzluqlar və təkliflər"
   ],
-  "notes_signature": "RVte17Mj7No1aRg84k71IdsMzltu5c8Ulp7OHsKI1s8iGdvtE3d8USAlP9RMMEm5/XvrKmH7oacalIob4d2Vhpr9cMn2zU5ozeSHBcYlfn1c20yoTraGX17G7Y+pFdWiV/tIv4HeJF6ZtS7PNIOyWBZPoBT6ysTFG2AEbztMcZxCKPshFmy8+hJSERutcY7h7vWoeT2t39s6lsFE4PH/G7kim4I45nPdX7VeYE2TEpS/5MiWN5pnaZVJOl4WLlSRQGVN1I6SNI9X7cYkvh7JTS9WwVnQAtf+ustCT0SOijzWj5aXlR5INTPwKhIPRl9OsBQRbg3puJQo/BOwPpNuQE4AX8ZOdFliupOMSWUZs/l68/bgQYSzem0uGrsV25g8fbZwjcM1vjiTyQPHMnbcbTxYtVefAAziiiIcO/FrCna5UeE/QIPBF0SeTnCrgsxJ3EdDpHVWeDXVYyGk/ubyU0faZYwUM7HznOoE9YtM+fVL6w0uwOEyFrssRUxe4XqK"
+  "notes_signature": "vK2XlV3M6KqOH67QCZld1paUo5am5Gt8qF4Cxdkj4+LDssKuFVvlFMrLtAsm59HQ2/KyrD999GS9d3Wf2dq2/8D6FNey2+nvTpngnFehKyuGiLC59XQAuq2Qug5/Gb3fzo/39jWdJsKM5HQ3RvZdL5c0F+eA/jrbhM1bPlrv2OCo+ee6zJets9e9nKqO7xQ5phkXnxAUKb8ZTUUbYBCzmLdlsuwmSVBb3hITCmVd8TcEDNF/mAJGa1IoXbN1w6a7w3DNPUoJBlp2ZGEjt9SmatKmHLAGlDhhAsSdCXxaFq5A+BqrRqcQw7GO5rZWd13hfcd24SozKbgh9c640r+Tirhs2Nk7GagfWplyTttF3M1v5qkSl0Km8One3fb6IWZN+JKcE/35gn1zPzJt86igLFsnBNJW+YGjteEWphV+j/Th+7FqBK35p4680Cj/ooEzbCoreiWg0hiwWUhdy2o+0+p4QEqgTnvdh4g5CjSDJcAoIkJetB0NWth0zAZNAQ36"
 }
