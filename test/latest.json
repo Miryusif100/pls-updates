@@ -1,14 +1,14 @@
 {
-  "version": "0.9.47.384",
-  "file": "test/releases/pls-0.9.47.384.zip",
-  "sha256": "52889b4ab52eed92f72abd5fad0b915905977eebf76fd894397c4509cfb5b418",
-  "signature": "qLy9pC7CnfI5fxZdaR0rRtAfzlOWUxAstFrWMo+WaLQ8Z0XR8J/+wUGKwrr1HgA9JiK/1FORlvFr6sLgah7oWufHNvA0aN+5U3XkuRi0BmxJVVtUl3On4v+F+JDW3np2fLrV1EJUrN4v6bLstmh1+j4n8EEKGx7uQ3rFJiai23eJi4EHEC2eG9Ce9xGfw9YGYdStFnKrmUTzLZPn9XWOO3geENrGasrWwHqQT3Df+RuDdLNaP635XCMGkmf+Fx8qFlOYXkWB8MtzpdO9aTGihObyDl3xWAW23eEhErX00jSJh5B1fmI4v2vXv/GL+5xIWZm+WW+OG3L6lTdoM0mbBJKmT1HTEkO+Vuo3edcaR8y0wSiBX8A39KzJMzvVhBlsZl5dNFfHKvuCGLFBxNpG46s4Xv/+WEpQtGNiPaSbhGjlhfsWfJ5js6r6c7K1BqymBgeWLrGY2UlX55wmSXVAG+8mYLrMDG1rHsiRKJHR+2Vb8qjamreMAVcHu+m/2HKz",
-  "size": 10078297,
-  "released": "2026-12-19T18:43:56Z",
+  "version": "0.9.47.385",
+  "file": "test/releases/pls-0.9.47.385.zip",
+  "sha256": "9c5906269c7dbe37be6f3610fe2158a29f5ca1467c25db01888a40f9a48dc9fb",
+  "signature": "boa912Ssxq/u1+keNDsAnTRRIZXEYPijmJ3pLxyrW95uf39oVo3fdW6c5jim/zo+XzQ7A5GxqOSYVQok09A5+/XsyqcAhYsjGzSVq1UbOILNOtf/t5WEzAW0IXcC56xe8NZ6ge0E5Wkz553zltV2O+6cgJQ5CixO2sUFCu86PY76tPEGWOe4bbFsu2OcLoAxVFuTsPYizsfD3CTm0qR+zs5tTw0KmFGBSFOU9ovj7gTFCmxuwOAWV/2fbFEMjLpzuoTbYuJYJJAFOAOXJJACQUFyG0Vwn7uaoVCOBTz6/Ta0OxrIpVNVcL1pRQ0qFfAnYmVQyFouKiDNAp+vSTxLmDZADBdj+nfyMy0WTBihrzkpg/6bmvxS0VDBRJNMhWGwSGQ0WBdar2Y6ToLfr/e8lf8cuXeRdVYmhoLgaE4f3tzq/MmmqoiE8Dr3cDClYrac15lgMW+xZMMJmSUi+3PwCvJZRTT7mZr2xArVeykNoLpXoQMvLo4CVguEGwUaHTO7",
+  "size": 10090291,
+  "released": "2026-12-19T18:58:26Z",
   "notes": [
-    "#637 Yeni il: qar bütün ekranda, yığın yalnız yuxarıda",
-    "#638 Bildirişlər PR2: ≤3 üst-üstə, «×N», müddətlər, Esc, «Daxil ol» özü bağlanır",
-    "#639 Gömrük modulu: yeni rəng — Gömrük mavisi #2F6FEB"
+    "#641 X paylaşımları 19.12: Motion AI Kit, transitions-dev, UI cilalama skilləri, dinggao MCP",
+    "#640 ASAN İmza giriş pəncərəsi yeni üslubda (maket v12, PR 1/2)",
+    "#642 Bildirişlər (K2) PR3: toplu yekun, internet yoxdur, portal cavab vermir, «Geri qaytar»"
   ],
-  "notes_signature": "ZOf/u05EgE2g4GCasanutvV1mV6VwlqVxfE/52tP+c3uiFrqNSv08QVGBuk6TOsf9PWfdU4c8zZ6iIl9dN8Lg0Q+TpzS3Ym40sRay2B4L60dZULe0gvcqshj4zjIn19TJCP6MfYPQ+6zKxQB5SIBjwqeSpTHTxvKlx51NBOeef17AgKUrqiUV9esenyWJl3acn+97ofIdrL+QtL222T1I5BYE13AjVgvUP1cZkbpjIKOJ5OgTZQbs/Kk/FpUK6Yoczpu3Pqnh0rwAS2xxGpTGmyqTAxuY0LzswgieVOYHxbCWRzIdq4cLx/6pbNETpDV9MYsgbS8X+GwnXqSUvgaCczJYa4WPHZBS6wd5QgMIdtVCkFv93xkm6ajvx13pjbAvoU+i0M0flKDh4dU0hk5wuHMMx+KSWE9LFiZonuKpKrPLKy3q9XoFjVeBG23pRnrK95qP0jsIrkv0myOgFQURl4Ca/9Zj1tzY+jhBu6gon/jV774QEuvmQI3FX3beSXh"
+  "notes_signature": "vPVhlrv37joh8LPwI9j2g38alWA551bx9qbzYdexxhq5Sss/UJrc7bTTYzSCyarSx9r5FffwyhiGgDZqDqvcm7AhG2GrZAo77PxZdVyNyNh122wnYCbf/4o64FhBd7XsQSIUlZmXGFF+nJxMwFTnCT7FTO2ewFbXCr0QAmnidhRkGMs2b90j5o4gcxjcrNUegm6nD3CxxD5MYLPTeVzPsusHKQjEwK66TIxaHd/4mix0QnIHwBCIDyECTy0nwYC1PenJ6pmo0FaufC2lU6SoqXb1f0k7YfkNtyuiMs+cqfMuOIgJaXZqyibPDu+/zdfcRiI9jKinm2eAdWwkPt9DxWh1x2NV+Yi7PEiXUSCifGwgkwRVaCz6rKIJkb345WZThu4pLyqi6OtTnCygHJXLfme+Lkf52YLFkS0lmAVSoazgrfybzjJ4BPPX59VHcyWCGWO482XfqBTU1IPb2tzm+6Z1HJp3SK/61pLQXfFS5c/2oZuNcWqv5k2UtZGd1dQE"
 }

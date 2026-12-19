@@ -1,0 +1,14 @@
+{
+  "version": "0.9.47.385",
+  "file": "test/releases/pls-0.9.47.385.zip",
+  "sha256": "9c5906269c7dbe37be6f3610fe2158a29f5ca1467c25db01888a40f9a48dc9fb",
+  "signature": "boa912Ssxq/u1+keNDsAnTRRIZXEYPijmJ3pLxyrW95uf39oVo3fdW6c5jim/zo+XzQ7A5GxqOSYVQok09A5+/XsyqcAhYsjGzSVq1UbOILNOtf/t5WEzAW0IXcC56xe8NZ6ge0E5Wkz553zltV2O+6cgJQ5CixO2sUFCu86PY76tPEGWOe4bbFsu2OcLoAxVFuTsPYizsfD3CTm0qR+zs5tTw0KmFGBSFOU9ovj7gTFCmxuwOAWV/2fbFEMjLpzuoTbYuJYJJAFOAOXJJACQUFyG0Vwn7uaoVCOBTz6/Ta0OxrIpVNVcL1pRQ0qFfAnYmVQyFouKiDNAp+vSTxLmDZADBdj+nfyMy0WTBihrzkpg/6bmvxS0VDBRJNMhWGwSGQ0WBdar2Y6ToLfr/e8lf8cuXeRdVYmhoLgaE4f3tzq/MmmqoiE8Dr3cDClYrac15lgMW+xZMMJmSUi+3PwCvJZRTT7mZr2xArVeykNoLpXoQMvLo4CVguEGwUaHTO7",
+  "size": 10090291,
+  "released": "2026-12-19T18:58:26Z",
+  "notes": [
+    "#641 X paylaşımları 19.12: Motion AI Kit, transitions-dev, UI cilalama skilləri, dinggao MCP",
+    "#640 ASAN İmza giriş pəncərəsi yeni üslubda (maket v12, PR 1/2)",
+    "#642 Bildirişlər (K2) PR3: toplu yekun, internet yoxdur, portal cavab vermir, «Geri qaytar»"
+  ],
+  "notes_signature": "vPVhlrv37joh8LPwI9j2g38alWA551bx9qbzYdexxhq5Sss/UJrc7bTTYzSCyarSx9r5FffwyhiGgDZqDqvcm7AhG2GrZAo77PxZdVyNyNh122wnYCbf/4o64FhBd7XsQSIUlZmXGFF+nJxMwFTnCT7FTO2ewFbXCr0QAmnidhRkGMs2b90j5o4gcxjcrNUegm6nD3CxxD5MYLPTeVzPsusHKQjEwK66TIxaHd/4mix0QnIHwBCIDyECTy0nwYC1PenJ6pmo0FaufC2lU6SoqXb1f0k7YfkNtyuiMs+cqfMuOIgJaXZqyibPDu+/zdfcRiI9jKinm2eAdWwkPt9DxWh1x2NV+Yi7PEiXUSCifGwgkwRVaCz6rKIJkb345WZThu4pLyqi6OtTnCygHJXLfme+Lkf52YLFkS0lmAVSoazgrfybzjJ4BPPX59VHcyWCGWO482XfqBTU1IPb2tzm+6Z1HJp3SK/61pLQXfFS5c/2oZuNcWqv5k2UtZGd1dQE"
+}
