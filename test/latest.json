@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.388",
-  "file": "test/releases/pls-0.9.47.388.zip",
-  "sha256": "e768da0612e2e33d837cc206864ea1b7e94dacd589a9a700a75a9c9193cea542",
-  "signature": "V+VfnJek1NPR8ihuYffaGozlAXs4CtiMmpEKEz/+u1nH0wBio9P2BF/yJTQI/7wCJinF6AP1X4M1POizUKUjR9SZnH+r7Zi/eYEGJ65KXuARZYMgYeSOo+YTsBRCV1YBKZXDia8SHe/lxXqigNkrX/ART0pssIZsm974gQvIsSuMheFZCxoeyotVSisqaLhHopVFgt01N9D+OG4kTrf8llaqOnNJo6ZRCwRzIRMPfIyfojNFdoyg+CkoraswfnoAkdPpHlzVwtcd3QlwCXjzUOD5UiiS61XxbVyU9jJJnc2mF0QTKrBgotbGwPeR4qonnzN/XQZ39y1TL4eUzJbTmLT8Z57DAZyfoL/zDpmbN+rr7RdY/Asmxau7MipOG8Yq0tqUjJyLIL+Ocy5DckhLQZt4j0cajc7FeOBFESqHGLpeZZovJJccpwrLaUkAEVzPTeO3/J2MStTQ0FSLRz5xyADqCjUKURArAOo3Mvp7Ez6s7TxwJ9cLJ2bYBG2zMxff",
-  "size": 10095294,
-  "released": "2026-12-19T19:50:29Z",
+  "version": "0.9.47.389",
+  "file": "test/releases/pls-0.9.47.389.zip",
+  "sha256": "c9ce7bd58c969f01f9e3d9e9923cc00ece0a8415febda04dcf30e31e0ae5d309",
+  "signature": "mzWKCEiZQpo5PC1PxejD/pMCeca75tOxRCQ8QT/U0wIecmGJuOL6kzvyeamjoBIsOkQsQnw/ir6/zGYH1feYlfrQuR292Po3TzeMdYYIPzjXyMN+KEfC5S4d63a84OHt8bkkEzIDI4ExvDXi3B99TJa2MG+v8Bm396dpKjFj0ARjzX+evHlFadGq3r5APIfuOri6MfcHEjjs0b9euXI97JmTFD5UWwn/fqD5p+IB7SDggVZgFYoRACeM583UeznOMxSOhj1gDQIygLcR/sex1TdRhv5t3iUwjw1MUMpZiChLEyKr2G330Hq+1xy84VOg5gMm4i7T1tJzbzKSXuCgVStflyytb9vN8wZZ133D+VPfoQt74AqEEgIANChen8AjDgl4P1QFUVTTtiqSdMUqq+KCy70rSJ6C6+FAXGOoNgjlgTTp6JsIpLm0wBEfTGKEJBZdtDt9b2HZMoyF3kgL5yfQNIB1RLb1zceZQtotPhjNyitZQR+yN8lATxfPA/NF",
+  "size": 10095405,
+  "released": "2026-12-19T20:48:41Z",
   "notes": [
-    "#645 Yeni il: qar yalnız ekranın yuxarı kənarında, salamlamada qar adamı"
+    "#646 Girlənd başlıq pəncərələrinin altında; bölmə keçidi sürətləndi"
   ],
-  "notes_signature": "AB/cQKm+5LFgHX7hHa4WwI6F1Vd2S9fZ4Y6DlqvJdqoYV1zlnGaIE9ViBbzyRo09wIodiwo4JCzGSKUnD/t+GTOXRKG4hUORaJr6A0AAocDdnrLu96Fb/rcl3UKNtdLQXMzofXvr1ajycBa6NUf6CDqx68qjPbblgUnoo6ZG0rWOdR9ZqSVl4g/1f6W/lvcRxjNRqnvhDaXLbo4WgvzO/LWq0AI8H4PxAiN6ZTKirWUoqOM8u+Aqhnhu23PShcgfpxtsaxr9GllGL53xKAtv66AaJUPqjcO66pnTDSP+z9xq3czIUGHmrR2Kzp9qeS35c24dYBXmhw44NsYCzlNFUrEfpiR+3R4i9Gdzd7ISAppOyu2JsXf0hGgJYrppuPxrKjbStHXczawsIHYB89c8kTcu+HyCLucTbwmEmcnuR3MPu320YE7C3oQA9RhrLoLurFJ0vTnf/8cGTqIUVzM5P9dE2YbpXJV3Pf3wi8ZGGmMY1/wn4/5869QVP36nDjaW"
+  "notes_signature": "yP1LpT6JpkDqR6BqeCwJZv4f4aOSKYTv/hVHu7UzYfpppo7MUHqNrtxk7fCXfkdbxck2VCpasW6LOxcWfieiHLmulbWgvKz6FevJGOROaHuIPJ5odWXu5SQ8CGUhgozMudV4cFUUI0dvQSsKMzO9T94dv7Tel1oEZy1u3Z+O7qTexSqLG7imJkoMJxc22IVGeoIy2z0G1BK5KdM+38tHJxVVUowzl89WJlbMEAP1Gy0xRHFXd36dtf9sW6wsjv2Sye40XZSQOTVQuh5sImUDMBZmwHce04TicbFxHYoYK/9x6s5GcpPWsJ+x+Zp908UdRStkpuNN4SXhyzaJ/HB7p6D+dm56+rwIaLJCdz23ZL1o+CSiglmIz3lgB6Qn3L+e0jnehEUZBrWEwqnznhcjtJSPxPscMigV55BJz+0dBtihr99WitmqM4bvRcLLjAnqCkV190SEnCqlIZHB4/s4+LwjhvwmwGjYBmHxV9PAgfejJtrhh3CDtGA/ViHdaAw0"
 }
