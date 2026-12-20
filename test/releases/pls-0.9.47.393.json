@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.393",
+  "file": "test/releases/pls-0.9.47.393.zip",
+  "sha256": "f9c8757a5617e0660375be14625a2b7f9c15ae674bcb0b6f76140e4287679bde",
+  "signature": "dncCdn9WqiiHanwYkd3MlYiJM8kuhkFwCnX4GakmI0VrLNHRgn/Op8fRecROy9aghBChoYoBIS7VcH+vJFU3vFSzJILJEhg7Dk9fAcScVRUGu9udzrQ48rGBgUEBJUUiMPX3pAYAIRRxtwRqqPhqLemaszNZ0ZxG9MPu20pBKRkHuKFDneT/T1uprA3OpHUQZQ1gT//o8R6Zx8/lS9FUSSDvyF5/i3DW4r6AdrFlbTPuQz/uuiz9Gk3imJc/ZRxxRqRvHuTUtBvO+ogZxRk2U18m30amwzC3+pcSJhXOAkW/6bar0gE+I2ZieuQS39Y+ApRC6GuoNOnJiEawta4jH9QmHNk90DgFzQY5O/Ob7Pz3nZuHPfJFKqLW6TLNEx8P9UrtDnQQq5rRKbGX07x9cPQaVQ5YxVd8Bj2Cmpf9qRSDAeQ69qOh6vWyq3f3/zF7pVB5CqodIDBhpgqPV1wIapUhUB35xC54kEYTgBl6I1ZJE82Jt0bn9KRye3ENhLtU",
+  "size": 10101406,
+  "released": "2026-12-20T16:02:52Z",
+  "notes": [
+    "#651 Düymələrdə yüklənmə (maket v5): halqa, ✓/«+N», «!», dayandırıldı"
+  ],
+  "notes_signature": "kMxCvx26aR0XSBKHusaTmWx7llOQdx3MTdKNU3MrxKtxKsFbu5MP1XAelxAm09JiLA7QzHNPK+1LBAsP5SzORVOYpwLbNvC5tI6o0nzvG3O4V7PtwArI8/AWKHIu+PHM33otsYHlWLWj8Ghp4ii/pxZL+qHDtTgFQo1Xt6PANDecbI90raVvnm/GQ6SIvstNAVj5gYIz+2+k1TqiTdYe8C+3/LxAcaSPj15tppv1x3L6EUqs0z4/l3N5hjAe7XPusF4LNPEiCwSpoNo5b/6bRcq8Np71LAVf3jGca8veeD3TY+rsg7SRX6J+EYRFsv/ks7ZX0IHq11wJM3XSYXv6/NIIa/I2cAFTCBlE57PBNw/1QWw6ZDQA3rbKbiGzBU8k2NFOgQpEb2QLFJw0/8anzciGKwxIEXJJ3ESd6ljEnP101vDORszQPoc30Nf2nO40YtMqLLCM6cjSN7nSJIlxaUgxLt2rPp9R1ccM/kCbeo0hcnM0TJHj60Eatnv6qxn0"
+}
