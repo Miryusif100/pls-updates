@@ -1,0 +1,13 @@
+{
+  "version": "0.9.47.392",
+  "file": "test/releases/pls-0.9.47.392.zip",
+  "sha256": "da7e413bc11e8cfeeaff58546bc6ec17790054fd97cf4c6ccb340b272dbcaccd",
+  "signature": "eXDH2znyn7mAag3U7z2zwKO3D0i0W+t44uxuD5VFpeajdDrwH/tM9IHH684btzP4kSDTr3JLlo/CdJDAZmy13PFNCJydpd/MORLOPPIMIwp1I5c9CL59M9w6Zjm1w7m8qd0SaftYRpY/1TYlPRmbRDl7isWEHHud/c4oCugDTiwwzCdd3wcpg8fMMz4FSGX/267CaTNOT4eqGZ9NP4ntKDtb7io6HGxABTP7NOL0Oowinytb5aq7nQbTp5gHYBUBh4VsMnftr+oIfcXlWc+N4P80HSgPVobNRKUXbzCiMX95L7Cs1EDl6zDlJxqJiq6H2ZYkxlfACOyPSwsm9VemQlF2zH4RzL5oL+m5510OU6maHhC6pUa4zOCuEzdhU9Nnbf5qJbGPY2sXSWpdaXuFbHG0pUIcvjNQYCa2lF+gq1KrgbgJIRrB8aeRPVHc/ispu98ZWg/DxmoX3YMtuLJKdCe2w+/NZDkZXuMAv/vWApn9MPyIeZOIxjCQfOo96dhd",
+  "size": 10099486,
+  "released": "2026-12-20T15:00:06Z",
+  "notes": [
+    "#649 Qanunvericilik pəncərəsi yenə açılır; yuxarıdakı qar zolağı silindi",
+    "#650 Yüklənmə: donma düzəlişi, loqonun itmə animasiyası, bölmə yüklənməsi, Gömrük/AYNA/Bank/Admin (2–3/4)"
+  ],
+  "notes_signature": "EhPJD4ksQ1e/HiSEI4rlTAy7EaiOqgAavksQiYz5jyGcE1SgYYyORK0QFwtRe3WI8/R4DmyAnBJDOMgpFpfLJb7Ir+dVJ26LAGP5LAwu31fR2URPHxy4EpLVns+4yhpx9lHAdVg6tEyaG4BznS199JlNEcFurGGWfd/t3ueHSXWxz/8TItcob4UaiEynwzEdqEW6sHgZRsCEa3JFZiTAsWRqJQO0UsBIC4V3EmL5anBY3dX91gJgo/bZzgTK76NpFZnS23qF8kgm+AworcBVqy9HPs7Ds1VuakadVMhc1/TZv8TuiFN3p45eK10GVZAKjphe+rNAdjpItBPF43VyvrOUZw14dH8cnt06aKxBP5zZQbNRmCo3T+rvSoTIcFU3K1vObzKa6jUzGVSxpl9zy1dgabzdtbw2cmf/bkoVGlzOMn4S5+WHqjMY93QJU0P0q8nHSBfV4iZYApkbrswsO+jlm8JA+kt7rmhSP+TBgXwIIuYXzyB+kG4kf9QR8u9t"
+}

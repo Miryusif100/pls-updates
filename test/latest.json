@@ -1,12 +1,13 @@
 {
-  "version": "0.9.47.391",
-  "file": "test/releases/pls-0.9.47.391.zip",
-  "sha256": "d6054d7de9c27e57dc7e8bd669efc907499710c3632a3def746d23c50aab9dce",
-  "signature": "nsw7C7sRJLRJTzy3U/suyClF8Stxkga3KInAAC8LSh8ogDMy7sYS0LstqhiQZU/dWc0zIFz5uodRTeTGH9AfHHmXI32+Qan+U8cukAHJgIuFUFwi78jBhX5mXq5Qj/exqzq2rdM7HsNzRBKF/9Y9vi0BjzFkLwFEnk42bPjBVZSadTYGx1QoLUF/4N1lkzTHPbsKAhyw3SRkPg0W0Q2OALXeTGXkEhIjfBdnf6ozO1agKXozvU/aOUmZejxR4UXnc1AbvbzCRLpfPclSPTA1+gBzMOFMFrcKC9CvE+v+9zhCGcApS8ZV5GDKIFf0e860ZAILfmRm3O/6vxdATfs6J0jSczqNBKuFInSdq6E1iDH2Sn8FoCvWry+sPP6SPX7Eh/4iv8vizX+lhw5/rq2z/fXCvStepR9cUT/E6fVn9L+LuDJnP2tf89jt9nzO5QnNFTa42YvZ//TLIpK/DVmxfsGy1E3rpVDSpJSHvsLs4fslk9RL0o1uUUoRwuAzbKat",
-  "size": 10097122,
-  "released": "2026-12-19T21:25:22Z",
+  "version": "0.9.47.392",
+  "file": "test/releases/pls-0.9.47.392.zip",
+  "sha256": "da7e413bc11e8cfeeaff58546bc6ec17790054fd97cf4c6ccb340b272dbcaccd",
+  "signature": "eXDH2znyn7mAag3U7z2zwKO3D0i0W+t44uxuD5VFpeajdDrwH/tM9IHH684btzP4kSDTr3JLlo/CdJDAZmy13PFNCJydpd/MORLOPPIMIwp1I5c9CL59M9w6Zjm1w7m8qd0SaftYRpY/1TYlPRmbRDl7isWEHHud/c4oCugDTiwwzCdd3wcpg8fMMz4FSGX/267CaTNOT4eqGZ9NP4ntKDtb7io6HGxABTP7NOL0Oowinytb5aq7nQbTp5gHYBUBh4VsMnftr+oIfcXlWc+N4P80HSgPVobNRKUXbzCiMX95L7Cs1EDl6zDlJxqJiq6H2ZYkxlfACOyPSwsm9VemQlF2zH4RzL5oL+m5510OU6maHhC6pUa4zOCuEzdhU9Nnbf5qJbGPY2sXSWpdaXuFbHG0pUIcvjNQYCa2lF+gq1KrgbgJIRrB8aeRPVHc/ispu98ZWg/DxmoX3YMtuLJKdCe2w+/NZDkZXuMAv/vWApn9MPyIeZOIxjCQfOo96dhd",
+  "size": 10099486,
+  "released": "2026-12-20T15:00:06Z",
   "notes": [
-    "#648 PLS yükləyicisi: dairəsiz böyük loqo, şüar və «Xoş gördük» (yüklənmə 1/4)"
+    "#649 Qanunvericilik pəncərəsi yenə açılır; yuxarıdakı qar zolağı silindi",
+    "#650 Yüklənmə: donma düzəlişi, loqonun itmə animasiyası, bölmə yüklənməsi, Gömrük/AYNA/Bank/Admin (2–3/4)"
   ],
-  "notes_signature": "g/BufI7BOjFx4KveS5j5LBtfZgS7ER0K3GeCT1yl2C/K4IIB1Bo+jdpk0fh86N30EmcaN/WIooLL9YWpHw6ca90A3H3tPOvLWrKLh7Lr+/s+C0GWmchg5oFWYTmWVhU5wX/pDmKoKO+v7D/y7CZ68auZWPgqIBOdDlsPmFIYFQAAKKohFG7KTiPHnaJpdYIAQwjkLjh2+BM1oewxmFBAt9Aleem4wmCC3htdxCuYW1MCwblZO8HYHn+Zvt/Rw4vAAYGCtYzowIdZlKL7KhXbeb2e7UFAL7a6a8wJvK10b+CLc1tSsUTZdOFjrrlr6mYWuAAH0RAdEtJJc6tIDp0E1aIr3OmlBSVSUDTP8jDW7hVQXPIGMAWVV7KM4aUXNDkMS0z/D/cRS9Xnx29zpVxldI0b1P7+LiNrbHCisV7BpLGUP5bbqQaYb8j7jnl/Pjov9B8LtwzqzgRH2LNhCAUWohGAlJ8pwasnuN8imXrjByhkbu5jJgJyB2MZjwk5gmVA"
+  "notes_signature": "EhPJD4ksQ1e/HiSEI4rlTAy7EaiOqgAavksQiYz5jyGcE1SgYYyORK0QFwtRe3WI8/R4DmyAnBJDOMgpFpfLJb7Ir+dVJ26LAGP5LAwu31fR2URPHxy4EpLVns+4yhpx9lHAdVg6tEyaG4BznS199JlNEcFurGGWfd/t3ueHSXWxz/8TItcob4UaiEynwzEdqEW6sHgZRsCEa3JFZiTAsWRqJQO0UsBIC4V3EmL5anBY3dX91gJgo/bZzgTK76NpFZnS23qF8kgm+AworcBVqy9HPs7Ds1VuakadVMhc1/TZv8TuiFN3p45eK10GVZAKjphe+rNAdjpItBPF43VyvrOUZw14dH8cnt06aKxBP5zZQbNRmCo3T+rvSoTIcFU3K1vObzKa6jUzGVSxpl9zy1dgabzdtbw2cmf/bkoVGlzOMn4S5+WHqjMY93QJU0P0q8nHSBfV4iZYApkbrswsO+jlm8JA+kt7rmhSP+TBgXwIIuYXzyB+kG4kf9QR8u9t"
 }
