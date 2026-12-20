@@ -1,10 +1,10 @@
 {
-  "version": "0.9.47.379",
-  "file": "releases/pls-0.9.47.379.zip",
-  "sha256": "a7c680f962c0704c11d4f23b32a0bc2a11c1508941708dcacaed02f69e7d0f00",
-  "signature": "dGv/2uxCXSCcdp8xsbggOVmYzz9h3kKEB7LC6Rjn2TWX+2FuKvFiOutTYUYZJygkn6wgC38uKaFUFrHbLYw0iw+rRmazLR7DIwDqv7KLIJXL0sz3JJcsh/EhxmTeBB9dej3gWejv29BScMohOFhEIcY/1BAuiWFdeNtKNGg65Hzq8gTdXED66JLu6xfRnm6O/5Euv4F3UKTBNG7UQAZodOroL62Z5Ef0A9JvfhlCU4hPPQan5WKz4IbAC2uqXoAwXSQrO/zPEiio+LBBuio3hI5WBfPzwcz/8r+lej7MBs4TlnDKaBIca5n+T0C+zjkD4I1CihIXgjWlFarDOe4zWk6DlcbviaibQ6H0x+gCdmZhd1yx7UxVsRNrH0vbrSWOngOjJ5gscgPMEfKxHhpNOwzqKKdgdwIO2FRXCAqiFDpVYPyfwC7/7r3Lp1XtmfVmxQYQdJrAQIkqEHOViYlkZdFnneKZnuKgIpBYdv87wfqT5rYyjHOkd2WSWkpQQchE",
-  "size": 10027508,
-  "released": "2026-12-18T14:07:46Z",
+  "version": "0.9.47.394",
+  "file": "releases/pls-0.9.47.394.zip",
+  "sha256": "e2626326822c511a36e2ca97373e8e5a3cbcf990123cd5c6f9a115d223b3ca19",
+  "signature": "nnA74m9d1Tm++aY67E2tmsdKm/FGntKeTx5KXbHwTHIo0qrcQruF+22awMuYKD5il+gIAjES3yF2xC1g4Gk4KwabgyzFTFGvy//nnqYxgS8QqEkjIW0tnKD94waiAk4Xq9WeWoQ5h7/GyArW/iSMnKHcugDlYlCMf9bhvlZjB4fzyh3md/b3eYeBoOreRhGuSLR/6er8RUhL+EGbjr0e5SwcV7ElW71oB1CiObLIS0f+RopWa6Q5B5AghpcGgTKeJMXkke2KKrqBwVVpNIryrWCz1zrXUYvyMJe8qDpFVplPhALrL//wz/paqcUWXRG2lvZmt4rw4EiCJR8HqAoOh6XUzvhuTh84jSqzuFl+YvbRlMk5a1LyWjBf5RfkYEyh5D2Feu5+//9Bj7H5dZZTOKLtIMRbvICMDoanQX6qwyjaNRYVl2fNPKK0+Nftb3ZMtZs775xOUBtocIylT7z58edP4H3A/LaJijkXz74Vu+KPUPGhxknJy8jOrDFAkfHN",
+  "size": 10101495,
+  "released": "2026-12-20T16:38:45Z",
   "notes": [
     "Sənəd rəngləri: palitrada eyni rəngdə üç seçim (Xardal, Kəhrəba, Narıncı) fərqli tonlara ayrıldı, «Narıncı» → «Qızılı»",
     "«Təsdiq gözləyir» statusunun mətni daha oxunaqlıdır",
@@ -531,11 +531,11 @@
     "«Yeniləmə» düyməsi (başlıqda və Tənzimləmələrdə): basanda yeni versiya dərhal tətbiq olunur, alınmasa səbəbi yazılır",
     "Elektron qaimələr: müəssisə və ya sessiya dəyişəndən sonra «Göndərilənlər» əvəzinə gələn qaimələrin görünməsi düzəldi; menyudakı keçid həmişə işləyir"
   ],
-  "stable_signature": "fHyRjrh8D8xmDo4DUt1pP/CglPF/uYdLxT0xWeI13f2Jz+shucowsMt403+reu91Oi51F7L/Vj9xsIqFiR04o0+yysJSy6RQCJcaYTf27r1fxWifZL0SYqZyAG2QJLM7F8eS/5PJuHxpsuojaqT/sudzYy1IUQaWSUiKQFkuHkAW5Jzs5D9mo+76GXmrudNROvpcIQyGD7f/sJPMiaTa2mr3Uot9qC8zzkZUOk5rzIPBlH/RuZxLDswMBeEibGIQD36Y1FjUldlamXww1fF7o0CSQJLT0UAc0CMYqDCHjVDwfBzxnJp/vS4z6qseQtO8dByAWt+8uNIc4Gekvrpz9zKeFzQcdq58TD08S66tR7KbsZht3udX7KyZLs45IEhcgFEvtEuJbK/Cy9WnvzRx0u+rq5Or2EzhJY83Dwpmx+vJeU14pPBYSVR18/MTnW5ut9fTlq3uVc+iWrnmmIySArv0cXoDiRFf0q0I2Eq45roKkzTgkObun3RrLt4DBAYA",
-  "stable_key_signature": "fhJpUKXuA9eM7trwEyoP7Gtusn4mwYmxaSA6rW5iHSfIYVW0RWbZ6c6QPHIRZuWdB1nVVuWElbB0MQs+J8/kSyV3eurMhmMsqvHZJIRgvUEc42PImqYJ1hZn4Z/JiGXet/tuZZ2g7N18PCyO0YG+87PpOEQdPIw0SJggc8+BzHC1o6IVyoSjcyl6qdQeTVEaFxqNhvKm1ZzkBfXg4sJDakAFjG/E4UsVumqYqh1jWvblFRAKEB8JAjNUA5Tq3+lR/1gqcxnJbuxYyluhsObHafofp8BsrfRFz+O95UCLhJj2cDep1ebjIldzR+5ep1GjSM/6RdCLIOYZDQ99jcgaYCKM6XUHmtxsl9t0ffp9sf9U4r8uYb1gjKdYCNDnJ7MY5ZhETZ4saqn7gLMIlpHmhtqIO/iVUEUUJHUTiPbUijtqBPmnobLa1bjX6mvAvVHAVgE44PCBmM/lJOfM9MNlHNCZZBmkZ75qwEZ9d2agFlV9qMQRL74MLaXHV79DB2ZJ",
+  "stable_signature": "hJTiQc4/uwzhe3ckiIqRNEND682tyyssjoKtqVM7AN3oRy9dcCnMoHQYKuLvvSReS38zYPiWLv3+y6YNWzFNNsNUsW7A5QDhVdA65SUKtkazgXJj4PGEWzXSewSGcRwYoxPGYkzVsewjrRAHTLJNH001XVnPnUGRnJX2HHNavHoYxap4l0Qkky6lATlv+ZJ3r2Q7bRSOHvQ6D+WzD8rHx/obCB1lRYsuj+CKA/fSaQQEu55ylvSdMutwDdHFhCSaF9fwRagbpot/whik8o8LPHt1IdpUxMDhOWhcKSLQdXSDabbOqGphAsSH+PGJTyMld+o37eHiCXcYcwJZ5y5MDjNAQXYq1gjv5uj+Ib8J5J2B9iUfJoVO8qlxo8T5+RiOzUzZyxvCW+nJohtzTf9TEt/6doI3arHhVG5Dvj74fBiGDADQcg3c/IIt0guH/5iMHflI9/l1enE5YsBMBmH+fXynVbG9aAkaoAs7oG6RctVmOYw9ueviqP2Ztrg75Z3n",
+  "stable_key_signature": "FCp3mwG4F0BzpQ1stNvHbZxU4qF1dGfJPdo9WEcnyG1YlZo9zzKstxVPArmKcsrX9hyukwwPRDBbhD71x0R7Szm4mihsQIYQqGO7DDYRR8AsGZJDxlrcuJiJ4fWWBkbi5r/pQVusjEkJi821OqObEs9CEXFnXoyhk/8rY3jlhyMUJmfxIowVK6uSxK/E6kB9oZvwFHJ99V7WUm13YggS73LUqHEq274OzkT30X2G1jGVA+Wj1TrGPfVCGVzQo91sMqThMch2UlEbq79rE+hFptBwtCp2lQL05D43gZ/uhAj8DaSidgzVFwSDdc1leRBh/pAnb+3MdTwSG8f+4yNlzGOhNRSfwY1vqekbVFO6db1qC4CUnjtNLtejmD+ERqeRJi+JA1/bAg4FeI/hkKYJbLvjQJgo4M18i7zc9IHra70cwGDzPhs9zxWGKRrmN9hlQ0v31ZrUaztZdBTBGWWWAIjEBQ+j/B23Zspd5oA5dTgcwmwVFOz5FN47w2LbHzG9",
   "installer": {
     "file": "installer/PLS.zip",
-    "sha256": "cf17783a42751b0eb6b8d65ae615703a582d9a2c144e6c6e9dfe9e273a044cee",
-    "size": 10064337
+    "sha256": "e28510c0fbfeb5895ddb3e6a6cff96077dcb0ad0f01a80fc443605f46af85443",
+    "size": 10137683
   }
 }
