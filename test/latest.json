@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.395",
-  "file": "test/releases/pls-0.9.47.395.zip",
-  "sha256": "96e38f9e5f7d960eac5b24a199ff794209fdc3064c7e2a0ea25be9c8adddcb98",
-  "signature": "Czp/hwRuWPgwU34R9vjsoZhNoDm+jglnEBkkA/9obzODvqBmmEQXJc/hpXbUp/Po+y4nj/0lFQyFOlpFttJ7LY4Nrmi4L8ZM7Zb3Tpsi6+uSio9U6c/TQudDzjZypXymEG+eR9MeyyET7vC4eVVPmi6Xe4FlRHW3Ah9BR1Ipf7dBg3pCcOTKrQr4ycImtai8YiPfH1n1gIWEdkKgQPQeR57ezNeSvBbH4Z/t29IC7El11rodxeet9Hjr+bljpoIUwlxYdika8uNmWvmlLtkWLLe6K63XTATFtc9OcFcX/NZB+ZcXDrgdufrfsMtrWXw83TQOpRorvpnXVsEIGTXz0xaZCZWW8BrkRVk/iVJsz21sG3lVpdzg42bmhvaoJiOFAaZFOtICmb9E+L9vjjoR0AwatWNcrXQjc26AkCdB3JdB2KHEfU7YqZoij7mE7jH2iQTtYbXTg5+VNQq8dMADFDbDkqnCtMiG3PiyyeBvuhTB3mG7h3kyH52lXmmx/U4J",
-  "size": 10102290,
-  "released": "2026-12-21T05:40:28Z",
+  "version": "0.9.47.396",
+  "file": "test/releases/pls-0.9.47.396.zip",
+  "sha256": "83aad721203ebe16bf85affa0151582d53270c44d0f3ec97269cc4d662ec5b86",
+  "signature": "SI43IAnxCoLXzqlgbEw/l2SWUsQV+o14D3JsJ97b37cz/MyrzY1UjaS4DVlFHXewL2bF12tY4HLEhGdskN6D/wZ3wmo93J03xeW9VNmLIqYIgeFuE05Sijp2aCkvbajSDOqQMaKLDzgVx80HSeKRAEACuiXNrBywCGZqpdJikCd9PfVlX0ufkGm1cDXqCSYnMiONBG+hLa4NcbrSZVNwTs8T4w9fGghh9rIzbqhX/gycZbF0TgT74tM/UHspjHl/dW30qASCqf9OGbf2ud8dFUJI5jJNXvRka3qZnIKIGLsvSjDh9IQDTq/4uHlO/Fis0aOPknVvTrAKAFTwUTiRW57k7bbA8xHdvgeZOS2jhSVFlgT61aZalam1gUQhH6ELSm2S31Ey1xDhV2nYKe0ys0mtR/OhYW1jyuG62Qz9GWz1CukzdzzBa91xAdTQYeqy7mg1nH/ORIvNvPIZuDFjo9hRvS5uSJE84Uj+q6YGugdleGvGkVKcGW/6BhhjJEYX",
+  "size": 10102244,
+  "released": "2026-12-21T05:55:30Z",
   "notes": [
-    "#653 PLS açılan kimi yeni versiyanı tətbiq et, «Bölmə açılmadı» əvəzinə yeniləmə kartı"
+    "#654 Sol menyu: açıq/yığılmış vəziyyəti yeniləmədən sonra qalır"
   ],
-  "notes_signature": "juRUbcTayfenzZl4Dv8G3mPH1YNkUx2t95M3bvhcFTY/diobOVsTsd8n4ql/hZ6hZKcwqqzSF8ZpZgzOmhswkUSzjsTfPqogoIsk3wbs4wmoGO2hpKIz+Weu+CPHHbyrUFUhfSKu2JPANeOXhSy2nXv5w8vaA1fj4QZEHojnEoxM9NOwNJQSApZmGK/sgfcKwR4kLALZKFaSJbYXS1pt+xBoDca71at0VGVUej3UM6mMIxATUNP4zxf4is6KnrXZrO2oU2uGPVPZTwZz2tqqnQE1t38N1kWTWW9bvVuAKvcKY+j3RdQ/JNTiJEKRSWfW2V5NjTJQ3Do8CvAxWyF8dkZDCOeWLtIIkiymYnhmcUeKv2TFmCRGvYzEBXXAzu5BEoBr7FF2dgY3LZfPgCwUR2CwNdHfnqGRftBgoCF2VI8LSie7MLTYrBCDCyLTAYzlgRnNBHgqo5CGWPoDM94KYYz5LQUG8PFCco1Xm6wtR2fc+9rLGQKFxhE0jd9u5WU5"
+  "notes_signature": "YBJU478gJUjP5juMWTqGODSpVSg99J5kHw40zHHzO5Ib99tjWN4Zmy1LZFhTuoWj9spCkmmNeIkIyR+4XoU+iyhG5m21Pa9123n+QSFHds7LkH/njfQX4duMxVlQ+0f4znz5YCUd8g2ao6904m55b638oT9iLx7j6mFq708NO4QLhBkEmCPsfvxsb1mv4HrU8uOo3FO6xVlGnOOoUnUyG0HBifv+NlE+vYJGnIRIakUVMrRDt93ZcZOQF45FI4HM3m5roGeMlerX0Ms4YwJc0z6O1Xs0NQSCh+lmM6DnMqp0sqEMRdAQhue5zfqZQ0/RZQL4CnzpfDFJe50PRqUuvkxqUOqGpVcIVD6XKo30fplMaBjN0coi0gtoW4rM7lDEyj+LTdiTEOHK5GQVLOGlQKKjIwOFgIIViidUCmMcxdbtStXkJKEBZEvBmbwg6qIigXHj/+/JbaJ9uQOMGr+mrMCRMNHVIZXXFRAXE6MgrbC56ZitnQvopybFRORYxo8f"
 }
