@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.395",
+  "file": "test/releases/pls-0.9.47.395.zip",
+  "sha256": "96e38f9e5f7d960eac5b24a199ff794209fdc3064c7e2a0ea25be9c8adddcb98",
+  "signature": "Czp/hwRuWPgwU34R9vjsoZhNoDm+jglnEBkkA/9obzODvqBmmEQXJc/hpXbUp/Po+y4nj/0lFQyFOlpFttJ7LY4Nrmi4L8ZM7Zb3Tpsi6+uSio9U6c/TQudDzjZypXymEG+eR9MeyyET7vC4eVVPmi6Xe4FlRHW3Ah9BR1Ipf7dBg3pCcOTKrQr4ycImtai8YiPfH1n1gIWEdkKgQPQeR57ezNeSvBbH4Z/t29IC7El11rodxeet9Hjr+bljpoIUwlxYdika8uNmWvmlLtkWLLe6K63XTATFtc9OcFcX/NZB+ZcXDrgdufrfsMtrWXw83TQOpRorvpnXVsEIGTXz0xaZCZWW8BrkRVk/iVJsz21sG3lVpdzg42bmhvaoJiOFAaZFOtICmb9E+L9vjjoR0AwatWNcrXQjc26AkCdB3JdB2KHEfU7YqZoij7mE7jH2iQTtYbXTg5+VNQq8dMADFDbDkqnCtMiG3PiyyeBvuhTB3mG7h3kyH52lXmmx/U4J",
+  "size": 10102290,
+  "released": "2026-12-21T05:40:28Z",
+  "notes": [
+    "#653 PLS açılan kimi yeni versiyanı tətbiq et, «Bölmə açılmadı» əvəzinə yeniləmə kartı"
+  ],
+  "notes_signature": "juRUbcTayfenzZl4Dv8G3mPH1YNkUx2t95M3bvhcFTY/diobOVsTsd8n4ql/hZ6hZKcwqqzSF8ZpZgzOmhswkUSzjsTfPqogoIsk3wbs4wmoGO2hpKIz+Weu+CPHHbyrUFUhfSKu2JPANeOXhSy2nXv5w8vaA1fj4QZEHojnEoxM9NOwNJQSApZmGK/sgfcKwR4kLALZKFaSJbYXS1pt+xBoDca71at0VGVUej3UM6mMIxATUNP4zxf4is6KnrXZrO2oU2uGPVPZTwZz2tqqnQE1t38N1kWTWW9bvVuAKvcKY+j3RdQ/JNTiJEKRSWfW2V5NjTJQ3Do8CvAxWyF8dkZDCOeWLtIIkiymYnhmcUeKv2TFmCRGvYzEBXXAzu5BEoBr7FF2dgY3LZfPgCwUR2CwNdHfnqGRftBgoCF2VI8LSie7MLTYrBCDCyLTAYzlgRnNBHgqo5CGWPoDM94KYYz5LQUG8PFCco1Xm6wtR2fc+9rLGQKFxhE0jd9u5WU5"
+}
