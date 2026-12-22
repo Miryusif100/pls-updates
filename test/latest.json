@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.397",
-  "file": "test/releases/pls-0.9.47.397.zip",
-  "sha256": "e625a7fa7de56d4733b6c2a810c9dd9c11af3e79223e7ada5e9ed2283e33dac8",
-  "signature": "jpsGKSK6/+4yTIBE4dKt5McTkxUnZ1OtpW5wVJAdyd21fPYBuYo9VbwLJhlLdHeJg0b+r4CISTBPelGP88PySc37c52dTlsGEbfguX57pqmoDAvWbbH5SZwQ4u8AGKIXGbzuTtbXdvJ7XoS4/IYMMC0ZONubsgkeTqs5lR85OA+/eAD8wRUvUry0hNaDudTNCD6haB730MlWCaK71VX7PYFmXtBfJttKrvZErfeaQDlNSCreA9TzGmIb+IxJV6pKRDrRG0DJSKUzMfSqjeBPSHaE591rBPXthzYW659jxBIa1VI/R4hKeWd2qwJRYNzJTxuazYadeVah8WaGBBSpTUvohOg5gxtQDk32YPDCf1BaSEz5U14mYjPz3NdsrXe9wPZZ58uZno35bpQMpaO/gZhelB+wAxhFIP2RbYPgOJ7aCLryT9yAUlpa9Tx1oBfrUraZwb9g4IzzOVBQAiZKs32fzh3XdgxPI3yFVqBv/U0kOMXR01gwfhVFDJwDG71t",
-  "size": 10093664,
-  "released": "2026-12-22T05:07:51Z",
+  "version": "0.9.47.398",
+  "file": "test/releases/pls-0.9.47.398.zip",
+  "sha256": "87e8b418ea8eee39323823d9ec042ae540fcbbf6e1d88d6d78b4dfc1290892e6",
+  "signature": "IX65WaKB83QzR/oHLySqHiJTVKaKA5h32YNf/dFkBwYfNJMHaT1yJwGuttuIvyo+ViXEWiMRNlo8WFqrGQwANC3haU47EiYW4GOEsI6sQvKLkH98VjY/S6gkHe1ecoqWkdknndtsv9Jo1Kkt8Fv5rrosHehkNAUGisZOGx0HDBgPP85DPDgCvJcV6G/qVgz2d8IWLLObNRbClghJkOma0ptspDr6qMIGYh7H59lTm2V0OBiCb/SSpwCCNa4/eVhl9nGspOIRvkBfHUyr3LYDZ7QheeE9HAr+hQcfXCOLbRyhKpYM1yLtY3AdNic2ur4Xd1rnW+tLnBotXypw0yUR0kz14FiIqr81n5uiYIVQI46EU6MypgjhJt565LvlQXJDAgqx+glkElV6g4vMkD4fC3zs9MXrLfBID3WPYCToNT5RkJ6N+GWlIszP5T1i0ih1G6V7xetTOJOqlmzKxat5dGO2t+XMQmz8K/qdtB3aHP3nsjimigZzuDPwoVansD46",
+  "size": 10093631,
+  "released": "2026-12-22T05:12:50Z",
   "notes": [
-    "#656 Layihə analizi 1: 2027 bayramları, gecə tarixi, admin e2e, ölü CSS və yoxlama bazaları"
+    "#657 Vergi: qalan kənar rənglər modul rənginə keçirildi"
   ],
-  "notes_signature": "ewhbLedMHIZBnwrE9iI4CKneXqMX58j7k/KNmGU/v1BgBPggRCzlyRj5IScZhF52qfiOPuET35FVfXjtDc8WHPIeZ1DA5GZFHcJq7MBsKbDjAwFMXe9v9SxsL6Ou75psFzYBh7rJeQcYlCLPaXdcJGF0ZiRyfjWZpG3lC12PHP3fY1Yk/ukMnNWO52xAwzAqYSjYuOW0xZmnD9qQepEik6eb2mB7tYrPlsNIkaV4RXb11qV6ALsHxF88SO47i5E6Q0h6/jlgqvAzfnF8rxVHVszXhhqrfV5KNPZNXdtiZkVUM+Vme8fFkjkRELXiy0TagSWXLJprk2w/rjnbI3eKuJUqo2Kbx/a67j9jLCsulzQYRCXYinS7APHBwzYS/Y4xpOb4UwUjCfAotHC6/UWrGFt0qZIgWkJccn7HkzQs0CJlD48PGRFNggcnXMSAsz47gWq1kcEPgoSma1ZMke3/HNdcc2UiGSrQ0QyDsxzmmYXw7nfEdr0uUvnmT2qHhcht"
+  "notes_signature": "vqq84+Uy6nCl0nxUopPyevyi8hKR8laDNKPQ4BLZn2FWap+K9YbuVuxXsB/yeoTuX5z0umYXgaWcIJYJiPqkE+Aix5hHs/ftAi+V0pFxMNNmRMIU0r1QkBgSP+3xj34oYXdEDNIiZFLbKdHg4SpV0osSONocDpk5tsPfM5x3pf5I2JR82mtDu90TUf+m+HSSBDe9cterRzl3GE4HB26IMC4tMKw3XGsrCjLzMuZj7unYquxNycl1U8Vm0GxwmZKa1vYH3MlkA3yKcqEEwf5Js4xQmDqWdVUCQI6yCI1IXnkqRnS2pq0DNrcyOq+pQqvc9/0NynZ+WMYWLJwUmEjQjI7VIKtOvNZq2vkLb3MMF584JsGEW3P9yEUtRT3YIyaZtu3Gdw3dzXQNPv6f5HNZJ5qrdX36Tl0w43KDFcvDhy1NjnWlFaCbrkobGv/L8HSuGu57DK4PxbS26W8wc+HcYUSzivbGcVoe9Y0kyX51VF91CIcB9uQhckJLnDuLPG9P"
 }
