@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.402",
+  "file": "test/releases/pls-0.9.47.402.zip",
+  "sha256": "ad9d8877ea64f9baa7089af6985b58a04e5ea391e18efd35d40983a37744ffa8",
+  "signature": "moPhvaNWR4IhnOCmUdJYPINSaCwkkugtyJP9D26pRx5BzUU0bW4/HNpCkow9N8Ous5Q+4QCM29pStG7XMArVDy8MCIuolJrJZjh+HPtV/Q5ZeI03QOeCOYgI0t/RhYylaICaDN51OoW57k2OpTe0QnTCcsNFl7lrP4jeLksuP9iKI+fCqj/7xtl8etZssPI3tZGva9qsTD+w1fTsMhorBnTOYjMF4lxJystuGM2WOkXPrCfZLu8ZwtgnFM/jgdHVWZCHY089Lyko+ZhVEcUn/9fDE5+4g0GerKwdY4lDXxcx0JW7yEuEKbIYU2XmY2NdMR7TOPAm4BWtvh4TdgSP+LOkqQFHs79F/sRWp6XQyDFcGveLw0iTfI4+u2sHqmYyLWDfgKaYFs8bNjnLmlmeaEEZuwFo3FVS8x7DYNkqbl/7fJVCts5NnVxQK4x1uqXl/da5TguRITreb+BUYeavDOX+dnoU+AV3X4xGNYxKPHJtY1d8jlmV/UCkoAx7ZzZS",
+  "size": 10117329,
+  "released": "2026-12-22T05:41:06Z",
+  "notes": [
+    "#655 ASAN İmzalar modulu yeni dizaynda (maket v10)"
+  ],
+  "notes_signature": "T5DXv5Fni7ln7gxwzzfDjm8Oi2wMXsVfzvahfTIKLVZQxp0urdOsn9liRgIGYdJFUomHk0gI6wMx8k7f0TIZO2+yYLMsz/tX84zaonzsNc7hx0W3hZcuIQZosl/YNxyocCHdjoBQL9ZCPEQLFE6fjcALHC1ZlWL4UudnAITxxojyP6qPPbP+DLR/vQizasOnlLNpwEqyyfehwIwAcW0DBdsBnnX7IpMGUMGmkNH1sUVrEvtPK7gk3moFlUtkcqllPlsCH4yCjQMzCYjVnWrln+22tGuXSgNb5X/bZIaEkaaCDM5ehiQQugeMUbqAgBS/Q36fb9gVvhgqy9Z7uU12n2iCtpbivcWKp6P50Ee2ItxXkx0V7M6jiPGbnj3gNAq+xyzRRDDdde9bkPII775cJDG/X+Jd5bafyeIabcKYpnDAno2eYRlYQgVSNOGeYq4RbGIh2wYtIkrJE/7kXT9gPITOVG8qZmdtS4neSin1GmulC9KYkqzYwLgbbum456B8"
+}
