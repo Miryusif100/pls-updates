@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.404",
+  "file": "test/releases/pls-0.9.47.404.zip",
+  "sha256": "22d5b2a29652c4dfb72ae27904a885eb54a9488c9c888944b84c2a1af7c9c4fe",
+  "signature": "zjar/inQXKa2zT0ctntKXg350CTm0WNkxGgE8IdE+28vKB62UaKIInJsUMiXMvlG3Q/2CoLOfIrEC92tjFuN7bU8OJi3zEE7iRKPrMgytY4/BD1qQ+tHDAkRLMD6DPt7KjicIIMAjli5jrSghNvsZsxd+Y4pjIQD8mHbTQflS9BZ5PSHmWNJMxw4wd6K32LE9pHjp3kOLti1HFqe8FyijxKL4q5LW7WnJDY/4ToBEhYnPNgzar+HwrHsVzTT+6/0+ai7RCcwYLQJV93ph8FZ02+O55/FqpxqZrlVpjBondmsrUEWpMU0cu7nT3Bb74ySsALgiyqky8eiBnL0rWv0MUrI7X8sinLMCkpgVAG2SfM6VfcubqJVZlnK3nUmOXManQznVvI3A6Sp4L8UUxPol3aHf1BIXkuYcMnGDP/iFg4Kbj22YJMgEbLOSrtwWi//IG7Wip4vLz3x/aKBK9hVgaAJPUwBetJlJnrPCTofuPYlvJAY9KyRBEgiNBpnUNCQ",
+  "size": 10117693,
+  "released": "2026-12-22T05:58:30Z",
+  "notes": [
+    "#663 Təhlükəsizlik auditi 22.12: beş düzəliş (Q-224)"
+  ],
+  "notes_signature": "pOGuB7c9bRsCS/NNEX/LNDxcZvDS2M+o75dEyqA96OvmZa1ymZDVD745cnEH2yt9t7nNbprRm05iv/7yllTYNg4e/CiRiucxbi14gMC3nsPewC/+si/Lg99O3FcsWMWZWKjMZz5rRk0WAykTwVDjuSifkQsT2jsSg5Z2/5Yw2qsmdApPh+1nqNQb02b7Cvnz+6k/flibAAP6Qb6nXOiq9si6pRJQ7tW/DwlpNzh6uQTGJhLE2LE/1CUUycXZIlc3RS6clixVc4PdxItKYLGV2NxxA09gjRanGZjBzk0aYKCOplOYX/bh5qeTCBQxg3OdkitJRfC3wij2x1VuIVFWEY300ykBfzaV3FtU8MquBarM5E/cS0hGBktu6EyWmBncASGwa75aGq7Bcry4pWKmEL9dt4gVKNgGcEMjky6cYt1YoTPCPyJ9ICB9VsRA0gNuf7xD4/elfj4N2iH55d8BW7ilb/DSZGX4VJUFZyuY6SrkzVHNxyH/HAAjZ1a7zzfr"
+}
