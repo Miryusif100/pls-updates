@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.407",
+  "file": "test/releases/pls-0.9.47.407.zip",
+  "sha256": "d1932831131efa144df86c0fdb8d31b31533594f1187aa2ef513160be01aed29",
+  "signature": "HHya7c5rHsbpQdgvylfW0KTHRmwejRSVFSN4szgFv1N0G3fRMVPf1E21lrzSKSzxpn1gjEqh+MM11q1oljTf+fRubkeHdE+HJgCjcrT/fhRAZV2hZkUlVp8v0bER9ZKr1GLLq7CNJgh8qUmRRQBJlbnySx4IaPY24bewzHanbinDOvGssAgCy1H63YRC7ygJpTQv1k2nC9tKusLS7Xa2DIFpYvxm2stykiiJsY8lOsp9vIkCJtjyms9MSCQcTk4X0SQpF0z2Mzc6tw6UsPgdjWFdZowKzOvnSsejIEj4BPmT+P2XFBpTgxcbG4/3ix5+hGQ0bpJT/dXe8NQxGudrf6bIT0eS09arHR9aH3fPNUCGwH43Cs8NLR5uXW0P7tZZuDYI1wAVSOIHJW3IkoeJH7lUAfg5kxPlHJ2AyiM8UG7pH3lEp4CABV6T0m7gLBdOZ6I3+TR06JH5h4qvm2xwC7OuGnZbd3KbHEoq1nxmstA6OBjsXQZWoasNWXt1+V3S",
+  "size": 10126541,
+  "released": "2026-12-22T09:18:11Z",
+  "notes": [
+    "#669 ASAN giriş pəncərələri: nömrə sağda, son axtarışlar, bilet və yeni təbrik"
+  ],
+  "notes_signature": "NRzN33lkhXlcWMx8YxVTuqQMqj4Kn8aLtDBO1Z1GdJUk9sdOhPtMM8XQSGcuwxSIIjcnrtL1j8vbFDbbW3+1HvwSWiVXEPp+WefEHOBY6a2SWWq89y/o2V9I8+sGO6Agn2DJUNfrxq2gCrM1fqgYoOhm1XRoDOb342ICTF//UhFcqad+na+mm48EnU89ZxFM4DBbTz24nUwvRf00par4I7rsvh1GuQwMIXL/seitkzB8AROu38AOOgKUZpybFuEDe4gEncAxCP3q2/+ncsAqwxXd1fjhvju5TKSvNadGv50IuMyhgugqfw+IudDlYSe/YHkkNeZWOBTCmo8XHCMWrYLT/dRGlgSaWF9sbMO8J5OTIFnveWnru7xEcqkxn2KzKe+bFzYoXlgrTW0zYj2bYfOTWqzaROQeDw5hvPuo+MaATFEQjAfu7bqUXKrJjSMlSs8SJSXUc+aCqALMtSxD8SiCpX64g7NVl7adZ75KCi1wc5taXy8Wbebc9DuNnpTR"
+}
