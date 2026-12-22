@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.398",
-  "file": "test/releases/pls-0.9.47.398.zip",
-  "sha256": "87e8b418ea8eee39323823d9ec042ae540fcbbf6e1d88d6d78b4dfc1290892e6",
-  "signature": "IX65WaKB83QzR/oHLySqHiJTVKaKA5h32YNf/dFkBwYfNJMHaT1yJwGuttuIvyo+ViXEWiMRNlo8WFqrGQwANC3haU47EiYW4GOEsI6sQvKLkH98VjY/S6gkHe1ecoqWkdknndtsv9Jo1Kkt8Fv5rrosHehkNAUGisZOGx0HDBgPP85DPDgCvJcV6G/qVgz2d8IWLLObNRbClghJkOma0ptspDr6qMIGYh7H59lTm2V0OBiCb/SSpwCCNa4/eVhl9nGspOIRvkBfHUyr3LYDZ7QheeE9HAr+hQcfXCOLbRyhKpYM1yLtY3AdNic2ur4Xd1rnW+tLnBotXypw0yUR0kz14FiIqr81n5uiYIVQI46EU6MypgjhJt565LvlQXJDAgqx+glkElV6g4vMkD4fC3zs9MXrLfBID3WPYCToNT5RkJ6N+GWlIszP5T1i0ih1G6V7xetTOJOqlmzKxat5dGO2t+XMQmz8K/qdtB3aHP3nsjimigZzuDPwoVansD46",
-  "size": 10093631,
-  "released": "2026-12-22T05:12:50Z",
+  "version": "0.9.47.399",
+  "file": "test/releases/pls-0.9.47.399.zip",
+  "sha256": "1c17cafc0871c5dd9e663ba38b45e1876afabb05ac05849e0c67152b8ffa57f4",
+  "signature": "H9xmQWoTPzrBYpdUgsqMJFD+n+CSuRZRJntVzlwqfHBl2C9V7HfxV8J0kIe77JSYQSnc3J+7Nbmc4WAeXW/s3DsV6ikHYBB8VjjHelC/GmCjH0Ci50EVjCfaRPT69Kxttoq7sRGniSiUXVoX/qwLhL3gjsCNIkr2txE1QXZI/zcVVOrYjMLFGGcQfjoCnyJVLcZt3hPX+NaS2tV0/K9EkurtyU01bI7wwjfwFRz13tD0LUhPRiBw4Zt72YhEsv/CdmaeHEytLGQrqYDuKI3Or7TwpDPNLV+cW/3+/NOnui0Qd2RVyBfmfE/9qM0nAD5VcEJ/Txv0smMiol20acZLEwIf0di7TUjTi5dertMTuzG3V2pknFT/4m8fZvME5Lmict81FA8SbtDTsGfkhviOHKjK9hcjIrAoD2WLWHBgvFonQHy3sXuK4ub8tCI131yyoJud6oLSMePU7DofFoFOAqMdPLY3MTzU5/AHggQGBTImQwPGAH0FP8oDCY2Hz+BG",
+  "size": 10094133,
+  "released": "2026-12-22T05:14:38Z",
   "notes": [
-    "#657 Vergi: qalan kənar rənglər modul rənginə keçirildi"
+    "#658 Bütün modullarda daşma, kəsilmə və düymə hündürlüyü düzəlişləri"
   ],
-  "notes_signature": "vqq84+Uy6nCl0nxUopPyevyi8hKR8laDNKPQ4BLZn2FWap+K9YbuVuxXsB/yeoTuX5z0umYXgaWcIJYJiPqkE+Aix5hHs/ftAi+V0pFxMNNmRMIU0r1QkBgSP+3xj34oYXdEDNIiZFLbKdHg4SpV0osSONocDpk5tsPfM5x3pf5I2JR82mtDu90TUf+m+HSSBDe9cterRzl3GE4HB26IMC4tMKw3XGsrCjLzMuZj7unYquxNycl1U8Vm0GxwmZKa1vYH3MlkA3yKcqEEwf5Js4xQmDqWdVUCQI6yCI1IXnkqRnS2pq0DNrcyOq+pQqvc9/0NynZ+WMYWLJwUmEjQjI7VIKtOvNZq2vkLb3MMF584JsGEW3P9yEUtRT3YIyaZtu3Gdw3dzXQNPv6f5HNZJ5qrdX36Tl0w43KDFcvDhy1NjnWlFaCbrkobGv/L8HSuGu57DK4PxbS26W8wc+HcYUSzivbGcVoe9Y0kyX51VF91CIcB9uQhckJLnDuLPG9P"
+  "notes_signature": "RTH3hFfTf1J07DlArK0xjzh+PS6OFd0OOpfGjhBPIpJqax0agTNzDkfZjb8TohiTcjr/n19cq2vyIziVA+73IAa2mee7DRBT8NFKgzDeo5NhYY4/VJopt3KRLrp5lJ0yQ5AvuFIqLXZ2PEPM0I5fVswC6u891YaFYoHFdBTj52spax4Yde5bH5FTrfnGfM8vHLpNCWYHbAvq0tmP8e/Yrtlv7gFv8mUjKih1bJ+DOCcVtbRYCXzfOEFUQgEVhlzhMEz9nRZkK3eICJR34f8/PvJhIesC6DY4WEYHRp0fUoeyZgp0TybbNZZwjBltorPSxO5BGZSGC2vQqy89nQ925226vWpXLT588rCtpV2ADedyeYhTFzgG8REUPCBPi8hLApBSOXHS+Zixutie/qh4IQZ3cs2kVyT+l0NrHm2f037HysqXmHteJrTOyqJMZt6EcRwwtfy+5g4BkhDVVvjykU23/23nUuPnmNV3yX19lBgos4P9wEOz574Dia/phYql"
 }
