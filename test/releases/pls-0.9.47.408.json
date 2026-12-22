@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.408",
+  "file": "test/releases/pls-0.9.47.408.zip",
+  "sha256": "74a6c937c7ad7ed2e13005c18558b74f7de57c881f0c4cc26c7f8ef193bb072f",
+  "signature": "rBrc/D8cXVO6kLnYoxf3qEYs3hosqi5DVYZqbGu8gcBJH6nTUAdft5bcYT3qRGW8jh0vfnTGLXc1UVrp0BqTmGcQv53HBsLjuk3tymy7ik6UxLI0flXsFWIyz+m9nd1No2u29BTHFqIbPn/2KT1zeaYUFIcNjpN7MaCx2iMqwhUwomwmihAmS6DFcpojTXiE+JBj4xPsVO7SqdQCbCRiVQOq76vjaQsAVLXd2SA2QoaGoLlwbcAHm/6FCfXdzCUiX85uIleENnk1ouVEP0bs4/S0Q6X+BEXoH0tXevY0FR6nawDpReDfOOhAJTNyj5cFz9VeUxuQnZ5PS/e7i/6ItBPNeR+LUu3yKFZk4mgTKX5jPBCegAQd0sQlczEaXRB7jIaQOHUTjpursSBjXexjQhB02IzZdebWJl0HEQgF8a00iWsVagZ7Y7JhUSITwErhmmnAqfekJzZFrAqHfPnEIS3IGqT+P4xqWPdxWqVdQtiMOeCZo8rLXpGuUFuMWeA4",
+  "size": 10126508,
+  "released": "2026-12-22T19:32:51Z",
+  "notes": [
+    "#670 ASAN İmzalar: siyahının düzülüşü, kopyalama və bölmələrin silinməsi"
+  ],
+  "notes_signature": "SuaKWoaCoaiUPif7FV9+IaGKPjXuO2U8x2hUvJV4Qkutz8hDjzq2dxRt3T1PR5/rEzbTA9APKinicXrnSUxssYNnmP71x/3JbX/2m4ZL2aYYNFE1p86ld35foiV6TnujaP35phf95FtibqFovc4Zm9UGzlU5zK0oy/30ECeqn+J9HcMNM6kxDnT7xWA+t4TCXEbtQdAVsL/fhsEHa8W2Yvd/mrSsr9k0HgVg2YnLuVv/saKyYeY3phQ4gds7IU5Z/XrUryFUdwse7E/N9oPR87t6afOHYIJoni9hHAfeNCQKY81YufytkgQ0NMDthF9kVjc8s3VPdUMUehKXTeUbSzN497k81hKd8rxWChu74HzJnYg3V2Mwa8a2u7dzcmM5wVJiREZrcw89xihQfoogeCa7MtxblXvqjasKK6M7HWJHzKAx/U3ELTSy2+Kpx5B/QGtpucRr6YqTxLy+6f/yTM5jr76c+EyUCiil4SGQ3YVYz5RhUHUshcMAhQ7NiIxh"
+}
