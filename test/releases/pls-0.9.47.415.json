@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.415",
+  "file": "test/releases/pls-0.9.47.415.zip",
+  "sha256": "ec9437f8f70376ccb7387a008e2da7b9cb158bcc046b4cca06d3b8cfa1b10ef1",
+  "signature": "jgGl9vPOvn3WMpmj508xWgG5DwrC9dRwk+WnqPdS2a6PBUWzMrAqBPhLT5zfoavZww1jtW0YC44I3bjbp0Oz5OsDhRyItxW8njtCdTZbjmQZ/+T5u0IJqg77omifag6CJB3F7632okdswh9QuqrEF6OqcRPvtfsiegtHiGThPc+7YZ0qzrgPeF7Dr9sDscsJVk5NTd0RwC3O7QmbYhLArjONX4ngYqftV1NpltncZZC/JsR9uNEmetaOw3X6hDnm9llJvNgP9RmQPZlIPvHv5Qs0OBZRIAtqeXvgJX3FcYUxl+exLynaYs5NJ9a1mqF+9HBmtLANYsazOsmCm5XVwKAHwF3ju1QGM2BY3DVGPq5XHmnrzhpzi9w/IBhICSAfkEWNWob9EmAQhRqY7YH79X2Gc5vpkbmZvfqmINN5BkzyBKNU1QUVWKHzmUkYanlQ1I49a0gZvm4+aPInPd8BPahwvmKn39TtNDjmNqPintR4wh9Sm3yXBS1l5W0llPEm",
+  "size": 10171930,
+  "released": "2026-12-24T13:20:50Z",
+  "notes": [
+    "#678 ASAN İmza: nömrənin kopyala düymələri kəsilmir"
+  ],
+  "notes_signature": "RaFmjhhFJg6jWMDZsgqDhIE1AF6UsTERGMOH8QiQTv/E9ZbFKm5zp7pZwhmWxQ8wQMrd5S18aVY884TUM+XNQes+1lA1UK0O0geJPTzm00tofPlPDn30zruShTrjgL5ZK/0c3bVnXDByjaUev7EVcLoFzohGh3SMLkk9kObw3Wt7uxse/B/TNaFKrbL1ieZB/fAzhsSx6ars5dGUp+/0VlR8kerm9Kz50aJKimpCEqJj246UoH9NQ+yrbHSHEYt2+T3cyU1Tm2GoPAYf9tvWQRKVtnrMpKZNwLXnxejVNyw1350hRY0uH9Ix5Bq5gyNDG5KKXpwwNsmRkbBJjZd2lcfIvSmNF9sRs30IPfnKkoItmMYay8Cn32xvPbGOiPi5HpczV5mMGGQIfnMF3j5UtN/spG4wG/nKAqEsOwmNJeRIilEgYuiozVpa0TcX2rTGB7EU7UmmJ8Hcazr7OlQ6J8ieZi0ZvPUFmQEsh6WWtceSMJxpZqfGJmVAqKulWYo6"
+}
