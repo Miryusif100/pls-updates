@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.421",
-  "file": "test/releases/pls-0.9.47.421.zip",
-  "sha256": "df2c1f49524161f59fa1a289c4d90cac7f38051be5faa2613bf368b13111502d",
-  "signature": "EEyPrUj3E/fwZ9JJOD7g0NuL8nixUYSm4Lx1oDl51XIG4rwGp/T45jEr8kwP6E2ntDTKDhh6N6F5ynqCe7IH+fw2RM/kipo9aKdaCo/pNJrbAKcI8u7yR42oW5nxzmVhfUqjINu2ciEv35oDFIEMfoOi7SUu5CJFwQzt/srZjZoLvpENBauYZuTUOGmwWl1SQROFX3i3ZcCEX2fMU5jUg0GrFFiV5ZDK2hWimpemkuV/x3c/koTj6g4Iv6psRoAfCNLSw5dCf4Opl6bpZJ4REGSh6/C5Y5HNajhdjM8dtsJdrnB0wFTkAarJ20yPUm9ksElkOx7EXfWQmLm/ct8Ugwo4wslChm38mdXphqrXflBizkPGpQMgUKh4SghkJfdhwotcLf9sAfNbVuDtHrVPkNjMIjKZc+8oSi2H7L3NQUulTropwgkkKGYxuIjHRn/tqzYxA/lCoQsOl6KglgSEwgLCjmBe6BCCHj2Bq003S+HTzGS35xUtm2idL3IWZ3rq",
-  "size": 10174012,
-  "released": "2026-12-24T17:31:59Z",
+  "version": "0.9.47.422",
+  "file": "test/releases/pls-0.9.47.422.zip",
+  "sha256": "15bac4889f303be76639a5e773d182627b370a27adcc685cd1b49db3530280c0",
+  "signature": "MeGeDf2ejlaYZu8+Xq4mHGs0LDBO2/fs+0woL3AFMHCXeiMS1Y0QiWm4HGJJmuTRcI7M4cpBLlO7NgDgXllb9W3fgJM+BMIFPnklme4neEz9/HLPPGyjF4IDz0tUM/YMMbk2xljW0Y+v+9PhmR7uDDxeU2jDsvMIi1hVarCGQELp5QM/cwLg0a1AFJh6TqiJci/iUpJ5+96fKznCqLV7zznZ32ydpBrvAA3NKaY+MkknvfCNvET4l1xPPcVkTdE4+5f49GxOf2s8wQZuYpy2ARlVnveZ6HfGz/YDZNgRAg2ZsiMEgijXUehMsHzopxyFckn6/rNXnLYeZPZtNp6p5RGsVQry2BDwmWOsJ9ibIYFdlQaFzN4mYDvCFSWPwNmkqaBzEjOckzbAYWAYGavBOD9Xt5FgLtgDfJILye8DJFaENBkhjFudqybbq3ngseJ191vyAJQHWCan7P/c1uNdlxR5+r4/c9i9fFFyTU/uQEMBQ0iL7NjhOCrQbQ48cOOE",
+  "size": 10176746,
+  "released": "2026-12-24T17:42:25Z",
   "notes": [
-    "#684 Siyahı zolağı: «Axtar», «Status», Bank panelində «Filteri sıfırla» (Q-226, PR 3)"
+    "#685 Siyahı zolağı PR 4: «Avtomatik sığışdır», seçim axtarışı, köhnə sarğılar (Q-226)"
   ],
-  "notes_signature": "vYP996pbBb/gfVua3y/VNHZCjSDo5jY/waQboz4hzipXzIR4F4RlUk3GR6ZAAacfWwkJnBWb9mRLrvDVkyDuWY2WqL2ayM25YtTrephsazBaSsjXhGkrRo38UOlm0J+1bOWdmV/ifIZ6uxZcKb8gJNy3gn0wZOAPNa1sYV5baowTnUTzXqU0gPqxvptkPDl5Ga3+AAR0RgLulwjRFNqUZQxrR1weQVq95osEu2Jj31CG9apNMPp7yBc6xpDGhNQNp8fcLWVN05EJLHxY/E5A6DqG97augXmailyOUz1U4AiFmS9P6z4QbMfpRroLIRDRJaaeQlUcGaunGebilZav830emPncqTuCAB5Zh5TG4/1BTChqoB4phGp1EbI+Sf+kDME5A1HGDCuanwAdKIX38C8U9OMdhxzqzdM6WB7z+OQr388027iEzMo0Q0xVLTxTyblhlh3iJzS3ToMGOOH32NlQQzrmTVPD2OO61szQ1JwtCaLjPXISF/U/qVV650MT"
+  "notes_signature": "abP0hQcRQPzPBVB1rciCKTrGw9FN171qZ3Pk0NZ0TWIrztsazA1K+zMIqUe/rlL2qIuKQyzJ85GTRujNiYyazcNuETyrc6dVyAl4SLcjX6wSN0czAMnkc3J8LymRN043yhyVl/2tk0ZO7wBJM0vz0OIsdw1KvLV6Rjm77X0V4hLH8M44f5OZJzIphfXTwaetyLf/+9EB9VpzEFIRPeBMy/Y12ZVuhDfSGy/JH8abtv5NvAfXFBPqe3G/57Rl+jRnDl7J71+cosHRgq0VOnc7CiE2TNrPTsb66qsemY4K+HFAsveMG4W43ZSBjHpmS0Hk6kEzI/UDhBXlqlNsPetrMBWxs7C0sk3MrthygZsUEZdbUV5WlLL0kLaPagUVnOdWS8We2E/6WuTvKVXO4iddDJo+qA6+vQOIin/Hv08oyGfVEmuzfYGLahxu2eGvRHUN2oK+wRDD75ELkI1kdRBMjsfKFKEvFJbcY6v6VLNoSnyxoYwWFNmPywkYXICAwiqx"
 }
