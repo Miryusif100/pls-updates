@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.416",
+  "file": "test/releases/pls-0.9.47.416.zip",
+  "sha256": "683e19c53f65a499ba849ddfccc9854d8d7227ffe30705137a3ca4b32c908bb0",
+  "signature": "C+kJIeEhCOgcq7Eu/ldp/3qLH6y4EbRBNt+aokr/7GvflosdkWhu7OlaxNhy6KguRXp1hogBA4XalDWU/KXgg8oXx+Pqu073MhLAmcIM+FY+BBe4pANx+mzwKHxG17HoJE50VxQ+kek+kpNUzZwH6nJwPBR1aUPliCSHUswxx0Gt2QraI29QEPOAkYxZhAFUMjZN9BMLbXH2L40CLeYwikcwE7zyEgsV0hZzLt2cMAGUQDvw9ldRpFn/10LWOdTUh5CBlTFxhrlz/JzjamlhO2SjuFmhYfIRMPVLCmwDFPH6jG5/9QApZKGPGwYEtAiIl2i9+rPpDbiqJQLVHrbG1GI5LVTcAR4hodZ995+oEI2Ia7VAUmjOM3XGKu7M30HBlrHW7B1a42/yWvnQCAOFgFh5UcueL49C2kl/utNzE/I2BhrXRVCqcD0dJOzfqey3//zyJH5OgDgpS6MtbNlIdbXMs0xc1YS6B0IjvYfBFemJKejmKalNZ4lr3CeaRfAj",
+  "size": 10172617,
+  "released": "2026-12-24T14:49:01Z",
+  "notes": [
+    "#680 Siyahı alət zolağı: ortaq dəst — «Filter», «Filteri sıfırla», «Axtar», yığcam «Sütunlar» (Q-226, PR 1)"
+  ],
+  "notes_signature": "EgszD1HnxwkpP92f1VHIsf1I/vFns4CupHH1SDMnWk1SEZeB75xkKXkDJuotOcEjFa7D+arFxrXwVQT39Bx2jqPZclsWOXY5AiZc1WmUeuvPiBK7Be0l4pQ5gbn5hz0b3UZzpnY5uD1UHJpUJJJRWuASAPIpqU7nLfRRwoSeNQ6pt4HiOUxDxiI8KNioFnE9BLr5wyb2SbEm9oLJzWOO6RQW6aYw3Yd9fPQFACJ+LCGJxOXrUHquJBxPC7RmpvcqqSXwlwPqST49F6m5SPF9HOqD699JiW8nUUF+zN9VCzewb+gMDdORWzo51KhjXE2GHFTVS3ZWRYqffzVKIK7b7I0GVWI+hae937xvCQO4lNvpmIuVZilVXN2eLo7NhgQGY9aW4t2yx7YVUFIJDPjnhmhTibwZmIODXVOwWUYnBxzubh7EVhYrBzNJpwxIhwEaJ5nzREK6RDgIjgfbM242oMU9uoFTnled5oUUbjJMoPAJyAqkGaAQwqdR4rSNYfEf"
+}
