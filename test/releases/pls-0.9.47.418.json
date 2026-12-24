@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.418",
+  "file": "test/releases/pls-0.9.47.418.zip",
+  "sha256": "09227e3aada8527f4ddc83918376390d1c6856472b6708fb698d925d50fe5aed",
+  "signature": "G+f1VTtw4CvY03Lkk/h9vtDFs6+y/C0P/u6zo4kwxvL9Y5EF3sDJk8X7pQIhIrst+eH9Q/go7EJ77Z4dlUJJ3K8FY+qWcYKuud72J3UzNmaseFNJaff6nvtOkWkj/BgKv834X1AIegf4wbRAniZR3EvdHC+7jPmdj678ApVTLxHXhq5hEweaCK8+pwIvXmzKR21OtXsqDpsMoukayJlNV1YWuCcQdpXecM2n72FTi4PgGJAUp149AVsmC6oPeCTGx5M/FBXdTeOC/fvDonYnkeT/pMiPOLJAhLRE+ZpUgBG8NedJ/zFX8C3EzZTYatpP3cfsX3OgFrfE5AFjBvjglBT7wXQYSG2GWOSquhK2GaQRcMIfAokLHmwdUxIDhZdiaAnbCsznvVsQq/TLmknOhmGNCCuFjiLiCghnAbMOlU32ox+9iYL049LTOvcspHiqmn4Q1bEZaMLEXidXxJygWTaexcPe3OQsNVIp1CHnSIyRkPUI5j38fCZuUMF5x6Jp",
+  "size": 10173555,
+  "released": "2026-12-24T15:20:33Z",
+  "notes": [
+    "#682 ASAN İmza: ikinci ad, donan üç nöqtə, vahid təsdiq pəncərəsi"
+  ],
+  "notes_signature": "gaVTG/iE1dgzKsQvP226c5Ahw6V8/eIRQCp47s4lzr9MbAXjovAvP2XC9lVz+CkVnDZQf0K1gsojmGh2GWdTkqvN4v11KXWsqox+apCVybV9APiW9D29XnSsg2C5aa50DDygH9WxTHeE5W8F026ETa7/o3wUPnq+qfNqOdk9YrdYz+O622brcHN0jrNIAZ+Jl8Mt/4ACttRC4yJXE4ZFQJCr3SMQm93hYgA/mDYRL1xMkndACk9PhDW+ndI0KrFgZgEHiJE+WtvmSx1sn3iVADifoX6ED6bOKkCuOoREWiA/5qtsYu0wMBbSnV3k0pUsXt8IuwL/v2Epn3nSy0TC8HPFFS9l2tw2ztYgIjkkmyg9ZXFt/nDp4K8uuKL0GFN6IgYE8fDloa6D/cQysbio7MiDH836FYJuvXR04/22BmT+CYEzl3XnsQ/Vkt+lAQwxLnWZ5aZUF572zyWgjobbRZqUxd8qV0JztznOefPW1l4aZPpFCsRV6rFy9rOSUERN"
+}
