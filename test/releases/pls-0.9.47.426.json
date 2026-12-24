@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.426",
+  "file": "test/releases/pls-0.9.47.426.zip",
+  "sha256": "f591543a58fb409d3d106edfe45c0de572f4e183a5cfccd5692663ca3bda7962",
+  "signature": "16U5oMWuJZibWdBfdCl6URSrNRqgJq4vbMVpp9wkSMnzvSUGgJ6nV5Hjjexo3RpkgogVIw8TIectDy+V6zzXCDoM3yd/wEmI0Lmh/taeqtBuY7linmVOMRkC9skhG0DB3CX4zvpEKDcw7LrzLwkAakRYMAPy+jXWT/5nmMBXNTE/kmg7tgUzzP6HBx9pgiL/d/IGgHoq37Eb8Jd/OUiNmSoXtCy0H/s4IioM9C5QI/G2FHbOy+1V230iJfnDJ9aaXQj84yxcD2VqcGC/tQY5Xz1jpeTtc8e0fuic60fAKdclyetaMkrirPLFtmlIXTT9Tcu9oTA8xf8LtgPnZwK64kEToaFFWuCqA4ksl7nHq1ZnSKMrMjkUFQKHBItGoJrwE2QpkDYpCXgRDKaUoahyi2c/zM8QSlkPqoIyoXMkwniqC4cZPVfWpSGV5vK/iYwsnje8gnV+83KIFsilWtYqNj30xJELRcWFgPL7zrFkAUV69BlSJpsFHGOjq0HxWEas",
+  "size": 10166014,
+  "released": "2026-12-24T19:28:17Z",
+  "notes": [
+    "#691 ASAN hesabları: özü ilə toqquşma yazısı və sertifikat müddəti"
+  ],
+  "notes_signature": "WLa17XcMuMbvH5vDPA659oL4AmzhRRVs5/lw4yU2zHYNWAcDidEv0smdStIcjHGS/no7hZs5i4sTKJPTJcsl1VGTmBnOKqqGJb0H6xJ6gyJZ7SZVa/53w1jvbGNUcma3+ndpglAIH6maQKGdz5cdFMQvcuPbsAlaFFycgsppiHmpHLvMohttasWu6FeCOurScieC8/GNMMgTsYgC0G3gGCyCH+NiSleLP1Ql7MSq7Ke30U9qlcH/n+yG0W4oz4TrXy8XSbpnm4yKxzYwXwotsMe73lHb4F3z0mq/DxNoyEu7rw1MEVpJ4XMqp/RYK82gmZsDSkav1p6ptAT32/7bKvtnPNAshuI2cRUaB1/AtzdaONa3LFgwz3BsXEeweXmcsZWaxd0taS2CiJuBQAFtPWobrO1Zmyx2yjbsoHTlfCV/mUjTob937qLC+OGRvxE2Q7u2jqWd7EE06ctOYeXchTyZgEfuZvgAmN7WNPY+kikrYtZwmiVN5mL8CHLJIw33"
+}
