@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.427",
+  "file": "test/releases/pls-0.9.47.427.zip",
+  "sha256": "55d47e1a22f0de2b119e6ea496aa60b09a6e5c3f18b2c5f19076ce287726d45b",
+  "signature": "tPDzzxXnaQOfaR9BKTV6RHSQPq7cC56by04PDgUW8xJulKhiD8jx/DDhZudr/6gz7XJMYeyiCSRok9ZQFY3IxMuqyhrYj5T67GdAihPP37U2gVveiMPKprP9/2M8AisowV3X09FNNU4u05PQ6yk3P5OYlnJHy9pGGjsqGhwG/y7boxYPLmUsdOWCWFki8g6hVKfaeRbyBYXIvJTN1sTkcEsW4DE/WULEd3ASWPDYeeGLrocWyABU9PzFLGBz8DhtJDrrOheU36EbxzLUFVSQhe8ZJfs2Z1MI00nqoLUDg0HG57C3NUEMA3tIZHZHntq+uh2bMyNh9+zlgi5z/rLVJ21I8bQ20Aa3BTXTFPSuANqD+PISJ8Hsf1pbASJxWZxMCboIz4cuPteI5rgUyYt3MP2gPJuOd3Bhkievj/CqCARpsI/Pp0gDWT76LpFnHAUV+eRfgCgWKEmZSxVj0yNfzEO1zqbRW9rvrKJoaY53f2/kC9B4H1L8Pk4x6reGrdlD",
+  "size": 10166124,
+  "released": "2026-12-24T19:36:53Z",
+  "notes": [
+    "#692 «Hesabatlar» sol paneldən çıxarıldı, modulların öz bölməsində qalır"
+  ],
+  "notes_signature": "z6cpEn5gdqnLkZ4I86Ygxu0t/xBpLCjXHQw+JoTNU3NdfVXkPM4fCa/yROH0AJGv7bbbZbEWleTbpWHf7J41RETJKxkpGqon2Fkb00kvWVuMHLEPaAU1/K8lbblvTjolU7XwgxvvvQ0Y+J4Y9CIxng5w5Oq5CV6aR4AmyDuOnWagQOBvX5NRU69PpjIMsTMdMWRc5GCTBhejKH9UHcKRhNEBuuR8U5h39D4bUaonXZvjNAq3Bbt3E//JeaHv6ZUxpnOTPBwB7itbRqxyBybBuStEVAtnj4tbernYQQRNfjcvUsaWEuWGZAS4JWJdFu2G6QCqdCFCVxW4PNR3igwDjEG5YJlHBuOM/kmPFhTYW98WhC5vf/OPf2ei8YQ3LPL+ajL2eOVysS8VbTwXfWitw/uVIMjXbqJvNXKwnMgMRpRiVRyptPn0VYIrp9eFf/ovf6NrODyXkQih77z0A39eXUVoKOJOguBNY/rwKgF/vK3B3JEnM0MI+kfZn+fgvFOr"
+}
