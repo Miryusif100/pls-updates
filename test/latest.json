@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.418",
-  "file": "test/releases/pls-0.9.47.418.zip",
-  "sha256": "09227e3aada8527f4ddc83918376390d1c6856472b6708fb698d925d50fe5aed",
-  "signature": "G+f1VTtw4CvY03Lkk/h9vtDFs6+y/C0P/u6zo4kwxvL9Y5EF3sDJk8X7pQIhIrst+eH9Q/go7EJ77Z4dlUJJ3K8FY+qWcYKuud72J3UzNmaseFNJaff6nvtOkWkj/BgKv834X1AIegf4wbRAniZR3EvdHC+7jPmdj678ApVTLxHXhq5hEweaCK8+pwIvXmzKR21OtXsqDpsMoukayJlNV1YWuCcQdpXecM2n72FTi4PgGJAUp149AVsmC6oPeCTGx5M/FBXdTeOC/fvDonYnkeT/pMiPOLJAhLRE+ZpUgBG8NedJ/zFX8C3EzZTYatpP3cfsX3OgFrfE5AFjBvjglBT7wXQYSG2GWOSquhK2GaQRcMIfAokLHmwdUxIDhZdiaAnbCsznvVsQq/TLmknOhmGNCCuFjiLiCghnAbMOlU32ox+9iYL049LTOvcspHiqmn4Q1bEZaMLEXidXxJygWTaexcPe3OQsNVIp1CHnSIyRkPUI5j38fCZuUMF5x6Jp",
-  "size": 10173555,
-  "released": "2026-12-24T15:20:33Z",
+  "version": "0.9.47.419",
+  "file": "test/releases/pls-0.9.47.419.zip",
+  "sha256": "d7f2ce4d0a875ad6526cc8a3c873b6deab2f22286e476885aeec641249794649",
+  "signature": "Quis8AdsydqOnokFaNZ0hMpqfpFrVwKN/85H8afQikAgtqEkkpBSqcctY3Waigny/QmMgTOLqIcYMMye8aHw7GKDqMu3FM0tcOKpfOCnuovCYs6A1hlRUQNBHXymVd5hzTMDXRHkp1BDm9Jo3euGZwVsRt5uP7mg+f4ZqGly48AzN6QpVd3cbC3Uwv0gf0IIgiMAu/+zbpatcq1y7vqM3ymKIlImiz2N1aLLnCbvcyIMEfNezoIOfhIdQpIccKPb+PJ+p38cJOD6BE/eV4CuFuZLLE1vjmvLMGCIdG+oDzNjLsaNAfQrGJN6wwn5rH2NbWfkjESumaR44rtXnyzkrclw0++JdFNB/VSEUBn2MoQM/EoxKgXUn0AYFA1vEr59UZVNUUBO1oY87zY2ureKyV+w0FlfNtaB96X0k8elKaZ9hJTPvuCwXLdc3z4aZi1y6qIuzlzvm2PaFom+Yraeu3U6+U87yqkdB8xN9TV2uAlAe8HZzMlB9GRJN1VaZsPw",
+  "size": 10174993,
+  "released": "2026-12-24T15:32:26Z",
   "notes": [
-    "#682 ASAN İmza: ikinci ad, donan üç nöqtə, vahid təsdiq pəncərəsi"
+    "#681 Modul rəngi: yaşıl qalan düymə, seçim və pəncərələr modulun rəngində"
   ],
-  "notes_signature": "gaVTG/iE1dgzKsQvP226c5Ahw6V8/eIRQCp47s4lzr9MbAXjovAvP2XC9lVz+CkVnDZQf0K1gsojmGh2GWdTkqvN4v11KXWsqox+apCVybV9APiW9D29XnSsg2C5aa50DDygH9WxTHeE5W8F026ETa7/o3wUPnq+qfNqOdk9YrdYz+O622brcHN0jrNIAZ+Jl8Mt/4ACttRC4yJXE4ZFQJCr3SMQm93hYgA/mDYRL1xMkndACk9PhDW+ndI0KrFgZgEHiJE+WtvmSx1sn3iVADifoX6ED6bOKkCuOoREWiA/5qtsYu0wMBbSnV3k0pUsXt8IuwL/v2Epn3nSy0TC8HPFFS9l2tw2ztYgIjkkmyg9ZXFt/nDp4K8uuKL0GFN6IgYE8fDloa6D/cQysbio7MiDH836FYJuvXR04/22BmT+CYEzl3XnsQ/Vkt+lAQwxLnWZ5aZUF572zyWgjobbRZqUxd8qV0JztznOefPW1l4aZPpFCsRV6rFy9rOSUERN"
+  "notes_signature": "cJ8J7Or7N7zD+gTcrtXbcA+ya0s/mHAyG2j6zqchmqEGnOYg8FSWFTHL6uKl5gf17ReJRAumezVaqAzRGsUPfNlpQjtsLVbLfcpwSD/FmVWy76REBvc1ucoe/f837t/XICPYz/Gd4GEC8vn/O1D9M5JjUUeL5LUTbGm4iJZGnv5pS60a7pBJGBo45S6cSRtaY78QJ0OGY0M9EF/9plVw3QObD8LsuM7Wrd9Eu7JucV4tEGQ6OkiQxj0RLp22u0mmGugaBjaY+4toCxcAzVeWgmAGzMBX3Ytti0sTsoZYPb8+FDAco/9mQF3WKtdkNi+MyUax+zDOQsjt8Ws8bR+mM9DPafZ5v8oxKZjmfXOU4rkfgbiodDw0WoZEoOIEsoM+WfzOoRh1SNILR2QrLdJkW+QhyqDYvMcLQTOl0X+YaktP8+EeFtYO5mJOi3kGqaQ7tQkwPpRklPYvByqxrbby1Vzg6XtIbTxJxeq+SEhJSx6qbaZLBZBsjiwnxEfhS4Qw"
 }
