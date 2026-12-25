@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.449",
+  "file": "test/releases/pls-0.9.47.449.zip",
+  "sha256": "2b54d9aa809f6ba1cf3988ccd1d2a0b8e1245ae0efce4b4e2594117d34ce7e51",
+  "signature": "Y9Cna5mDwOVo/5KpG/MSHDfQu41yYAwEzT0SH1hOus1d5+ee9BX5xRH6q+3fbRsKhRHQeDmBzdanLN1CdSt+hx5XU4xEOu+s1ElVdxlc0NP1chUheIVFdUStr/hgRsrJ9a5WDtE1vw6l3xYBwikv7w+PUwON8Vg78U+eiLJ4zCKOF9rrxtMZRV9/8fayg6/C8aEAxxdeVpZXlzEydaYRQcWylgAFLYWlFPHpmKHZBY/8BvAiFmg768l2eGwk8G4vnSmoSxtNhnwbAQBhSddF23DwqfPbNZPhMi+aHTaKV3WTEgijh8Ync3TSoExIWbtFjhj88Dt8CgzAJDl7sbH+XOAkqyr/SpSV4OdBSCJeuCib0C1d1HnjPQSwscgeuW2drverVW82fny9RtuKMVzr6C346nMMH4YfcAihKXKU3nMo53xcAyVKM1KVg28jHzQkUrROPsaT+1KMKIwH4DRBnrkPjCXIzoBkPnYy6j7fqi42DdRsv+ql7PAMRg1mKX05",
+  "size": 10614268,
+  "released": "2026-12-25T18:28:26Z",
+  "notes": [
+    "#716 e-Customs girişi: portalın keçici E1 xətası"
+  ],
+  "notes_signature": "DywqvnI1nndMar9Vg9J2CWCv1B6sMECXSQCStdD1tnUdSazezWFgie1qe6ymyF1gVVuKbay6d9OWZSEhElH7RP+ItBypeHcuDKb3DQOmW8TROR0Z6h1AvWbp5IFguKoK68PH/EFrredcUTcRM18m5psForKnRlBP8ct/VTBNXGHrFTi+RhcmIHAUnNStFTgD8rHkwKbjJM5k2tqBymwbqqQNCRMaoi9tP6SQTCRKlBilyOQRpBUP07ujdWOsN7hzKmJpC0zmEd+kt/D77/3Sn6AQFmm49AszfLUjrXKyI0z9+H/VqmBqkjsngtuJUi0HqmWafu32LvUOFAE5NmHokX9HT2lkvMD3lCYpDcCSr/DwJJC5GPlpk7euuJWfN3V+ViIHEiH60P2yZwJKpX+/Un196ksYiTRHWEM1aknXdJ9U3zrSmkhvKRvF8utxD51PqUSC5GiZEoYv8aKMc3Phoy3xeUqNNNsMo/xMAUjpN2S90MECuJ7/g7vwWUHqrxRV"
+}
