@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.441",
-  "file": "test/releases/pls-0.9.47.441.zip",
-  "sha256": "dbabee06fbfefc0104bedd0f33f91e2d90f1d94aaeade21f8f0eb2cac798a511",
-  "signature": "mwDHoeA2mvBOyqvw3A/Il5hqy3fBhRMHt/MmfCdMFcaAFXakhm3fr96qVN+TWCS95L8Fe4Ticj1T3f6fRz6H+J8htQa8O+WC+V6ndMNDKVIZkg5EkEDDOgszyYrLsuSIxPovqqeIwP7qEcCaf2lv85IqFFLqfVl2VoVIUKmFiIYydMajRLy4EqnbfYYCY8OwxsZMamzNiCzqjlY2D9VEdrtQrQNcO2DWiCPONcafhoGEZCTOfIPxTlN0sfkrIzLim0+zgmFO5E3hCTTzRpjixd15J/Z31TLpX1qZT9lJVXmABjKfcah/VFQ5WcbLYLxTJI7A6OrLFUVRtIS+CWBzJJmGcg0v5PxgVs4qnpaGhokTDKGhuK7NzPThdVAPoS3hPCRxE3XJpA84tvYtc8hP5VO0fOzy87Fa3P1hToo2NatRVQNtov3aRnj2ai6XB0q/DVbTEOMWsGU+6JbNe5ug61Zta2XesQ/EF1aF9DYrJufegT0O077/ntOV+7y7vL+9",
-  "size": 10475008,
-  "released": "2026-12-25T11:52:50Z",
+  "version": "0.9.47.442",
+  "file": "test/releases/pls-0.9.47.442.zip",
+  "sha256": "1a9509e1ad5951a435ed5761e4468be4cdc7bad57d7fbd258f9002b6676cab26",
+  "signature": "IBktxMozs6TlBvbrag5l+KJvhZaTnPQWWtiZYLm4KetyaTsPUx6h3R/KH6GcGVAkhEN2VPUY/Ng2eqiTKTc2ttn+yVMJQU2okhRgua1SeGClJKKTnoFiyud3D6ZeDoUAHlx7vS9Ec27VQGL8V4C16O4vSfvsq2hZP2K8a4Ad3cqpGWst5qi7O3hMaWPhwD358XX6O1LvzRR6EDe3ZYJR9W7afi4M6QoZfyg4FhMswwN2e3JpqiC4Sfd54Asbw2INUOdRrueUeWX26nuv29PL62JplXXAY6Q/W6d+W4RgizHaU05vpfck/ZHwTAG6IWZ/4SSjpypY31qe6HKDGYY7tCgD4M7SrO//2oCmdDhrFSxWSREIaoqtJA5dF9yXqakwVbmNtfsSCYMBcjxaCxJQqyEsBFopOjBZyjeAlMo3UpIzmp+mZDBdSpTHySFYRmXMdAiNuwwe89ByN2Eqs0yY88/p9vdxbuRK3uqyhDStCp4ihqSMRgbkxoOevAnjk074",
+  "size": 10475175,
+  "released": "2026-12-25T13:09:46Z",
   "notes": [
-    "#707 Bank: bölmələr maketdəki kimi, köhnə bölmələr menyudan çıxarılıb (Q-237)"
+    "#708 Hava: MET Norway şərtlərinə uyğun sorğu vaxtları və lisenziya keçidi (Q-233)"
   ],
-  "notes_signature": "lVCinemdKOialdE3aTEHt//wipnXyI+MBJFMwr773eyYeFqlLEVd4AXeYcohb9jf/iieg46VyP5ixy2druZQkVXhRhbDtd7zGDYw5+PsjSiyD+XuUM8tv/rnEEi2oihsjNZPignR41jbgkFcC0Vu01OboExNLcitPTqAezMD+QNRRCtui0jK9cMobAtUniXxc5/dbTEfGJkAOLmo60aujPFMcTn0gArqEDqqpGzOTKl9thHgpyPTR48UmeuqJxbYM8J9kt+6ZOi9thUZr1DUVXxp+4zQtfjGrw3+Ruol93cW54qNHaNzwYewKmkrRXgMp86RBS8Tz5/qP1hZxqEDyr7PohNQz6FuFU8aRfCIGowqUYkIGg608tFG4M1l2qUJ3ksFpOG/4Xmz0S+k+JC69NDKLyckvQQtxvP/zo8UOfiZ/vPHEat/5R2vBNtmeqqFJDeAup7YuXsgdZCeNTPDJ5uSrfnF/OUMnqqGL8CT3MKdYE+Z7mAPvQuhEqQrSFLn"
+  "notes_signature": "xoFONdK6xjxv4nv+Q8DU+GSdRtj4aDbysFgEKFF4xUlUGetp5FFH21lh7wbVKPdVM85T/JRvdVQQBpRfVurj+qWw5coybVQOmielTrNrOQvvdH9WQvC+f6BVZC1yjqp+Crn3TtaKHTyKjGENDMD/zEYpP/aqMY61w9o2NhqMxDNsq22VJ2dH6zQc1Tre+mqwqYlGnq+sA0FK0J8kg1kpEqdcIP6efXhkZuTmLRSir4a98iLOjS6faLSo758yoUtEk/93tZXniN3eOkLxwsz0qxUgyuzQuCeyfZ/CJR9gtzSz9/Oz326d/Is1vAHvbiu9+jB3pR+j3pjVwi4H+sk2zcxwdgc8zTcGyXu/WF9p4R/qZ/6jA1wltXi+7Xi25Kw3r4AFGucFjLnAPNhzaXP0VJ+W5665zqIgox/l/0fQzF1m7VZUEgUD8rzY520hLI8W94TKaSTw1WjgMHR0YDU/y9K0CWXQhHDffuQSpMfff7rmWIfSZ4cUQkIHN3kOqDXn"
 }
