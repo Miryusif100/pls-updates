@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.430",
+  "file": "test/releases/pls-0.9.47.430.zip",
+  "sha256": "472cb6eb6c9a9cce0349055cb67597f23a02f4cd461305e96efa76fc676bf8c7",
+  "signature": "qQ/vhttRx8zMS4DpH5Pd5gObcRShoDAzvk8Oc5iNzKCXY+BsbaYtNTE0VPinYI+3CdjG9MnN0UWN2tGnZZmnaeqAuRfM5UZTCrzCxgtbuShJnGgv6A79S/Fx7k5Ag36bZCBsnSC3QRM74Q7RKPZKJU/9SpRVcpNbhifcIHKzhwyPnv8KW6N+6oqxtfQYFmkpIVT8jNgoVSxWZX6Efq32ZW+VV/+E4Ln3h2AG/e3dZJ3jcRGUxGne2vCElJoN4kve7zqgsDRka4u6elSqpuC1HDws/hhQlwIMI13tej4NIOw/bNi6lcSS4uSTFXZ+mE4n0Cpt37bKdkg/c7028xPhYKJivyNhuKeg7cHyIT9pve8dmoIY7a2UTADfjyB5199DbL+uUx+o9s5fyMBmQte/usjmCLXQjGEkPMetVdCpXXto13Qd3u9Dl6RjkV0puz2RjEFdtGNHdU4J8ZQXAdr0TFuQIYPOzpKnWsaGYdfa0VXBFW5ZDgM3iHDw4MG3pRXQ",
+  "size": 10210273,
+  "released": "2026-12-25T05:11:55Z",
+  "notes": [
+    "#695 ASAN İmza girişinin animasiyası: Vergi, Gömrük, İnsan resursları"
+  ],
+  "notes_signature": "I00d/oNx1CZVFlVnc9Psz4w/t3yQw59ttF7uRQe3cEpONP0OzzFTGsVVZQHN7QLL/2PiCCk5ImW49n5/BxuZk/y3cOeOQjuIpwR+T5HfWUoAenThCt30hC/Dc+L8n0154SZeGopZSQnzPfHcMOsjBPKiCr2NOgWarcBQXWZBiWCI0NfPrMk7jTyfX9zCtFMHXmgavVSr0ZvXJEbU4dRn/r/QonSeNZ6ArpT10vWMUCK7nP8/u5N10jyCpJbXkIjo/0bR8qlpFZr/rGE0p9Bw0hRD+DW5O/mzLUscoDEwLMPtx0XjFsBG4EAeC9kvDCsE3b/9BJMZnQxcQ+iIZGbZSky5e9EdfKsb0Gwwqe/wEFXp389TNS5XaLl57GEc4oyobygMKNS7L6QPUBunsabXHSCE4bn6Eu+Kf1vQMPu83XmfwoGGicD/FWophUV8WviyTYuUTAqKC1Dt0l0a97BfkqeHBwrbrBtNhwoBymHR+tvnFtSIVrSb8rx6Q9UDltzx"
+}
