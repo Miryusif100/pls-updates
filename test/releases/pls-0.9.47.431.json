@@ -1,0 +1,13 @@
+{
+  "version": "0.9.47.431",
+  "file": "test/releases/pls-0.9.47.431.zip",
+  "sha256": "6fac658ffed61f8a115b8dbced5ec70d337dc01974f4954cfed705b401066950",
+  "signature": "CtOrJMo/yFB/U3m22HPd3isj1x3UImW6ECWLaJNncp259CoQp5gfAVqKuOPJC4ZYJvs/iOtiKbNxcafDTptK0PgmTbMAEiJb4+qbnIpaodFG8aAWj3mafZ5e83T31KmolQ1lEExGBeRqizn7mSdS0BBduxQRtXG9ubqVLMmBhIGGU0/n5sfOVBeCXFaynr2zlDilKOViM7MuUOGPI0wPTYwVWb+brIza31yw+uLHJiPT7l2J5cSJVfUdVzae1ulYsn5RJbKQi+gFLzrEK38DCIk5zf5o46PeYNjYyB47MIUutsWHSluRdPPzqlyFDX/l51FHO3khH75P+RODAHPN9qhMtpQBg7fba/JvXEclf4qrYMDBKPhv0YgxYN6Ii7zBKBw8WrN9ROSn4AEeh65azW9vHe8DGY/zdq5x0OYHDM8H+NppakNRzqrz4Xysj+O2bV/C3JaYSM5mfExV2JVZx51PLJwcEbcxl3GIQUc+Pyc1Q6AQDoKwEzGzeD0TaXKk",
+  "size": 10213116,
+  "released": "2026-12-25T05:17:06Z",
+  "notes": [
+    "#699 Avto-birləşdirmə: komek.ts və sənədlər növbədəki PR-ları dayandırmasın",
+    "#696 Vergi modulunun tam auditi: 13 qrup səhv düzəlişi"
+  ],
+  "notes_signature": "UhWPDQ+v4TXTE4667vIN4ia3xPCiYOQSMgP39MXqzQpOq08C5JMlM/SzS+sSAHuwCkn6DaKnOl6ef/hG/vPUjbVLYhapWVqBq5V3O1B44T57e3UbeZsK8JOfKFBehfWfPifPrJ9SLZkYUCZSdxpUbf9j2WEY4S9AQzQksl7xCy16nzE4qjD+F9fe4DP9qbB3jWnAR+BuvIPjDqsXTMjDRvHip3utl1DyExt9Lw/0TbArmnCEIrD1Aa8+MEK9Nvw+s723CVpMvzVUfEUQbd+pN1wRWu5PJ7xAgG9tU6PC3Y5N26at5JLBm+ts5VoPfwZSSOI4OrkMNBZXFgIH9XOB4/GQIBGCTMDpAoHmujypy+zmLJylPK6pdhXYHXjHOL7kR7Am86ikQOYaK0q1qqBfUPsZtxoRa1kEuif6jFMuJcsvnFy6w1LqJM8aBFCISjny2N4PiMxh7reMWgj2SIprh01IwZQ08iXx9J2SuVFTNE+k5mlK5w1XOh476/pZmwmj"
+}
