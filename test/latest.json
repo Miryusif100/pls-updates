@@ -1,12 +1,13 @@
 {
-  "version": "0.9.47.442",
-  "file": "test/releases/pls-0.9.47.442.zip",
-  "sha256": "1a9509e1ad5951a435ed5761e4468be4cdc7bad57d7fbd258f9002b6676cab26",
-  "signature": "IBktxMozs6TlBvbrag5l+KJvhZaTnPQWWtiZYLm4KetyaTsPUx6h3R/KH6GcGVAkhEN2VPUY/Ng2eqiTKTc2ttn+yVMJQU2okhRgua1SeGClJKKTnoFiyud3D6ZeDoUAHlx7vS9Ec27VQGL8V4C16O4vSfvsq2hZP2K8a4Ad3cqpGWst5qi7O3hMaWPhwD358XX6O1LvzRR6EDe3ZYJR9W7afi4M6QoZfyg4FhMswwN2e3JpqiC4Sfd54Asbw2INUOdRrueUeWX26nuv29PL62JplXXAY6Q/W6d+W4RgizHaU05vpfck/ZHwTAG6IWZ/4SSjpypY31qe6HKDGYY7tCgD4M7SrO//2oCmdDhrFSxWSREIaoqtJA5dF9yXqakwVbmNtfsSCYMBcjxaCxJQqyEsBFopOjBZyjeAlMo3UpIzmp+mZDBdSpTHySFYRmXMdAiNuwwe89ByN2Eqs0yY88/p9vdxbuRK3uqyhDStCp4ihqSMRgbkxoOevAnjk074",
-  "size": 10475175,
-  "released": "2026-12-25T13:09:46Z",
+  "version": "0.9.47.443",
+  "file": "test/releases/pls-0.9.47.443.zip",
+  "sha256": "b28db0c296f95cb30838551efa4c1873c24a0438d541c713afd5ed518013aecc",
+  "signature": "AGxVP8n7djy9mpoM6nuquu0pfbG1g6WFHRnVzPnSzhUwu8nSx1aaUnTRO9dofdIDtSUo7GghICP4704ZUKi15uavD5X+IoF2ZCv9c+Vx40+PWB29uRu2pGZrqVe/7cPsX70tA7lxoiHIQs1pUF+Ooplk4XdQsU0w2XA+6QsoUQ9BPuDaP0jxITdldDd89qo/GsQh/hnP/r3mtIl1Pqp1K0zU2QVPpcYZmHGX7bLRJQTVC8Fv22Vp5gGIBJk335f4LyUihV1rogojyGzWWIFN1gDV1+EsS/eHwLA2fl/zb6TjjdEHFxZ9xW3LV9mMn/NyzDkFWHbXRZ9yI7kvWeJQ1gDMG0Fs34H99ZXlZfCi+RwhjlBl1GYoPxEasUul0jQ+jEFGsHDermdjW+ZiTXeOZhVUPrTeYgYQq2zmTvk/e5crUgjoEen9qN7FzvXBKL2a0w6MBdZyq3R5jxxwoBNFVmjLMJp5gJfC2P5OA5EzM8BQYxFoZqRhAHI4caFdwY84",
+  "size": 10473641,
+  "released": "2026-12-25T13:53:16Z",
   "notes": [
-    "#708 Hava: MET Norway şərtlərinə uyğun sorğu vaxtları və lisenziya keçidi (Q-233)"
+    "#709 Əsas icmal: hava, məzənnə, xəritə və qeyd pəncərələri maketlə eyni",
+    "#710 Giriş kartının altındakı artıq boşluq və oxşar düzülüş xətaları"
   ],
-  "notes_signature": "xoFONdK6xjxv4nv+Q8DU+GSdRtj4aDbysFgEKFF4xUlUGetp5FFH21lh7wbVKPdVM85T/JRvdVQQBpRfVurj+qWw5coybVQOmielTrNrOQvvdH9WQvC+f6BVZC1yjqp+Crn3TtaKHTyKjGENDMD/zEYpP/aqMY61w9o2NhqMxDNsq22VJ2dH6zQc1Tre+mqwqYlGnq+sA0FK0J8kg1kpEqdcIP6efXhkZuTmLRSir4a98iLOjS6faLSo758yoUtEk/93tZXniN3eOkLxwsz0qxUgyuzQuCeyfZ/CJR9gtzSz9/Oz326d/Is1vAHvbiu9+jB3pR+j3pjVwi4H+sk2zcxwdgc8zTcGyXu/WF9p4R/qZ/6jA1wltXi+7Xi25Kw3r4AFGucFjLnAPNhzaXP0VJ+W5665zqIgox/l/0fQzF1m7VZUEgUD8rzY520hLI8W94TKaSTw1WjgMHR0YDU/y9K0CWXQhHDffuQSpMfff7rmWIfSZ4cUQkIHN3kOqDXn"
+  "notes_signature": "cHsLFoM4ZszxEMX20dH3uuIt5CLPyGpS28pTYnFABrgSJpD/9rzpg+XMZkdSTS/d8xeBTi/wQiVYsCwURQW3PW/KdHxe1vPVH/uRvcxPFnhHXHyLtx18Fpypi8f08hGAFMW/i4UnB4d6ahy5jhWai/bjscZUQSpatTr4/pyMhp5XZckEvNwdiqJsdsvNTXttIIzlvPyIPqj9PDijMMMU8tvGd5AOlMDF0T3T/TK/75HJssjLDI72bM3TG5qd+LHZCsAVHYwmt6n82bm85gtWizIkxn8BL/jbnLt3aeR7xRidjJ8Zr4a0YZ6VMNV4vJMOTfjX4o6RVetNd7yVyUpNxaAFrEeZUu0lcHN1WutaRFDTFA7OsKJmjmFxd4RS9RXzLRIicrwWYCsMdviAX7dt0nSbKYx2ixF+zgdl1pMRLgnuA4ViuU5MXoq8mqk5PtmaKaAxbiTXqGXZTBpAlu8h6TjmvSVI1oQnMOydkhvOiFjycMPIo4juDpQVkKb/jKBd"
 }

@@ -1,0 +1,13 @@
+{
+  "version": "0.9.47.443",
+  "file": "test/releases/pls-0.9.47.443.zip",
+  "sha256": "b28db0c296f95cb30838551efa4c1873c24a0438d541c713afd5ed518013aecc",
+  "signature": "AGxVP8n7djy9mpoM6nuquu0pfbG1g6WFHRnVzPnSzhUwu8nSx1aaUnTRO9dofdIDtSUo7GghICP4704ZUKi15uavD5X+IoF2ZCv9c+Vx40+PWB29uRu2pGZrqVe/7cPsX70tA7lxoiHIQs1pUF+Ooplk4XdQsU0w2XA+6QsoUQ9BPuDaP0jxITdldDd89qo/GsQh/hnP/r3mtIl1Pqp1K0zU2QVPpcYZmHGX7bLRJQTVC8Fv22Vp5gGIBJk335f4LyUihV1rogojyGzWWIFN1gDV1+EsS/eHwLA2fl/zb6TjjdEHFxZ9xW3LV9mMn/NyzDkFWHbXRZ9yI7kvWeJQ1gDMG0Fs34H99ZXlZfCi+RwhjlBl1GYoPxEasUul0jQ+jEFGsHDermdjW+ZiTXeOZhVUPrTeYgYQq2zmTvk/e5crUgjoEen9qN7FzvXBKL2a0w6MBdZyq3R5jxxwoBNFVmjLMJp5gJfC2P5OA5EzM8BQYxFoZqRhAHI4caFdwY84",
+  "size": 10473641,
+  "released": "2026-12-25T13:53:16Z",
+  "notes": [
+    "#709 Əsas icmal: hava, məzənnə, xəritə və qeyd pəncərələri maketlə eyni",
+    "#710 Giriş kartının altındakı artıq boşluq və oxşar düzülüş xətaları"
+  ],
+  "notes_signature": "cHsLFoM4ZszxEMX20dH3uuIt5CLPyGpS28pTYnFABrgSJpD/9rzpg+XMZkdSTS/d8xeBTi/wQiVYsCwURQW3PW/KdHxe1vPVH/uRvcxPFnhHXHyLtx18Fpypi8f08hGAFMW/i4UnB4d6ahy5jhWai/bjscZUQSpatTr4/pyMhp5XZckEvNwdiqJsdsvNTXttIIzlvPyIPqj9PDijMMMU8tvGd5AOlMDF0T3T/TK/75HJssjLDI72bM3TG5qd+LHZCsAVHYwmt6n82bm85gtWizIkxn8BL/jbnLt3aeR7xRidjJ8Zr4a0YZ6VMNV4vJMOTfjX4o6RVetNd7yVyUpNxaAFrEeZUu0lcHN1WutaRFDTFA7OsKJmjmFxd4RS9RXzLRIicrwWYCsMdviAX7dt0nSbKYx2ixF+zgdl1pMRLgnuA4ViuU5MXoq8mqk5PtmaKaAxbiTXqGXZTBpAlu8h6TjmvSVI1oQnMOydkhvOiFjycMPIo4juDpQVkKb/jKBd"
+}
