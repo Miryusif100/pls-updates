@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.457",
+  "file": "test/releases/pls-0.9.47.457.zip",
+  "sha256": "8ee0f918ba8edee17414671ce38b7ad9bf8371a69b0d5d7b6bdfa97fcfbae8fa",
+  "signature": "PB7CNP7FYusWuNvyhfrte2e/yO6r3thirDHyfcBwnC0as0oQnkwaIWWH2o/efuGXa6K/bv/wk9TTKxcyy87Q2U8VGJT2T0QW1wdETi+psWQnIbva2epaBbVQMCpTUXxyvzawEIJajkJ9ACBEKZlJJ08d+hbUXL8usmmwdOVJfmXjDhl8F7kaOZS2SpONWoqLkqZ/sdwHy3ESVjq3rDxD2+NzJI5e4Jwx7/2brvxW7nQ273rx+XA9qsPKkavMOu0cv3QcpydCQbT1IPHsu8CwOB74f+jXIL/MfVB/PdQtAZnGbD1VuZ5IWqzU06h93pDk86HCOHLDzKuGW6gBZ6OXtmTFv2qJWqkScoQmpbQJgb+IIm/KcCHJFiIODLzMGUXn15629ywXrBec0B6aDsGOkDuZkxJgd0IIoEA528zoO47fr5yGZf4lRhaaw8Orb34SGxBZq80szi4obcxhxIlmvb9LAgKLRsOXSJPGS68qwvfk9TCStxQtGjJtd4GheG1c",
+  "size": 10562229,
+  "released": "2026-12-26T18:16:00Z",
+  "notes": [
+    "#724 Gömrük İcmalı: gömrük və invoys dəyəri, yığcam bildirişlər, ölkələr siyahısı"
+  ],
+  "notes_signature": "RebBEzqTr2TLX9OI5M5Zq9xc+AhiLLqlFBJ0uZc8ri8lSo9iG2pWkwvKadARfkVyuKa08eCKeMcHDyrpSfvsGI3Ry8tTrJW1EvnOJcMafw/l9up+o6l+Y4rJnqpZ9U3pf0uDGB5csf3nyR2nwr8Vtsjx9Mv2DK7RR3ke9e6M5Z0JBc8BELXfYbTVC+MpSjsQzmeLXSQJ3c01CsOQljyWqkdOEWaDIB/jWZRHMNJRVZRNRENCFNcmqntV8li7reXlR6j/tQd/GLi1Y93lB3lI2GfU0jNVZkNLUBljBRINuWsOhdUCFV9YocDH76atPY7l9ZOaoDBGZ6MVyLFJOaYdw1Mpyfp8MbiJlArby50OmoDcfZUy2xOmGUPFacCQv7Zpr2uP+NjPrvgvhzr6dsf5pmz+uCBAFB3YWqUdFHab5fnjfHPobxrlDTnUpCb565q2n0ElWzybTXQ19rd6/j8FphEsFHF7P7kWTvWMNGnUSdO1Ht2Ib2AOUgCF81f/zV1H"
+}
