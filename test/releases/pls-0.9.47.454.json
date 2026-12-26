@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.454",
+  "file": "test/releases/pls-0.9.47.454.zip",
+  "sha256": "3229baa34b972f7ea34e4d1267636c63459d7decee769ac26836a970a8ce1870",
+  "signature": "XtLV94a/esuhI+so7fzUuFHVr9IEceGGg76iuhP4nTvZMvX3EXIVpWa/x/YriTXmhinNSw3vKEAKzyXSEiIfcWv/hYKyGo3tZwKplHgeRDJj41wNDiOXcbqKW4A10Il7lVFnqvXzQqbyZ4oa6sl0IVZUpU85AGp6dhHW+FG//njlI501alHncJIn7LHe0zcfb5KiFIELXEEYcURrYp2rWefQX9FZ/vIsp+ZaHvZWUJkGRVuVuhtjM3/Ua0qJVZYOtRZuCcELbxmH9HJFAtcLKTv8JmtW2nQB2+aYWgFHJudJcylB7ZaWShqhb0jntLLsIXBBrr1+zsKVvSyEY8K62MQNlXPnW1q9gMKP+6J6LXXqKM8p5KNbGiD9BNphq3xhNsEwg+XBM9of81d9zzbQkNWlW/SwfTrbLIkOy+w28yp5GhngPkHJx/8fZhn5qq6R2C9xgDabTCJUq9/nyC+z4Vup4OcO0mi4HY3EXIz6yGdT3mWY1ZeWDF6MhCLlkigP",
+  "size": 10560060,
+  "released": "2026-12-26T17:10:00Z",
+  "notes": [
+    "#721 Giriş animasiyası: kart yerindəcə açılır, qırılma yoxdur"
+  ],
+  "notes_signature": "cLa88Pj1iJUKnfi7PJn4HKvHaqSKP+YdR3xoY8Q8DiR0mNr861njGXepMWKVoLXx8RyWLRyxMqwIcw8gXsRibLNcHt75KkHa0tDPOWsNDyIvZETUW7Qkmvz4o5WdMiAfk8h/UG/AMjjnfBOker/3MDPwqHE30mrubsnIVh2E/AegfOmS8h44Mz2ODMCED0O8BHo36wQ3blGcWFzJNILWSDcOPP3cus7PUrjrkgR+bzq7ocExpmsd19ghTmlJgp3lEqV0hc1/UNp/5SoyUgBM8+Iv+Wm6tufSwgrFGWK3ZXUKZ+hRT2OqMqeEuyk0p2xmaxIgO6F+ui3l3q8BlSrWbJlutNTEJ9ZLx0wavoyroTPep1e2tJlclXQPfWq6RTwKm+WCeYZWpbVhTDa69YRiQoLmUijfSvIr9czH8LYvFUIi0DUVKwCsPufERQMQSZ8v5ifFOMEoAV9u0SEou27MSTrN+tH8e8PVcHOngiCNjtmPdwUkmm7ISsiNtw5eFEK3"
+}
