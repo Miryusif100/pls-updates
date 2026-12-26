@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.458",
+  "file": "test/releases/pls-0.9.47.458.zip",
+  "sha256": "25e111ef3e5ae64291705efb7a7e5424a58ddde6e52441129aa572ce9524a718",
+  "signature": "fHjSOMHew3QeZ0nhX/tXFNV0OaaMeNEb2MoMZMnLkxYtwaiauoHfA1NtbZDFv5ZP1uGWyr8e077HjZe0AE9Uhk3mIhQLX8gZg0TIbe7XvQ0pke4JdTwCL/coyyWZe5SQP5fwDratbV6sj+EFRQCrGCGYLTh1xlAr86avFYM6Q8FREjSvpPe1BinD11zT91Zqi9W7IcM7tsjh9D+imJoBieHc0efhOYs4wEpgEoMUsJzJfuF9R0U4gRLpwMnKoT9yGfdBVorDZ1rjCYhOGOxjgMrf4RS6kTRbWztX4IowzpQMgOqpwTNfrOug8LTKhJwpbdrZsgEK94hPh5PoLKFrWcoPKBYkOLLGTJItOr+pRV1eHImVB2mapNx0c8ygO8fL7lRR2HBIqFtVpXlAqZAoU/yqEP2iNrone0nb0A3Jp/hL44QdeLii/R5ZWSz3q3K2KvH3LQa/C+uudHsnK1oQ55ApbqZszDwwRVZm3XBLzFYxFK1y1BrA2qXIo4uUSu/F",
+  "size": 10565360,
+  "released": "2026-12-26T19:32:12Z",
+  "notes": [
+    "#725 Gömrük: statistik dəyər dollarla, ödənişlər portalla eyni, İcmal üçüncü rəy"
+  ],
+  "notes_signature": "mghyEh4lkwyRFHdsomrptrC5TxHo4HfIEux2ufHYKV1e02Y5hUS2v+3YNfTl8Xr5+HkM2ff2s8wgeKaTR52T8VZVn5NIGM+Q7YHJGgbrMXJGSFYTiIXnWrflLS2ToJDvN9neLI9a4ah5HJxWjzt4IHG/aGzSdTWMTcpSe27fE9P5Ol48Xyc2KDO7Q1QHvf96vKWi88Z9horDsJ5c3EwJMxp76IiZJbsE5Y9nRZCCwr/M5/ecZa3n8DfHZwZL2IM3aMLOBa5vqfsryMLKSGiCuqS1mxHLmQPrISf/MCwSFvc/mUywkKsnaXDEcOdM9zrxmdu+6+FHb5jftsFvlGwsTyaExlRJ3XKZqGLAJr5MigrrUc89WK/4eNDue/9+27jLYlDDU4irM9ecj2nnvqf2dU0CmEVgMdY/QZxEYr8UN6xlm7y1Nu+PYjumEr62CPgUVSdNX/R3hFzQuqZOAGX4qnyIuRU20OOlPndDIh2cdIKtOBoUVRifK505LiCYk2Yi"
+}
