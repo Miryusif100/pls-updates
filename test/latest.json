@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.467",
-  "file": "test/releases/pls-0.9.47.467.zip",
-  "sha256": "ab3dec4febc9c7cb6f4319d2a9f9a816c95686696ff371898ff96e07c7b041ee",
-  "signature": "R8x0wWW8OIhlO4c7/L17mzT/k8d6MuZgZGZ1IfGZPYlguw4rTg2a5z1+WoxWQ6libPq+wgE4ufDHGalaciP6Zc0gqmSIK8aF9JDqhfXanKi2y1hqROLiYV6sTDl0n1Sdctl3Svhtbs+un7nJOLjWHKQ231haPd2uEhDuAGhqzlGsEycSnSEvoaY4TuElJ1kMQVAMeT0QzmYCkQlluCi/AHtolPnkBHIYrK/SFKf6wK71hSjTSTqcRweSof5iRwDI/sasZUAsbHCr+SskzLg47feJS6eNtdFI0Ne6OyW8BOVMJR8V3dYP74Gcy5PGZByrJTduk0Z+JYKMBIDWQN9XJ/DvqdpKH45nKIhZ+Tp9kx4dcW9uUW9v6ri6uIqayAXg6Bij5ZVaolm0jfGIP0dxMiL9PNNp4+9QXewop1ItEwpPXrNrOrbaIk8ndflyL7MYTC42Vgz183nn5fh17XMPyfmdrKQtY+S4PCA1d6QUT906vGEcBa+xv+OLCHycdYQ4",
-  "size": 10603522,
-  "released": "2026-12-28T09:11:58Z",
+  "version": "0.9.47.468",
+  "file": "test/releases/pls-0.9.47.468.zip",
+  "sha256": "0ac1adff519a5126c199d0a6cd9298b81edbe78f2f2ff8c9bd2adf6da90ad017",
+  "signature": "DeRh3wK/rcbgk4vaZdPGN6kCyzoxnrCDi08wnrphx3RrhIG2gsWExp4i9sO1pIkzzthVV8kNoAr1CLm+rmu62iy0e2SUE3RIzHXgtlO5xRzQcebW9EAOw0eACnBFLXD7tMeYo0k3H0sKJ4DTPMUHtxr2528JHaLsedSgipKdDXuNSaV+MLYsc5OTKPXEkZUXY+xBySMwq/z3cG1Oj36ovYLu/xenx5X64dFHiQzN6r3RKzH/gmfZLY1avREDZSljxQbRjYozubmqdOrZjoaz8a3Tm2SHTzJwO08A+3RHy/kM8lL17Jm+yvmmHdMwiht0yFfhpDA/f9M6MmwrZU2wvjOse9uK3cVujWhMhmFkW4Y8YMxQvqpQkmj1aeYGT5iYbuMA0M+Lfd8uJVmyqr2gVUUOS+s87B0maGxRc1yyNUsHh6uV+Oa8PI7l5tKAAj7YeDPm3zgj2V+MCYbIRghKiVW/8LONaa+eezsc0r2XUoiZZh1x+whF/qu2nZx1mGKT",
+  "size": 10605856,
+  "released": "2026-12-28T10:31:02Z",
   "notes": [
-    "#734 Bank: rəsmi adlar e-taxes-dən, proqnoza vergi və əmək haqqı (Q-248)"
+    "#735 Bank › İcmal: müəssisə yalnız bankdan, çıxarış ay-ay (Q-249)"
   ],
-  "notes_signature": "BgoBr5rM8Ece9IK2jZno8Xg5gZ+SD4T2mF/+zdUQTeLFUlC0roVOnj+Ms7B7ymcsbFpP4G2nwohtVHneSb60xsEi7vdiLM6xE/uCcoql5oPLLBOKwX3cSG2rU+cgiibhBbtmR18/dEEN+DKMOyePs7VcG8LNvwjoS/tLSy9H0FUvkX8y8Jy24xK01IFTVNgYrdneKeFAWnXcRhBoKElFwVWfpRAqh/E/ILTMxFqfutwmvdb6oXJdxzTuhfESqrX49lZ2fhQ/exf4vYk7DJvVFRv0Vt5sTr9Qo5jlt7S79FAeYGZHMKCQlIrqQH6z6sJ5jTOSl8oJ5TJeEITiCkOOC+RzMI6xW/YzPXterCeSfhNsxYVzMmOoMpya6zfgD8cEpJ6gMYZERrMGHh2aJLGHTwbMaKgltioqGXQdqzeQkMVHl9dsJHMTGjnV73MHnQsgyjiAxzTalH7NqnVlJ1pkzSkK4uhquFfZei1lAQC4f1pWQdDAgW0KDX5ayi+WhMFu"
+  "notes_signature": "MVj3uYs0XXyITEbeu5LB3z+//BSCy6T0oBxfrqLKGCo45/VG9U/V7R0vk/4go2yJ8EotyenxicGqGaBPZ1PYpjqRT0U+DeyRm5vUW4EAgtlX7ieOJibiJCNCMQeZbbTaXE+RZaoYPO73uCeTsKt2F8vyqyI4Fv+HAE6+sxHoaotLgTVVawTwVh2e/W3P+P/75GxTA0DqGNw3IjXLEkof9s5HJPfwve+o+7UrhTfzzQ0k/hTRK0hHaZ6rI0RCgQERVn7GLIT0hHhkgefyJxZKLiW38LQ+kqyCqFozqn1H2pzaE7iz8edcusqOIKUxOk1A+JRBewNA9shdlBZneWP/bj2PONiw0l70ApySf1y4zecQFGSouKNDla2PsHsA6RT02ltDh9MUC7qBxraBpZ5KQmMw4P9jYwhouj7Uwg72bDBsKI3ZGFOlyhgp/Vvg8DjNfv8MAay8t4Azc1gzneGEq3dFw6z8A488Qif16nbrcBz2Rdjjgj7sxjN05H53AALY"
 }
