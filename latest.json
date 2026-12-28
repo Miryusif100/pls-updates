@@ -1,10 +1,10 @@
 {
-  "version": "0.9.47.460",
-  "file": "releases/pls-0.9.47.460.zip",
-  "sha256": "48877a4e246a34049a90ae6155cde72432dda8f9cd24899b3e6d711a2c859e6a",
-  "signature": "hXsHhbT8eWHPsTybFn4H1WYxQh/g9KSgpwDsCIK+opF64H+VNwaOhE3dN24Qiki820gyONbZJNezSZo8+gw5v7pIRj4IhSqIfR5oLYkbOnIpY9MRoWOUVyX4JGFkOz6EWbHWQhkmJ8Swc0K5VoG6lKR/hdBkmIFskoVpD968YeA+c/foMqSJrP8R98XsNZpcsVRPfTx1sbf5jY3A93CtNDRTqKR4ZDD/fi/u+0ffsCJJ7mJotIy/gEGW3gx8dRaAz2+r8idmxmT9N9Lt79NQCPXC+0F3jxEA8edJD6lOaYi/ftv61DW1TP+MOucqaJ1YXNpRGpTfLgJhTuDQKW33XXRQ5RzYRgR0HHbLIyFdNWpjLwA6CjMxckiHOXpPXboJcKXfNaXH9P0qHdyTtvzB3NF3TKkz7LJQddxQLqUhl8LUYDT81lHRLkIRZNo/3K7UFC3+A4u2PGcgd0JivTAXCt8B0A8tNzv50JTHSbEVuML2C0KgyzLXYigwvw2dzry9",
-  "size": 10592578,
-  "released": "2026-12-28T05:16:21Z",
+  "version": "0.9.47.468",
+  "file": "releases/pls-0.9.47.468.zip",
+  "sha256": "0ac1adff519a5126c199d0a6cd9298b81edbe78f2f2ff8c9bd2adf6da90ad017",
+  "signature": "DeRh3wK/rcbgk4vaZdPGN6kCyzoxnrCDi08wnrphx3RrhIG2gsWExp4i9sO1pIkzzthVV8kNoAr1CLm+rmu62iy0e2SUE3RIzHXgtlO5xRzQcebW9EAOw0eACnBFLXD7tMeYo0k3H0sKJ4DTPMUHtxr2528JHaLsedSgipKdDXuNSaV+MLYsc5OTKPXEkZUXY+xBySMwq/z3cG1Oj36ovYLu/xenx5X64dFHiQzN6r3RKzH/gmfZLY1avREDZSljxQbRjYozubmqdOrZjoaz8a3Tm2SHTzJwO08A+3RHy/kM8lL17Jm+yvmmHdMwiht0yFfhpDA/f9M6MmwrZU2wvjOse9uK3cVujWhMhmFkW4Y8YMxQvqpQkmj1aeYGT5iYbuMA0M+Lfd8uJVmyqr2gVUUOS+s87B0maGxRc1yyNUsHh6uV+Oa8PI7l5tKAAj7YeDPm3zgj2V+MCYbIRghKiVW/8LONaa+eezsc0r2XUoiZZh1x+whF/qu2nZx1mGKT",
+  "size": 10605856,
+  "released": "2026-12-28T11:22:09Z",
   "notes": [
     "Sənəd rəngləri: palitrada eyni rəngdə üç seçim (Xardal, Kəhrəba, Narıncı) fərqli tonlara ayrıldı, «Narıncı» → «Qızılı»",
     "«Təsdiq gözləyir» statusunun mətni daha oxunaqlıdır",
@@ -530,13 +530,14 @@
     "«Yeniləmə» düyməsi (başlıqda və Tənzimləmələrdə): basanda yeni versiya dərhal tətbiq olunur, alınmasa səbəbi yazılır",
     "Elektron qaimələr: müəssisə və ya sessiya dəyişəndən sonra «Göndərilənlər» əvəzinə gələn qaimələrin görünməsi düzəldi; menyudakı keçid həmişə işləyir",
     "Normativlər: minimum aylıq əməkhaqqı 01.01.2027-dən 500 ₼; 2027 qeyri-iş günləri rəsmi istehsalat təqvimi ilə təsdiqləndi",
-    "İnsan resursları, Bank, Gömrük, ASAN İmza, AYNA və Hesabatlar: «Keçid et», «Yenilə», «Portaldan yüklə», seçilmiş sətir və digər yaşıl qalan elementlər modulun öz rəngindədir"
+    "İnsan resursları, Bank, Gömrük, ASAN İmza, AYNA və Hesabatlar: «Keçid et», «Yenilə», «Portaldan yüklə», seçilmiş sətir və digər yaşıl qalan elementlər modulun öz rəngindədir",
+    "Gömrük: portal gec cavab verəndə giriş dayanmır, telefonda təsdiqdən sonra PLS cavabı özü gözləyir; bir xidmətə səlahiyyət olmayanda sessiya bağlanmır"
   ],
-  "stable_signature": "kHGLQLzYE79koSgEEtHs/YwieV7wtbzohXbOVPSEx570hogQPmPy6K/uWGFSuu0aXED9whPjYphEX8ig5V0AlesCYNIFEHHDF4lw+Zctpze7dpKsOdLaaO+QqWhtSTqVixPztEcQptG5ox1kvhYjysEJBxk9qpzcaasIcr3rb8N3fjIpG6oOkUqPfBoxqVZk3+eN+VYJetIYJlNDJSdZ8BfmMyBjY0tmQnECv0l1mbAO/WIL1bJxeDjbhFZRpHCvchh6EuhtM4buchdDRvYik5AFtRInSOw5A25KdsgYlSX1FXNfNEjKv22kuKmUi8lddu/rP7g7fsTB6apxzIqjthkug+GpHY1LzJGxt7y6qHfhROjjAu91CiewFIL/w8qecXKeALt6SGvFy/6XOawec1aibgSUl5gAKVX3pNQ3tyggyZmZWmdHMH3MwY4Egq4l+P2fCeG+c+DVsyaQIYBHe766iRxz1eFiDBqGxsYw/oMgUWg/cKXl0UZqZPW9NQm1",
-  "stable_key_signature": "Jt9G9JyT6xNSj3+v7bSqFH3nZabJ7fNFCLRExuGAlTKJqRcK8P+3ih5z8XqRBwxe8VNuo71ay4bQM2STu2c7gu2CwkHykeP3wIiJwubiyYKwzbrUnwUyIgUDJW7xUqdr9RXGdL45423Xh/XnS9aS+m02q6bzzhfzZZDFMUWUCy9/ky2Cgbvw5AArPNoPGRMkwx4fl9H14ABxaP9OJyAuCE/xl3HhSP7sYjPCR+FRr4KUj9cwmL/w8Rafp9+b7HQOcY+KpAGTshPkmSbCOLnjvTKoA4JJrzYFvTl9L6SvC9BUIluiRzeDlVF1Zvl3lX+dfmghdm1QIy1AhKLSkoT8C7HYInS4SfbB8+nqR/giWcG/5+oZc0W94poA7XZ3OBz9yOsegkafsptWn/QNKVrijAJH8N24ji22Y1uiDSCUEgJKBay1iJ4jr+RhTugqh173LZrtDc9i4i8N1BLSMrIPVBgP5w6o3h0rbZI1FVwv7/yLhiKq68hfPkbEzLJaUGsf",
+  "stable_signature": "hvB011hpEszhJP0R8r1QfQPBHRUHqk343B0/DuAmUWpZheaO3CzTTuT11QH4/sCfeB+Et9h6AGd0etZvG55Lm5JYOt3fNfl1IGXzsDYnVmviF5ug7d66+rNbLN2yr6EkJrEG08tNjGmH6kqXHwbU3PvpsdE7hkAcjYtIgwgPG1cRXUtLFHeyTSVVjKBOsXkNLuN8qUICPE8UMOgH8ecNY/OGkyxBoyi3VaYCuAVG7pbWcLSh8EpNBN/T3Fo8UVS4MlGAsVwzbB9N8HPWPc5ZTCt0l+Hd1lmdc1F4kcU1COYSHUFORJRvX9BkcpMp94it2AMF5GD39farkMonnqdD0Q0dPlWTz+Oo2b6EreQD9UlSESQVh09A7PBDWgfVBEJmc0sq0fkOfo8Uv/KYE1JlT29w+8FGcYAgG09QS/WsWGAft+jInzEcQhRD7pkSK4BFUV79kYi1hwE0kj7i92OSGAZhCThARK7y1f3236UZbLOOny3K1wZHTlMsc50j4RC4",
+  "stable_key_signature": "m4Mhea0D+x+pN39rAa5mrywd1tTxC0d7w4qI+UEpXm3+aLuHAm813cjbMj6fUnB50PWUY3+rqUQw90JmwfHv4Y7bp3GtODTKB+pGkE4Rxg43vszH5vpFGZ7aaIhwzs4DeEp+7xFU9h9EQ6AXj4E6rBGiy1y/EOImqPF3+X5HJw9uw9UXo7pjY7R4KyfuhC8dTykJQvSqiwaTE1RoL/kR0F/jAH6KLOLJQgFO/DnyXtejxeQ4XhWacpNu7qB6TKpg8jWETKPo+waVw+Qh6RM2DJRqE9/L9Q9iIRFLRzU/UyH6xW87je+ywyVCmcQf5+6+GaHVP+Y17nwi6EQuYYcqCGsuWWY+B8604oh4Uzk7UOgpWJzNmJ+/BE5k25UAQbfsatcPGchgTMmLppMgSQwv21ZFc0iCzOVJ/tuk+61ylEHmeyoY4Om/5Xzf6t9n5HQUqwjTwbiCKdCxDBLsTIeqVenwSXwKWITIWARzhosSjwxfHSxCrDwhqbz3uH+V5Ihq",
   "installer": {
     "file": "installer/PLS.zip",
-    "sha256": "941cc035e39d721235cefd740cf282c7ca0af7d376724b52a557021060328847",
-    "size": 10606619
+    "sha256": "672e8a80858805611f76b3eb7fec905d1a94f510e25eba99b2c6e8aff5b492a5",
+    "size": 10620071
   }
 }
