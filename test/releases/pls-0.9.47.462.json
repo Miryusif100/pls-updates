@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.462",
+  "file": "test/releases/pls-0.9.47.462.zip",
+  "sha256": "7158e0ffd825c476fc045f9b263745be824cc17665d98c7d6c66c7cf17086e72",
+  "signature": "zk8CN6Uk5wdqcACnE/me9qC52U4aVQRgGnH6lWe0uba/vY29YYrDJRZQlJq3yE7cFNgRNPjhTTOCobSUQ0uyItBta83r2PXVOZ+mw0zDJrc9ZeFot5IXFqzQFJ06PS6UKPkGFqFqGOwtROaGkCfCb3Defy7PDp1lua5UfaT9rpxbrcoG1zUPVG7J23B3unt1hpxybRwPNLrexKfKd/GjKZg6V1sf4vgtdP5hkxuUotohU3jx0S1LuBDSSyauo3zFpFgIJPW/6m0Gdbsy1SeLejVzsV7QJau+4UPO0GqkGv9sMBfeWm90c1tPJARtp4VPG4Qe8VPdzXtLgGaSQWyAIcD8N0+JPhkekE1a4a1/5dhFmlJyiZtH0C+Cpdm/d17iVBM2lAGTtXdG6b0z01eb5BOcIqkVChtiDHmXCihcXKFcy4lMO/C66w4iT0MvqWLmpF+Rxscc/6dPheltqRqciofXPopfy25lD5Nv7Ty71ZqQkT+xwApHEef6LFCQ+M7N",
+  "size": 10595353,
+  "released": "2026-12-28T07:26:26Z",
+  "notes": [
+    "#729 Bank: girişdə əlavə təsdiq addımı silindi (Q-246)"
+  ],
+  "notes_signature": "DRKDJOJa0qexxxvTYxy6wlI/e1xCl8PANKTXUedzRRnYBfMDQLlqVLShR+kiOTthF4jsguTExEx4mJPBH+d/qm3b5LbaAu0jVNpf6DBD9jYdS5Mzx64p4+vKlE1ijIyFWLCoJ9lUiKh3ZKfXhRaAmI+8iV6MXoSxG5n2skC+u6vD/7YFDxfn0D6Bid4UqZ5FaQyj4HIRPiYX0Vw2u91VZ7bpza79Jwj6vHZHlshjPjDU1y4mo1ug07q3eYE+5323XqeM5BdBRupoSSAgN5E1JwYP2j6Hch1dBBb708JtDmml6PKhPdkL/6aiWIJ/vX8yopxAGXGWrse4GGN6lx3bPq26Hnq43vESbg+rzOyhVdHYCYmv68XocZucfa+YJlV3d80YzrkjDodnWqdEyPACZSaXqrKPv+mQv9664olc4+a8czyljyqZzRPy1ITUv4wTY2y6O6y7ytTKXOX21IikhDarugBI62p6NgQdytGAM+Z2kQbd6ZfCjpPIT2PmUCDF"
+}

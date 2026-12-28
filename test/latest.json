@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.461",
-  "file": "test/releases/pls-0.9.47.461.zip",
-  "sha256": "6338c8ef62cb3235e87afb7764703f977ba2b81e525cc553bf792e3efe0ace54",
-  "signature": "fBA2oo9h9xzhnvKreFwP4pIUIapF39jwyRZta2SGEdFTUppCXn0MAA7kqwc5da9IvVi9aZWT2dYyL93sxspYvB2omlEoSTHA5oy7T0cvqqV7G0EZsqFLamhCEVo4h5AXUepmMrtcQD0BaOYER8WgpJgCmjkFayEvEflJXQPxd+7bXeydEOmN2KY/WyTJzxz4fjt/6UbJ1bz1K+VBsOxESRcifxvngSLqeGlNhz0BBtiAMghND6syqjMqwNrneZ7vMYVrLI0mUOwvVlZtu2uVAP/fySyYQ9OmxDaOIg6D/NFhQr8wa25lXZIHc6KdPDleL1pUa4LNsMpg6U9oQNtoH0pSCnBw8TyWig5l9uKgSpz/63wS+bTy2rbw+AaQEog+Aht3AXx03uaK2D7l7E2N55pvLDBWAQfkn5GChlF07XP9jqEYj9avQmgqI5MyOUZ9Q8b4JiRYpiAzH0vjLm8xZk9RUHZySi4RCzu7xolBuCq54VxHVT8FVXdL2eeVwRVp",
-  "size": 10596201,
-  "released": "2026-12-28T06:32:56Z",
+  "version": "0.9.47.462",
+  "file": "test/releases/pls-0.9.47.462.zip",
+  "sha256": "7158e0ffd825c476fc045f9b263745be824cc17665d98c7d6c66c7cf17086e72",
+  "signature": "zk8CN6Uk5wdqcACnE/me9qC52U4aVQRgGnH6lWe0uba/vY29YYrDJRZQlJq3yE7cFNgRNPjhTTOCobSUQ0uyItBta83r2PXVOZ+mw0zDJrc9ZeFot5IXFqzQFJ06PS6UKPkGFqFqGOwtROaGkCfCb3Defy7PDp1lua5UfaT9rpxbrcoG1zUPVG7J23B3unt1hpxybRwPNLrexKfKd/GjKZg6V1sf4vgtdP5hkxuUotohU3jx0S1LuBDSSyauo3zFpFgIJPW/6m0Gdbsy1SeLejVzsV7QJau+4UPO0GqkGv9sMBfeWm90c1tPJARtp4VPG4Qe8VPdzXtLgGaSQWyAIcD8N0+JPhkekE1a4a1/5dhFmlJyiZtH0C+Cpdm/d17iVBM2lAGTtXdG6b0z01eb5BOcIqkVChtiDHmXCihcXKFcy4lMO/C66w4iT0MvqWLmpF+Rxscc/6dPheltqRqciofXPopfy25lD5Nv7Ty71ZqQkT+xwApHEef6LFCQ+M7N",
+  "size": 10595353,
+  "released": "2026-12-28T07:26:26Z",
   "notes": [
-    "#728 Bank: Kapital Banka birbaşa giriş, digər banklar bağlı, modul rəngi (Q-246)"
+    "#729 Bank: girişdə əlavə təsdiq addımı silindi (Q-246)"
   ],
-  "notes_signature": "T9kpE8QKq5WsIH/PCYA//nionhcun3BVZUFrlKuK8M4F5HOrt3WIdEeqAeefDZwv9Jt2r+wDmPqOAut7joEL2iRBflcOb4T9jwJlav7vCw75BkuDaHkKoDVzznlx/nZa9sUwPLweZfUWJFMo1A+VuzLVH0g+ssFtsWOgVsNPaQSKeqqTbE0duFgJNDxMcgk58r33ED2qKVHsgLLiLrIpbWZCAFC9d4gO2Yh8dSLH9B4j2osgEe3ny/3HVf1Sox0SEesfEr6GDzv+ZP4M6K5Khxaq4SVuMbYEtUZp0ZjeJzt40/RK22+X5pupQObyph/g8DLF/BuRxoEJZA9M6Rj/mt0BBttXUPK+MwDpwbQNscJntGvASaYPig3Jy8s77H1DSAKxi2n8JKanJYuZ+Zewv7V5J4ZI2FOWnoxPd4NGUHLJQijcmM1FI79K4ScXAesFpuxwFkSpPTnQwX9rIJRyiHlvMmeGP7TXGmogt5m8hCfHrbdJlSHEvuV8zZM03nqi"
+  "notes_signature": "DRKDJOJa0qexxxvTYxy6wlI/e1xCl8PANKTXUedzRRnYBfMDQLlqVLShR+kiOTthF4jsguTExEx4mJPBH+d/qm3b5LbaAu0jVNpf6DBD9jYdS5Mzx64p4+vKlE1ijIyFWLCoJ9lUiKh3ZKfXhRaAmI+8iV6MXoSxG5n2skC+u6vD/7YFDxfn0D6Bid4UqZ5FaQyj4HIRPiYX0Vw2u91VZ7bpza79Jwj6vHZHlshjPjDU1y4mo1ug07q3eYE+5323XqeM5BdBRupoSSAgN5E1JwYP2j6Hch1dBBb708JtDmml6PKhPdkL/6aiWIJ/vX8yopxAGXGWrse4GGN6lx3bPq26Hnq43vESbg+rzOyhVdHYCYmv68XocZucfa+YJlV3d80YzrkjDodnWqdEyPACZSaXqrKPv+mQv9664olc4+a8czyljyqZzRPy1ITUv4wTY2y6O6y7ytTKXOX21IikhDarugBI62p6NgQdytGAM+Z2kQbd6ZfCjpPIT2PmUCDF"
 }
