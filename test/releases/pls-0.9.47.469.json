@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.469",
+  "file": "test/releases/pls-0.9.47.469.zip",
+  "sha256": "dd7e77e6407a83ab0cb54cf6ef56f4d12e0ed7ac5f194ae87090f3c6b73fcf40",
+  "signature": "khN85NtYfodkZ9ZyxE7IRVVlDPmqIoj5ql3/YM+LZLlnf+As8nCUZ7R7Gw5YiJWnnCZlq1xBko8+Zn2zIqGI42Esmf2VCzLNBQfdr9Wif3x+1+6GNnjfYfKVr9iwgs0OFWBjzSi4ccHGpJIcTcm1tSyP1ukDtQ0Z0losQ6f3VYPFPo0tSCqhSd3mBAj/4S0ds8c7tCR5iTOpBmi8POj2X7bqNwpVhyx3m08U3DoDK9inKIPu77xLlJUyqzB9mfTRieka/cm8poGKeZa7K5oDep0zmsYmCtVu2HG8PVmHaqCZ+STGCIZh8eSsIalqoQoPyScJ89m5sVSuBQl4Hob5+kdeeCWMMiqA4c9Fd5apQhvkpA2Lsk8pi1e2WJSJnYAggAkwCYn5HtRvDMKCyRZPexXzIrHVe83KU02uo+AaavsdFd9b9fDiEALN5x1MC562vafdPwSv6HoYYK6ztbid4iaqnQTFQWfnJXJMuOM5Ee7s3JvwveSsG1pv+Og8NO8o",
+  "size": 10606726,
+  "released": "2026-12-28T11:39:14Z",
+  "notes": [
+    "#736 Əsas icmal: abidə məlumatı hər yerdə çıxır, xəritə nöqtələri sərhəd içindədir"
+  ],
+  "notes_signature": "HfWGQQU85pd+BzCU0ZqZHl1JD35elCeRQffZRLv4HCo839xqxyRuTRsyr1RMG1zfEcOyx7bAqNNbvo3svaioxJVJt20f1Kg4admmQ+LMt4qRxKZX02GN9J8bvoHfpeCWXHL+OxY2diAxY86w/3JkaQs9BKg6XwBNfZWALxb3XQOxtiOAfJ5oMpQTe9ZU+c0tV7CeXlYc1gCOOuHYCWmA0Gg9/QIpQes0aM9MR5bAYibBpquIoeUFmoSaec6Vnug9YYmhj5cXhOPrLPWt9GZRADGt2vYn5CN84GVkSu0lPdHl15tb6w30lXUOG8T1jtSpwMUs9BVZBQ0pRnf44n0eTG8zpyrgo6OS0ZVbMGO1fMQKakcya0SehctCUNm92Ngc8FPeFAJiYKQe5J6knyiZPPZJypI1e60ftZA/8qtX3UIUeyphuv1kHO4AKii5OjFYXcXXETXxfdr//bk7bWEREoKDBf/cfUqGn6i4FL8v7grTN+fGbHWWkBuiaxkOKCOe"
+}
