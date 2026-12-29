@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.472",
-  "file": "test/releases/pls-0.9.47.472.zip",
-  "sha256": "6529ea4e79a90518123c16bea0a4ac54beefca4409aad225917d57aa69b36745",
-  "signature": "nhCqKPkVzXYfsBFzGVrA9B4xeb4IMmcZThNKqEB9BE89DYrdwkPI5szwwxnxtiQSK8V9r2xl5xVcYtMxSXm26vONONn/FVa8uPspfjAXwEsJdIDPZlbTPPsSyb2/U4D36ImDZZz9YJYqp5SXdsLah0PzyjP1NWvNM1B2MYSlUHFU5IYOI0xNf26MRpDlSBdVGGmUNfsS+j7qnr66+A9JE5T1DGu1+OCemYnNlS+qVVhWxnluon5ONCSUfo1vVmWh42E5e3rUUcLgNNEfvut6sOX9sDSGGfIxnbyn3BOm8TDTJLx0VkhW92qvEAltoZQ48DJStnBlCOt4IPuS8pa7MLWjgk3SH8C5BkxrkzbU/9RgMnmlbGjFY+IhS83uqFtBweH/8U+VkByKIt3AkeEd8KWFkrS3SjYXdx7W8bo3lSsDR8u9Divi8LSX6dK3ZPDc5Hm3XJjQpmwvG0MBnFV3yIT9z+x/OrhwutznoZFkpAbz58yhQsI2aL9/+7D4K8xI",
-  "size": 10602485,
-  "released": "2026-12-28T18:35:39Z",
+  "version": "0.9.47.473",
+  "file": "test/releases/pls-0.9.47.473.zip",
+  "sha256": "09730421c05cc84c9da89455ee2e39875dc919a94b2a7520440033ef36eed41e",
+  "signature": "scCf5rCXkHHTB2E06i4LZbLNhL70cUNldGlyIBz9lyX7ZqRPh9aAw3fFJI/gkwvpitvIP+ICRxEYq/Op5A7Jdr0P7ic3ZBABaBjQ8rh62kxuhSafqSi+CgQgJh80qs+VZSo7lk30lrAP+Ka2JXkGiDAZL4YbT+W4eumTHAYx5zf1a2WNKE8GRG8LE+nQfgKWyQWaUdq9JZLzcvu2BaVelAC1xELHl5Fof6A+o1bJvU+J2q1txS0Kzy0IGjMtJ9zvVxKEIyG+Sl4tGJtAAeplt00lVUpNnoEN+wU6xnSysD8xiEa3hLSc8odRBGg46bSIMjMOFsXbDg8owKPscOBLwsCEGwrWxp+PfueD5fSLcwZi0dA87BL+YSi2jUJnSwswvT8P/g6yzohBpb+fTGPUsXdXEpoG/6PRTxGt85NMoTvdiKJt4GGlYxu7tfjFn6HUl3dVyyA3VjCYrk+rbFf8z51NHWu+K1ahKUUnbnVPiTa4FHzbDcOh5k5IOA8/8brx",
+  "size": 10652409,
+  "released": "2026-12-29T05:06:51Z",
   "notes": [
-    "#739 İR › Heyət maketə uyğun: İşçilər, işçi kartı, Müqavilələr, Əmrlər, Ştat"
+    "#741 İnsan resursları › Əməliyyatlar: maket üzrə sıfırdan"
   ],
-  "notes_signature": "fnZfxegf3ylB3YWWvoffGyqOSI+VifKg7sco24Eq6blNjhuOxlptHB2tyfzvG3J4OMoyn+3S+nsSP/yOzg88qwdW1zaB+QjNCRu2/RRiKCu3/uC69j41Im+Ib3ODMODJkSg8wPkl4+mZmvYo0CHoOiPuh/jI0NEIwLZDJnYQpPD1iKW7YPDt3rC1cUKmS6kixwPRDilf5XIpvwxlr8z4dQL76tYAmHY3DKh5CCasWehQHa0AVshf8xzte4hj8Y4T8V7iXr70+8gwx4wTDfLHdkmG7rd2aRbBJgbNYUeuNlob56YaYBPZzOzWngIDeqrImYvyNwbnVvM61EhhlEgqT9hWQSZUa/7UAZUcspbJEpV5lcCUWmD8xhCmCcpFKuGOHI0oWmxfzakAayNxSRXjc6CqG8xZh+laijFP3bALoKRUuTvp5A8nicBLTw/bEG05S1JepJ7K09P7z/quhJx5tXkSddgW6CpsQ7nPU3qan6iUluQPwyUFYJRo4emoh2Ce"
+  "notes_signature": "mx7tbL0WkcWJ/mS6N2F4c/YZbhHw8eZ4LMexJA6zSphSDJXzchSaDJv5I3OPO0On8GPFWDFulNQjH49JcqOg0KeD+MdXTtqxYpj3OYQCuY8+BYbmXWwEC7HCmLz6mB28R2a8Z8eGUtuD/nuMOJ5orxM1WT8Co5kfdaJpcpeonbmY0tngpwqsODgHSlaYhfRyu2zkGYycPl6iD1rplglt5i1hVijBP0vywe00rimRIlCrJNcQqCNPpCxV4p99nBDdswMTnXjCJ6HLl9f04ADS6GL6rawQJHcC0eK/FduMBaTcQOsqWGWU0c30QBIM1IJIPYx5DtwmwPt6OzmFiUGBY2yn9TU2hWx06872XLUtGmA1MfQHIwHAH9UZJcdx/pxijzOg0znyrg6iexSO0moy6cLeRbuXg2oe9v28JcmuGA6UPz00m21AGe0CIgxoS/Lqv7+o5cui0We4dqOEWFxTQWCddWWi04Bcd5YJ8+TpNKbNnc+5iqG5+5UxrppBzP4c"
 }
