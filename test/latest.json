@@ -1,12 +1,12 @@
 {
-  "version": "0.9.47.475",
-  "file": "test/releases/pls-0.9.47.475.zip",
-  "sha256": "39d0fada95a841b8bb7c2363aab52992ced282c8b3675b8822715064fcdf2897",
-  "signature": "WTX8sGd426zxXDvrD3khMhk53crx30FRVxnLaKxBhxtBqQTopV7S9JhWRPk8hdbI3ZjE1GoVtjqz9YR6VpqJdRvXrmTzDXz4xK9Q9GwdJ/Pm4vGkKfl+rvkmaxuoG8DM3gZ55ZAGY0gWSoC5E4jZHaqnnB09KsI2Ovbr54X7tCShlLpQr7klZSjfPuglhDylQAZbLnjjz1c8gAo0xiEZ1LXfyR04bkbB+msnOShuU1v0F47GM2Blttv7VvCDHoQTm0g9GmV84OOhwVmN7anOSHc0xjExe1E8mCpcY5dkc/aiGFDHyMEq4OU7osKAhTEm71CkfLu5dvuGJbgvUBU4jbp0Y6WkHAJkkB88o7+xz0WBCqziCQAXFhPWYX82WCAoJRyCcMCuf4neM8AkzX6ptXiBI+oF6G02BOYhe/ify6UJ8a+InFjjIDlqV0t4fFlJ0mTirGqyTan6a68wHVYo484MBHo2d+iN+IVK6QNxHAHhy2nrqhsvsPUUjAa2fjAI",
-  "size": 10728186,
-  "released": "2026-12-29T05:15:42Z",
+  "version": "0.9.47.476",
+  "file": "test/releases/pls-0.9.47.476.zip",
+  "sha256": "dbe70a19373f71c7a9b411ccc738df0e5682f9f614867fa54ffa55c33f5a2b4a",
+  "signature": "uNxTx/Ji72YUTgkpZybIasZC8j4Zil9yQxLeFLFlEqGCH+yalTNVv0P7o04Q/QG2046JAiNONWVrGpbHmAn9Vv6Vcyy8qibBOBZ8RGno7vg68nuJ67IZ13iLwu21AaabfOFth1WF5fxICmS8+JnUFCQttOMEytwCGGcOwwu/22UCJg48NZVO1KHZXey9KvJoM0TBV5pGguQE+cgkfCHUYwc9KfWR/QlNbGf5GegZ7rNwWO30OCWrkKy1ccfXqhlrUgA1uFKgw2NWqgbVms4jKPj9WOHG+VZIDmb4vj7A2BxA6ZwbxVU0Pi6VViY9kTDQNNA9uyCuNoRyz35jkwgKtiyFLrHABYgFCjOcRRFta8R6TVULZEz+28VFWYgkrZwrVzDoSeOx67wHXLoOIv9AOHhUprCtgVSBNvVWidUDwqDxSPx2ofakVHusZmZvKewzjRbBXwJBRqt84MBg/DQEfzomOQmiO5Iq/X6s3cSZW2WaMpvylZJxOZGP7t72KCnF",
+  "size": 10728146,
+  "released": "2026-12-29T05:30:51Z",
   "notes": [
-    "#742 İR: bitmiş e-Sosial sessiyası «aktiv» göstərilmir (CSRF_TOKEN_MISMATCH)"
+    "#743 Çip: «Sessiya bitib» yersiz yazılmır, saat kəsilmir; İR İcmalda yüklənmə eyniləşdirildi"
   ],
-  "notes_signature": "YA4W/YbwOKF+434Z5kjGcw/AongGTdwSJRk3R+5sBqZ4+rU212oAcfhfpGkFN4XnVYCfbsyJGQ83B7Gft+T84vNRn62AeSyoDPEyGNO/8EM/mTtDezz0YXUghTulhdWd4VfNlfiw1oH6qqPWPC8KTrwo/JwkD9OdnHS2yxvbHtt+mSR5ssfMuBD6OA82aVrc9YnhW9IXYs+r2cGTAo61Bn9T4MlZ+FnrW47xSbvi+YYFZhD19c3voN05Dn2+vhf+JvLK+gnLIzhRRiToBdYS6otrz8yXJbBzpSvpZk/9WZMZafZ644Mxi/kohy9quzOrgRSQtPzj8KbcU+LMwGt8YhVYYNs4wFrc1wp2+3u3zCJfTRfqzBDkE/yFj5W0gMVsGYP6FVDsnw06HHOO8AgBC/3JKPS0Pg6COmkC8EHedZrAkyPhWcoCaUm7rsNydZmS2KvOWhsfir5QDwn9RG347a8Ie1COOODPsE39gxTxwse+Mr2jvMv8tTlLGw8aT1QD"
+  "notes_signature": "oWsxYxVzopjU+WcrhgqIKD92WLUY8eGtsKiufw67M2Taw50qg6WqxFlaucyQO5Z2RbxU1TdPqzRy4R3llYrCkd0dPso2KhAeXy6kL4oIiJLxq3PA1qq69dzljJkAiJC/PQitNCpiVXLNCjXxQ1XGBjadMw9Q2y0mAiw10XXrl6D8/Byphzr+9LtD1yvgd/uziiI5dxIwEbfuNNvEAMlL6ZH7MoxGtmDLJAvO6eyftPWtgp424AZ5ZZBe/jWCQeo3PtMwkV2Giw9UmDpibkZA6eZpEntsEJIgFfXeVr3TCBkuqLabZrfDZnl6KUdh5HWhgG4rsJe8io+rRQZlWNJ6uWyDE4dHQG1c8P1Ya7yWC9WPwBFtS/n9OWBdwdcJ6ixBHguD27gj818SIQsO/kHseCgK10ck4iWp4BIPDfkW7ufiaJNSuhUFR97bNkWD22QG7lGlnlj07MBQgjaT5NZ/3Purf4pYQvAIO5WYJjzXlnY0aNFk8RqIb5jbH6poX7Et"
 }

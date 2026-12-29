@@ -1,0 +1,12 @@
+{
+  "version": "0.9.47.476",
+  "file": "test/releases/pls-0.9.47.476.zip",
+  "sha256": "dbe70a19373f71c7a9b411ccc738df0e5682f9f614867fa54ffa55c33f5a2b4a",
+  "signature": "uNxTx/Ji72YUTgkpZybIasZC8j4Zil9yQxLeFLFlEqGCH+yalTNVv0P7o04Q/QG2046JAiNONWVrGpbHmAn9Vv6Vcyy8qibBOBZ8RGno7vg68nuJ67IZ13iLwu21AaabfOFth1WF5fxICmS8+JnUFCQttOMEytwCGGcOwwu/22UCJg48NZVO1KHZXey9KvJoM0TBV5pGguQE+cgkfCHUYwc9KfWR/QlNbGf5GegZ7rNwWO30OCWrkKy1ccfXqhlrUgA1uFKgw2NWqgbVms4jKPj9WOHG+VZIDmb4vj7A2BxA6ZwbxVU0Pi6VViY9kTDQNNA9uyCuNoRyz35jkwgKtiyFLrHABYgFCjOcRRFta8R6TVULZEz+28VFWYgkrZwrVzDoSeOx67wHXLoOIv9AOHhUprCtgVSBNvVWidUDwqDxSPx2ofakVHusZmZvKewzjRbBXwJBRqt84MBg/DQEfzomOQmiO5Iq/X6s3cSZW2WaMpvylZJxOZGP7t72KCnF",
+  "size": 10728146,
+  "released": "2026-12-29T05:30:51Z",
+  "notes": [
+    "#743 Çip: «Sessiya bitib» yersiz yazılmır, saat kəsilmir; İR İcmalda yüklənmə eyniləşdirildi"
+  ],
+  "notes_signature": "oWsxYxVzopjU+WcrhgqIKD92WLUY8eGtsKiufw67M2Taw50qg6WqxFlaucyQO5Z2RbxU1TdPqzRy4R3llYrCkd0dPso2KhAeXy6kL4oIiJLxq3PA1qq69dzljJkAiJC/PQitNCpiVXLNCjXxQ1XGBjadMw9Q2y0mAiw10XXrl6D8/Byphzr+9LtD1yvgd/uziiI5dxIwEbfuNNvEAMlL6ZH7MoxGtmDLJAvO6eyftPWtgp424AZ5ZZBe/jWCQeo3PtMwkV2Giw9UmDpibkZA6eZpEntsEJIgFfXeVr3TCBkuqLabZrfDZnl6KUdh5HWhgG4rsJe8io+rRQZlWNJ6uWyDE4dHQG1c8P1Ya7yWC9WPwBFtS/n9OWBdwdcJ6ixBHguD27gj818SIQsO/kHseCgK10ck4iWp4BIPDfkW7ufiaJNSuhUFR97bNkWD22QG7lGlnlj07MBQgjaT5NZ/3Purf4pYQvAIO5WYJjzXlnY0aNFk8RqIb5jbH6poX7Et"
+}
